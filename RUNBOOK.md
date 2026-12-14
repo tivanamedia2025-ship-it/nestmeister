@@ -14,6 +14,7 @@ Cloudflare Pages builds and deploys automatically on every push to `main`
 - Honest: no invented numbers, reviews or testimonials; cite real sources; disclose AI or sponsored content.
 - Photos: real Unsplash photos only, no identifiable people, blur any licence plate.
 - Do not change account settings (Cloudflare, Google, GitHub) without asking the owner.
+- **Do not use Semrush.** The Semrush login in the owner's Chrome is not theirs to use; never open it.
 
 ## Where things live
 | What | Where |
@@ -51,8 +52,11 @@ Step-by-step sections use `## … in N Schritten` / `## Step by step …` with `
 headings, so the glance bar and project mode pick them up.
 
 ## Research workflow (per target keyword)
-1. Keyword ideas and volume: Semrush (owner's account in their Chrome) → Keyword Overview / Bulk Analysis,
-   database DE for German, US/UK for English. Pick keywords not yet covered (check `src/content/articles`).
+1. Keyword ideas (free sources only): Google autocomplete
+   (`https://www.google.de/complete/search?client=firefox&hl=de&q=…` from a google.de tab), "Ähnliche Fragen" /
+   "People also ask" and related searches, Google Trends for popularity, Keyword Planner ranges only if a Google Ads
+   account is already signed in, Search Console queries if available. Pick keywords not yet covered
+   (check `src/content/articles`).
 2. Top 5 Google results: in a google.de tab run in the console
    `fetch('/search?q=<kw>&hl=de&gl=de&num=10')` and read the `a h3` titles/links.
 3. Length of each top-5 page: open it and run
@@ -61,7 +65,7 @@ headings, so the glance bar and project mode pick them up.
    ```
 4. Write an article that covers every subtopic of the top 5 and is **longer than the longest of them**
    (count words in the built `<article>`).
-5. If Chrome/Semrush is unavailable, use web search for the SERP and fetch the pages to measure.
+5. If Chrome is unavailable, use web search for the SERP and fetch the pages to measure.
 
 ## Photos from Unsplash
 Open `https://unsplash.com/photos/<id>/download?force=true&w=2400` in Chrome, take the file from Downloads,
