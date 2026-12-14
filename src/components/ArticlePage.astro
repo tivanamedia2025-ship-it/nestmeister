@@ -1,0 +1,179 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Card from "./Card.astro";
+import Cover from "./Cover.astro";
+import { CATEGORIES, T, SITE, catByKey, articleUrl, fmtDate, toolForArticle } from "../lib/site.js";
+import { readingTime, translationOf } from "../lib/content.js";
+import { HUBS, HUB_TEXT, hubPosition } from "../lib/hubs.js";
+import PHOTOS from "../lib/photos.json";
+
+
+const { a } = Astro.props;
+const { lang } = a.data;
+const t = T[lang];
+const cat = catByKey(a.data.category, lang);
+const { Content, headings } = await render(a);
+const h2s = headings.filter((h) => h.depth === 2);
+const tr = await translationOf(a);
+const tool = toolForArticle(a.data.key);
+const alternates = { [lang]: articleUrl(a) };
+if (tr) alternates[tr.data.lang] = articleUrl(tr);
+const url = new URL(articleUrl(a), Astro.site).href;
+const updated = a.data.updated || a.data.date;
+const photo = PHOTOS[a.data.key];
+const ci = a.data.title.indexOf(": ");
+const h1Main = ci > 0 ? a.data.title.slice(0, ci) : a.data.title;
+const h1Sub = ci > 0 ? a.data.title.slice(ci + 2) : null;
+const steps = headings.filter((h) => h.depth === 3 && /^(Schritt|Step) \d+/.test(h.text)).length;
+const stepH2 = h2s.find((h) => /schritt|anleitung|step/i.test(h.text)) || null;
+const G = lang === "de"
+  ? { aria: "Auf einen Blick", min: "Min. Lesezeit", steps: "Schritte", ans: "Antworten", src: "Quellen", quick: "Kurze Antwort", go: "Zur Anleitung", calc: "Rechner", photo: "Foto" }
+  : { aria: "At a glance", min: "min read", steps: "steps", ans: "answers", src: "sources", quick: "Quick answer", go: "Jump to steps", calc: "Calculator", photo: "Photo" };
+const HT = HUB_TEXT[lang];
+const pos = hubPosition(a.data.category, a.data.key, lang);
+const sameLang = await getCollection("articles", (x) => x.data.lang === lang);
+const nextA = pos?.next && sameLang.find((x) => x.data.key === pos.next[0]);
+const otherHub = !nextA && Object.keys(HUBS).filter((k) => k !== a.data.category)[(Object.keys(HUBS).indexOf(a.data.category)) % 3];
+const otherFirst = otherHub && sameLang.find((x) => x.data.key === HUBS[otherHub][lang].path[0][0]);
+const hubUrl = `/${lang}/${cat.slug}/`;
+
+const related = (await getCollection("articles", (x) => x.data.lang === lang && x.id !== a.id))
+  .sort((x, y) => (y.data.category === a.data.category) - (x.data.category === a.data.category) || (y.data.updated || y.data.date) - (x.data.updated || x.data.date) || x.data.slug.localeCompare(y.data.slug))
+  .slice(0, 3);
+
+const ld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: a.data.title,
+    description: a.data.description,
+    inLanguage: lang,
+    datePublished: a.data.date.toISOString(),
+    dateModified: updated.toISOString(),
+    mainEntityOfPage: url,
+    image: new URL(`/og/${lang}-${a.data.slug}.jpg`, Astro.site).href,
+    author: { "@type": "Organization", name: t.team, url: new URL(`/${lang}/${lang === "de" ? "ueber-uns" : "about"}/`, Astro.site).href },
+    publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: new URL("/favicon.svg", Astro.site).href } },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: t.home, item: new URL(`/${lang}/`, Astro.site).href },
+      { "@type": "ListItem", position: 2, name: cat.name, item: new URL(`/${lang}/${cat.slug}/`, Astro.site).href },
+      { "@type": "ListItem", position: 3, name: a.data.title, item: url },
+    ],
+  },
+];
+if (a.data.faq?.length) {
+  ld.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: a.data.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  });
+}
+---
+<Base title={a.data.seoTitle || a.data.title} description={a.data.description} lang={lang} alternates={alternates} jsonLd={ld} ogType="article" ogImagePath={`/og/${lang}-${a.data.slug}.jpg`}>
+  <div class="readbar" aria-hidden="true"><i></i></div>
+  <article>
+    <header class="ahero" style={`--hub:${cat.color}`}>
+      {photo && <img class="ahero-img" src={`/img/${a.data.key}-1600.webp`} srcset={`/img/${a.data.key}-800.webp 800w, /img/${a.data.key}-1600.webp 1600w`} sizes="100vw" alt="" width="1600" height="1000" fetchpriority="high" />}
+      <div class="ahero-in">
+        <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › <a href={`/${lang}/${cat.slug}/`}>{cat.name}</a></div>
+        <span class="ahero-cat">{cat.name}</span>
+        <h1>{h1Main}{h1Sub && <span class="ahero-sub">{h1Sub}</span>}</h1>
+        <div class="byline">
+          <span class="avatar">NM</span>
+          <span>{t.by} <a href={`/${lang}/${lang === "de" ? "ueber-uns" : "about"}/`}>{t.team}</a></span>
+          <span>{t.updated}: <time datetime={updated.toISOString()}>{fmtDate(updated, lang)}</time></span>
+        </div>
+      </div>
+      {photo && <span class="ahero-credit">{G.photo}: <a href={`https://unsplash.com/photos/${photo.slug}`} rel="noopener nofollow" target="_blank">{photo.author}</a> / Unsplash</span>}
+    </header>
+    <div class="glance" aria-label={G.aria}>
+      <div class="glance-facts">
+        <span><b>{readingTime(a.body)}</b> {G.min}</span>
+        {steps > 0 && <span><b>{steps}</b> {G.steps}</span>}
+        {a.data.faq?.length ? <span><b>{a.data.faq.length}</b> {G.ans}</span> : null}
+        {a.data.sources?.length ? <span><b>{a.data.sources.length}</b> {G.src}</span> : null}
+      </div>
+      <div class="glance-jump">
+        {a.data.answer && <a href="#kurz">⚡ {G.quick}</a>}
+        {stepH2 && <a href={`#${stepH2.slug}`}>🛠 {G.go}</a>}
+        {tool && <a href="#rechner">🧮 {G.calc}</a>}
+        {a.data.faq?.length ? <a href="#faq">💬 FAQ</a> : null}
+      </div>
+    </div>
+    <p class="lede lede-under">{a.data.description}</p>
+
+    <div class="article-layout">
+      <nav class="toc" aria-label={t.toc}>
+        <b>{t.toc}</b>
+        {tool && <a href="#rechner" class="toc-tool">🧮 {tool[lang][0]}</a>}
+        {h2s.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
+        {a.data.faq?.length ? <a href="#faq">{t.faq}</a> : null}
+      </nav>
+      <div>
+        {a.data.answer && (
+          <aside class="answer" id="kurz">
+            <span class="answer-l">{lang === "de" ? "Kurze Antwort" : "Short answer"}</span>
+            <p>{a.data.answer}</p>
+          </aside>
+        )}
+        {a.data.summary && (
+          <aside class="summary">
+            <h2>{t.summary}</h2>
+            <ul>{a.data.summary.map((s) => <li>{s}</li>)}</ul>
+          </aside>
+        )}
+        {tool && <div class="calc" id="rechner" data-tool={tool.key} data-lang={lang}><noscript>{tool[lang][0]}</noscript></div>}
+        <div class="prose"><Content /></div>
+
+        {a.data.faq?.length ? (
+          <section class="faq" id="faq">
+            <h2>{t.faq}</h2>
+            {a.data.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+          </section>
+        ) : null}
+
+        {a.data.sources?.length ? (
+          <section class="sources">
+            <h2>{t.sources}</h2>
+            <ol>{a.data.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.name}</a></li>)}</ol>
+          </section>
+        ) : null}
+
+        {pos && (
+          <aside class="next-step" style={`--hub:${cat.color}`}>
+            <div class="ns-track" aria-hidden="true">{HUBS[a.data.category][lang].path.map((_, i) => <i class={i <= pos.index ? "on" : ""}></i>)}</div>
+            {nextA ? (
+              <>
+                <span class="ns-l">{HT.next} · {HT.step} {pos.index + 2}/{pos.total}</span>
+                <a class="ns-a" href={articleUrl(nextA)}><b>{nextA.data.title}</b><span>{pos.next[2]} →</span></a>
+              </>
+            ) : otherFirst ? (
+              <>
+                <span class="ns-l">{HT.done}</span>
+                <a class="ns-a" href={articleUrl(otherFirst)}><b>{otherFirst.data.title}</b><span>{CATEGORIES[otherHub][lang].name} →</span></a>
+              </>
+            ) : null}
+            <a class="ns-hub" href={hubUrl}>{HUBS[a.data.category].emoji} {HT.hub}: {cat.name}</a>
+          </aside>
+        )}
+
+        <div class="author-box">
+          <span class="avatar">NM</span>
+          <div><b>{t.team}</b><p>{t.teamBio}</p></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="wrap related">
+    <h2 class="section-title">{t.related}</h2>
+    <div class="cards">{related.map((r) => <Card a={r} />)}</div>
+  </section>
+  <script is:inline src="/project.js" defer></script>
+  <script is:inline>(function(){var b=document.querySelector('.readbar i'),art=document.querySelector('article');if(!b||!art)return;var t=0;function u(){t=0;var r=art.getBoundingClientRect(),h=r.height-innerHeight,p=h>0?Math.min(1,Math.max(0,-r.top/h)):0;b.style.transform='scaleX('+p+')';document.documentElement.classList.toggle('read-on',r.top<-400);}addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(u);}},{passive:true});u();})();</script>
+</Base>

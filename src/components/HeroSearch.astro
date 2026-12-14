@@ -1,0 +1,43 @@
+---
+// Homepage hero: rotating real photos + instant search over /<lang>/search.json.
+import { HS_BODY } from "../lib/home-scripts.js";
+const { lang, count } = Astro.props;
+const BG = ["rose-pruning", "plug-in-solar", "wallbox-install", "indoor-humidity", "hedge-trimming", "bleed-radiator"];
+const TX = {
+  de: {
+    kicker: "Nestmeister · Ratgeber für Haus, Garten, Energie & E-Auto", h1: "Was steht bei Ihnen an?",
+    sub: (n) => `${n} geprüfte Anleitungen mit Rechnern, Quellen und Schritt-für-Schritt-Projektmodus – tippen Sie einfach los.`,
+    ph: "z. B. Hecke schneiden, Zugluft, Wallbox …", aria: "Ratgeber durchsuchen", pop: "Beliebt:",
+    none: "Nichts Passendes gefunden – versuchen Sie ein anderes Wort oder stöbern Sie unten im Haus.", all: "Alle Treffer anzeigen",
+    cat: { home: "Wohnen", garden: "Garten", energy: "Energie", ev: "E-Auto" },
+    chips: [["tapete entfernen", "Tapete entfernen"], ["hecke schneiden", "Hecke schneiden"], ["fenster abdichten", "Zugluft am Fenster"], ["dynamischer stromtarif", "Dynamischer Stromtarif"], ["pv überschuss", "E-Auto mit Solarstrom"], ["schimmel bad", "Schimmel im Bad"]],
+  },
+  en: {
+    kicker: "Nestmeister · Guides for home, garden, energy & EVs", h1: "What do you want to tackle?",
+    sub: (n) => `${n} checked guides with calculators, sources and a step-by-step project mode – just start typing.`,
+    ph: "e.g. cut hedges, draughts, wallbox …", aria: "Search guides", pop: "Popular:",
+    none: "Nothing found – try another word or explore the house below.", all: "Show all results",
+    cat: { home: "Home", garden: "Garden", energy: "Energy", ev: "EV" },
+    chips: [["remove wallpaper", "Remove wallpaper"], ["cut hedges", "When to cut hedges"], ["draught proofing", "Draughty windows"], ["dynamic tariff", "Dynamic tariff"], ["solar ev charging", "Solar EV charging"], ["bathroom mould", "Mould in bathroom"]],
+  },
+}[lang];
+const js = `(function(){var root=document.querySelector('[data-hs]');if(!root)return;var lang=${JSON.stringify(lang)};var CAT=${JSON.stringify(TX.cat)};var T=${JSON.stringify({ ph: TX.ph, none: TX.none, all: TX.all })};\n` + HS_BODY;
+---
+<section class="hs" data-hs>
+  <div class="hs-bg" aria-hidden="true">{BG.map((k, i) => <img class={i === 0 ? "on" : ""} src={`/img/${k}-1600.webp`} alt="" width="1600" height="1000" loading={i === 0 ? "eager" : "lazy"} fetchpriority={i === 0 ? "high" : "auto"} />)}</div>
+  <div class="hs-inner">
+    <span class="hs-kicker">{TX.kicker}</span>
+    <h1>{TX.h1}</h1>
+    <p class="hs-sub">{TX.sub(count)}</p>
+    <form class="hs-form" role="search">
+      <span aria-hidden="true">🔎</span>
+      <input class="hs-input" type="search" autocomplete="off" placeholder={TX.ph} aria-label={TX.aria} />
+    </form>
+    <div class="hs-results" aria-live="polite"></div>
+    <div class="hs-chips">
+      <span>{TX.pop}</span>
+      {TX.chips.map(([q, l]) => <button type="button" class="hs-chip" data-q={q}>{l}</button>)}
+    </div>
+  </div>
+  <script is:inline set:html={js}></script>
+</section>

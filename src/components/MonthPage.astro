@@ -1,0 +1,46 @@
+---
+import Base from "../layouts/Base.astro";
+import MonthTasks from "./MonthTasks.astro";
+import Subscribe from "./Subscribe.astro";
+import { MONTHS, MONTH_NAMES, TEXT, TASKS } from "../lib/calendar.js";
+import { T } from "../lib/site.js";
+const { lang, m } = Astro.props;
+const t = TEXT[lang];
+const name = MONTH_NAMES[lang][m];
+const prev = (m + 11) % 12, next = (m + 1) % 12;
+const alternates = { de: `/de/${TEXT.de.hub}/${MONTHS.de[m]}/`, en: `/en/${TEXT.en.hub}/${MONTHS.en[m]}/` };
+const title = lang === "de" ? `Haus & Garten im ${name}: ${TASKS[m].length} Aufgaben, die sich jetzt lohnen` : `Home & garden in ${name}: ${TASKS[m].length} jobs worth doing now`;
+const description = lang === "de"
+  ? `Was im ${name} in Haus, Garten und bei der Energie zu tun ist: ${TASKS[m].slice(0, 3).map((x) => x.de[0]).join(", ")} und mehr – mit Anleitungen.`
+  : `What to do in ${name} for your home, garden and energy: ${TASKS[m].slice(0, 3).map((x) => x.en[0]).join(", ")} and more – with guides.`;
+const url = new URL(alternates[lang], Astro.site).href;
+const ld = [
+  { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+    { "@type": "ListItem", position: 1, name: T[lang].home, item: new URL(`/${lang}/`, Astro.site).href },
+    { "@type": "ListItem", position: 2, name: t.title, item: new URL(`/${lang}/${t.hub}/`, Astro.site).href },
+    { "@type": "ListItem", position: 3, name, item: url },
+  ]},
+  { "@context": "https://schema.org", "@type": "ItemList", name: title, itemListElement: TASKS[m].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[lang][0] })) },
+];
+---
+<Base title={title} description={description} lang={lang} alternates={alternates} jsonLd={ld}>
+  <div class="wrap mp">
+    <header class="cat-head">
+      <div class="crumbs"><a href={`/${lang}/`}>{T[lang].home}</a> › <a href={`/${lang}/${t.hub}/`}>{t.title}</a> › {name}</div>
+      <span class="kicker">{t.title}</span>
+      <h1>{title}</h1>
+      <p>{description}</p>
+    </header>
+    <div class="mp-grid">
+      <MonthTasks lang={lang} m={m} />
+      <aside>
+        <Subscribe lang={lang} />
+        <nav class="mp-nav">
+          <a href={`/${lang}/${t.hub}/${MONTHS[lang][prev]}/`}>← {MONTH_NAMES[lang][prev]}</a>
+          <a href={`/${lang}/${t.hub}/`}>{t.all}</a>
+          <a href={`/${lang}/${t.hub}/${MONTHS[lang][next]}/`}>{MONTH_NAMES[lang][next]} →</a>
+        </nav>
+      </aside>
+    </div>
+  </div>
+</Base>

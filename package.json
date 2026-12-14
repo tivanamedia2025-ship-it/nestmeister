@@ -1,0 +1,19 @@
+{
+  "name": "nestmeister",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "og": "node scripts/og-images.cjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "*",
+    "astro": "^5"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

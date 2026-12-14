@@ -1,0 +1,204 @@
+---
+// Handles both category pages (/de/garten/) and static pages (/de/werben/).
+import Base from "../../../layouts/Base.astro";
+import Card from "../../../components/Card.astro";
+import { CATEGORIES, PAGES, T, LANGS, catBySlug, SITE, TOOLS } from "../../../lib/site.js";
+import { articlesFor } from "../../../lib/content.js";
+import { PAGE_CONTENT } from "../../../lib/pages.js";
+import Advertise from "../../../components/Advertise.astro";
+import { ADS_ENABLED } from "../../../lib/ads.js";
+import { MONTHS, MONTH_NAMES, TEXT as CAL, TASKS } from "../../../lib/calendar.js";
+import Subscribe from "../../../components/Subscribe.astro";
+import { HUBS, HUB_TEXT } from "../../../lib/hubs.js";
+import { readingTime } from "../../../lib/content.js";
+import { articleUrl, fmtDate } from "../../../lib/site.js";
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of LANGS) {
+    for (const k of Object.keys(CATEGORIES)) paths.push({ params: { lang, section: CATEGORIES[k][lang].slug }, props: { kind: "cat", key: k } });
+    for (const k of Object.keys(PAGES).filter((k) => ADS_ENABLED || k !== "advertise")) paths.push({ params: { lang, section: PAGES[k][lang] }, props: { kind: "page", key: k } });
+  }
+  return paths;
+}
+
+const { lang, section } = Astro.params;
+const { kind, key } = Astro.props;
+const t = T[lang];
+let alternates = {};
+let cat, list, page, hub, hubSteps, hubTools, hubSeason, hubFaq, hubUpdated;
+const H = HUB_TEXT[lang];
+if (kind === "cat") {
+  cat = catBySlug(section, lang);
+  list = (await articlesFor(lang)).filter((a) => a.data.category === key);
+  hub = HUBS[key][lang];
+  hubSteps = hub.path.map(([k, label, job]) => ({ a: list.find((x) => x.data.key === k), label, job })).filter((x) => x.a);
+  hubTools = TOOLS.filter((tl) => tl.article.some((k) => list.some((x) => x.data.key === k)));
+  const keys = new Set(list.map((x) => x.data.key));
+  hubSeason = TASKS.map((ts, m) => ({ m, items: ts.filter((x) => x.guide && keys.has(x.guide)) }));
+  hubFaq = list.flatMap((x) => (x.data.faq || []).slice(0, 2).map((f) => ({ ...f, a: f.a, url: articleUrl(x), title: x.data.title })));
+  hubUpdated = list.reduce((d, x) => { const u = x.data.updated || x.data.date; return u > d ? u : d; }, new Date(0));
+  for (const l of LANGS) alternates[l] = `/${l}/${CATEGORIES[key][l].slug}/`;
+} else if (key === "calendar") {
+  page = lang === "de"
+    ? { title: "Haus & Garten Jahreskalender: Was ist wann zu tun?", description: "Monat für Monat die wichtigsten Aufgaben für Haus, Garten, Heizung, Solar und E-Auto – mit Anleitungen und als Kalender-Abo." }
+    : { title: "Home & Garden Year Calendar: what to do when", description: "Month by month, the key jobs for your home, garden, heating, solar and EV – with guides and as a calendar subscription." };
+  for (const l of LANGS) alternates[l] = `/${l}/${PAGES[key][l]}/`;
+} else if (key === "tools") {
+  page = lang === "de"
+    ? { title: "Kostenlose Rechner für Haus, Garten & Energie", description: "Balkonkraftwerk, Heizkosten, E-Auto laden, Schimmelrisiko, Hochbeet und Laminat: sofort berechnen – kostenlos und ohne Anmeldung." }
+    : { title: "Free calculators for home, garden & energy", description: "Balcony solar, heating costs, EV charging, mould risk, raised beds and laminate: calculate instantly – free, no sign-up." };
+  for (const l of LANGS) alternates[l] = `/${l}/${PAGES[key][l]}/`;
+} else {
+  page = PAGE_CONTENT[key][lang];
+  if (key === "advertise") page = lang === "de"
+    ? { title: "Werben auf Nestmeister: Formate, Preise & Anfrage", description: "Gesponserte Ratgeber, Erwähnungen und Rechner-Sponsoring für Marken aus Wohnen, Garten, Energie und E-Mobilität. Preise und Anfrage in 1 Minute." }
+    : { title: "Advertise on Nestmeister: formats, prices & enquiry", description: "Sponsored guides, mentions and calculator sponsorship for home, garden, energy and EV brands. Prices and enquiry in 1 minute." };
+  for (const l of LANGS) alternates[l] = `/${l}/${PAGES[key][l]}/`;
+}
+const noindex = kind === "page" && ["imprint", "privacy"].includes(key);
+let ld = kind === "cat" ? [{
+  "@context": "https://schema.org", "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: t.home, item: new URL(`/${lang}/`, Astro.site).href },
+    { "@type": "ListItem", position: 2, name: cat.name, item: new URL(`/${lang}/${section}/`, Astro.site).href },
+  ],
+}, {
+  "@context": "https://schema.org", "@type": "CollectionPage", name: hub.h1, description: cat.desc, inLanguage: lang,
+  url: new URL(`/${lang}/${section}/`, Astro.site).href, dateModified: hubUpdated.toISOString(),
+  mainEntity: { "@type": "ItemList", itemListOrder: "https://schema.org/ItemListOrderAscending",
+    itemListElement: hubSteps.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.a.data.title, url: new URL(articleUrl(s.a), Astro.site).href })) },
+}] : [];
+const isTools = kind === "page" && key === "tools";
+if (isTools) ld.push({
+  "@context": "https://schema.org", "@type": "ItemList",
+  itemListElement: TOOLS.map((tl, i) => ({ "@type": "ListItem", position: i + 1, name: tl[lang][0], url: new URL(`/${lang}/${PAGES.tools[lang]}/#${tl.key}`, Astro.site).href })),
+});
+---
+<Base
+  title={kind === "cat" ? hub.h1 : page.title}
+  description={kind === "cat" ? cat.desc : page.description.replaceAll("{NAME}", SITE.name)}
+  lang={lang} alternates={alternates} jsonLd={ld} noindex={noindex}
+>
+  {kind === "cat" ? (
+    <div class="hub" style={`--hub:${cat.color}`}>
+      <header class="hub-hero">
+        <div class="wrap">
+          <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › {cat.name}</div>
+          <div class="hub-photos" aria-hidden="true">{hubSteps.slice(0, 3).map((s) => <img src={`/img/${s.a.data.key}-800.webp`} alt="" width="800" height="500" decoding="async" />)}</div>
+          <h1>{hub.h1}</h1>
+          <p class="hub-lead">{hub.lead}</p>
+          <ul class="hub-stats">
+            <li><b>{list.length}</b> {H.guides}</li>
+            {hubTools.length > 0 && <li><b>{hubTools.length}</b> {H.calcs}</li>}
+            <li>{H.updated} <b>{fmtDate(hubUpdated, lang)}</b></li>
+          </ul>
+          <nav class="hub-jump" aria-label="Inhalt">
+            <a href="#pfad">{H.jump[0]}</a>
+            {hubTools.length > 0 && <a href="#rechner">{H.jump[1]}</a>}
+            <a href="#saison">{H.jump[2]}</a>
+            {hubFaq.length > 0 && <a href="#faq">{H.jump[3]}</a>}
+            <a href="#alle">{H.jump[4]}</a>
+          </nav>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <section id="pfad" class="hub-sec">
+          <h2 class="section-title">{H.path} {hubSteps.length} {H.steps}</h2>
+          <ol class="hub-path">
+            {hubSteps.map((s, i) => (
+              <li>
+                <a href={articleUrl(s.a)}>
+                  <span class="hp-thumb"><img src={`/img/${s.a.data.key}-800.webp`} alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="hp-n">{i + 1}</span></span>
+                  <span class="hp-body">
+                    <span class="hp-label">{H.step} {i + 1} · {s.label}</span>
+                    <b>{s.a.data.title}</b>
+                    <span class="hp-job">{s.job} · {readingTime(s.a.body)} {H.read}</span>
+                  </span>
+                  <span class="hp-go" aria-hidden="true">→</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {hubTools.length > 0 && (
+          <section id="rechner" class="hub-sec">
+            <h2 class="section-title">{H.calcTitle}</h2>
+            <div class={`hub-calcs n${hubTools.length}`}>
+              {hubTools.map((tl) => <div class="calc" data-tool={tl.key} data-lang={lang}><noscript>{tl[lang][0]}</noscript></div>)}
+            </div>
+          </section>
+        )}
+
+        <section id="saison" class="hub-sec">
+          <h2 class="section-title">{H.season}</h2>
+          <p class="hub-sub">{H.seasonSub}</p>
+          <div class="hub-season">
+            {hubSeason.map(({ m, items }) => (
+              <div class={`hs-m${items.length ? "" : " empty"}`} data-m={m}>
+                <a class="hs-name" href={`/${lang}/${CAL[lang].hub}/${MONTHS[lang][m]}/`}>{MONTH_NAMES[lang][m].slice(0, 3)}</a>
+                <ul>{items.map((x) => <li title={x[lang][1]}><span aria-hidden="true">{x.icon}</span> {x[lang][0]}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+          <script is:inline set:html={`(function(){var m=new Date().getMonth();var e=document.querySelector('.hs-m[data-m="'+m+'"]');if(e){e.classList.add('now');var p=e.parentNode;if(p.scrollWidth>p.clientWidth)p.scrollLeft=e.offsetLeft-p.offsetLeft-16;}})();`}></script>
+        </section>
+
+        {hubFaq.length > 0 && (
+          <section id="faq" class="hub-sec faq">
+            <h2 class="section-title">{H.faq}</h2>
+            {hubFaq.map((f) => <details><summary>{f.q}</summary><p>{f.a} <a href={`${f.url}#faq`}>{f.title} →</a></p></details>)}
+          </section>
+        )}
+
+        <section id="alle" class="hub-sec">
+          <h2 class="section-title">{H.all}</h2>
+          <div class="cards">{list.map((a) => <Card a={a} />)}</div>
+        </section>
+      </div>
+    </div>
+  ) : key === "calendar" ? (
+    <div class="wrap">
+      <header class="cat-head">
+        <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › {CAL[lang].title}</div>
+        <h1>{page.title}</h1>
+        <p>{page.description}</p>
+      </header>
+      <Subscribe lang={lang} />
+      <div class="cal-grid">
+        {TASKS.map((tasks, m) => (
+          <a class="cal-month" data-m={m} href={`/${lang}/${CAL[lang].hub}/${MONTHS[lang][m]}/`}>
+            <b>{MONTH_NAMES[lang][m]}</b>
+            <ul>{tasks.slice(0, 3).map((x) => <li>{x.icon} {x[lang][0]}</li>)}</ul>
+            <span>+ {tasks.length - 3} {lang === "de" ? "weitere" : "more"} →</span>
+          </a>
+        ))}
+      </div>
+      <script is:inline>document.querySelector(`.cal-month[data-m="${new Date().getMonth()}"]`)?.classList.add("now");</script>
+    </div>
+  ) : key === "advertise" ? (
+    <Advertise lang={lang} />
+  ) : isTools ? (
+    <div class="wrap">
+      <header class="cat-head">
+        <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › {lang === "de" ? "Rechner" : "Calculators"}</div>
+        <h1>{page.title}</h1>
+        <p>{page.description}</p>
+      </header>
+      <div class="tools-grid">
+        {TOOLS.map((tl) => <a class="tool-tile" href={`#${tl.key}`}><i>{tl.icon}</i><b>{tl[lang][0]}</b><span>{tl[lang][1]}</span></a>)}
+      </div>
+      <div style="max-width:900px;margin:0 auto">
+        {TOOLS.map((tl) => <div class="calc" id={tl.key} data-tool={tl.key} data-lang={lang}></div>)}
+      </div>
+    </div>
+  ) : (
+    <article class="page prose">
+      <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › {page.title}</div>
+      <h1>{page.title}</h1>
+      <Fragment set:html={page.html.replaceAll("{EMAIL}", SITE.email).replaceAll("{NAME}", SITE.name)} />
+    </article>
+  )}
+</Base>

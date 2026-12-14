@@ -1,0 +1,71 @@
+---
+import Base from "../../layouts/Base.astro";
+import Card from "../../components/Card.astro";
+import { SITE, T, CATEGORIES, TOOLS, pageUrl } from "../../lib/site.js";
+import { MONTHS, MONTH_NAMES, TEXT as CAL, TASKS } from "../../lib/calendar.js";
+import MonthTasks from "../../components/MonthTasks.astro";
+import Subscribe from "../../components/Subscribe.astro";
+import HeroSearch from "../../components/HeroSearch.astro";
+import HouseExplorer from "../../components/HouseExplorer.astro";
+import { articlesFor } from "../../lib/content.js";
+export const getStaticPaths = () => [{ params: { lang: "de" } }, { params: { lang: "en" } }];
+const { lang } = Astro.params;
+const t = T[lang];
+const list = await articlesFor(lang);
+const icons = { home: "🏠", garden: "🌱", energy: "☀️", ev: "🔌" };
+const title = lang === "de" ? `${SITE.name} – Ratgeber für Haus, Garten, Energie & E-Auto` : `${SITE.name} – Guides for Home, Garden, Energy & EV Charging`;
+const description = t.heroText;
+const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: new URL(`/${lang}/`, Astro.site).href, inLanguage: lang }];
+---
+<Base title={title} description={description} lang={lang} alternates={{ de: "/de/", en: "/en/" }} jsonLd={ld}>
+  <div class="wrap">
+    <HeroSearch lang={lang} count={list.length} />
+    <section class="hero hero-check hero-check-2">
+      <div>
+        <span class="kicker">{lang === "de" ? "Spar-Check · 60 Sekunden" : "Savings check · 60 seconds"}</span>
+        <h2 class="section-title">{lang === "de" ? "Wie viel können Sie zu Hause sparen?" : "How much could you save at home?"}</h2>
+        <p class="hero-sub">{t.heroText}</p>
+        <div class="hero-proof">
+          <span>✓ {lang === "de" ? "6 kostenlose Rechner" : "6 free calculators"}</span>
+          <span>✓ {lang === "de" ? "Mit offiziellen Quellen" : "Backed by official sources"}</span>
+          <span>✓ {lang === "de" ? "Regeln Stand 2026" : "Rules updated for 2026"}</span>
+        </div>
+      </div>
+      <div class="check" id="spar-check" data-lang={lang}></div>
+    </section>
+    <HouseExplorer lang={lang} />
+
+    <section class="now-sec">
+      {TASKS.map((_, m) => (
+        <div class="now-month" data-m={m} hidden={m !== 10}>
+          <div class="now-head">
+            <div>
+              <span class="kicker">📅 {CAL[lang].title}</span>
+              <h2 class="section-title">{CAL[lang].nowIn} {MONTH_NAMES[lang][m]}</h2>
+            </div>
+            <a href={`/${lang}/${CAL[lang].hub}/${MONTHS[lang][m]}/`}>{lang === "de" ? `Alle Aufgaben im ${MONTH_NAMES[lang][m]}` : `All ${MONTH_NAMES[lang][m]} jobs`} →</a>
+          </div>
+          <MonthTasks lang={lang} m={m} />
+        </div>
+      ))}
+      <Subscribe lang={lang} compact />
+      <script is:inline>{`(function(){var m=new Date().getMonth();document.querySelectorAll('.now-month').forEach(function(e){e.hidden=+e.dataset.m!==m;});})();`}</script>
+    </section>
+
+    <div class="tools-head">
+      <h2 class="section-title">{lang === "de" ? "Rechnen Sie es selbst aus" : "Work it out yourself"}</h2>
+      <a href={pageUrl("tools", lang)}>{lang === "de" ? "Alle Rechner →" : "All calculators →"}</a>
+    </div>
+    <div class="tools-grid">
+      {TOOLS.map((tl) => <a class="tool-tile" href={`${pageUrl("tools", lang)}#${tl.key}`}><i>{tl.icon}</i><b>{tl[lang][0]}</b><span>{tl[lang][1]}</span></a>)}
+    </div>
+
+    <h2 class="section-title">{t.latest}</h2>
+    <div class="cards feature">
+      {list.slice(0, 2).map((a) => <Card a={a} />)}
+    </div>
+    <div class="cards">
+      {list.slice(2).map((a) => <Card a={a} />)}
+    </div>
+  </div>
+</Base>

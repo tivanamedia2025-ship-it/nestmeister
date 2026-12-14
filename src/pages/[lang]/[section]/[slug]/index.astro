@@ -1,0 +1,22 @@
+---
+import { getCollection } from "astro:content";
+import ArticlePage from "../../../../components/ArticlePage.astro";
+import MonthPage from "../../../../components/MonthPage.astro";
+import { CATEGORIES } from "../../../../lib/site.js";
+import { MONTHS, TEXT } from "../../../../lib/calendar.js";
+
+export async function getStaticPaths() {
+  const all = await getCollection("articles");
+  const articles = all.map((a) => ({
+    params: { lang: a.data.lang, section: CATEGORIES[a.data.category][a.data.lang].slug, slug: a.data.slug },
+    props: { a },
+  }));
+  const months = ["de", "en"].flatMap((lang) =>
+    MONTHS[lang].map((slug, m) => ({ params: { lang, section: TEXT[lang].hub, slug }, props: { month: m } })),
+  );
+  return [...articles, ...months];
+}
+const { a, month } = Astro.props;
+const { lang } = Astro.params;
+---
+{month !== undefined ? <MonthPage lang={lang} m={month} /> : <ArticlePage a={a} />}

@@ -1,0 +1,13 @@
+---
+import Cover from "./Cover.astro";
+import { articleUrl, catByKey, fmtDate } from "../lib/site.js";
+import { readingTime } from "../lib/content.js";
+const { a } = Astro.props;
+const cat = catByKey(a.data.category, a.data.lang);
+---
+<a class="card" href={articleUrl(a)}>
+  <div class="cover"><Cover category={a.data.category} seed={a.data.key} title={a.data.title} /></div>
+  <div class="meta"><b>{cat.name}</b><span>{readingTime(a.body)} {a.data.lang === "de" ? "Min." : "min"}</span></div>
+  <h3>{a.data.title}</h3>
+  <p>{a.data.description}</p>
+</a>

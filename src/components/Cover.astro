@@ -1,0 +1,29 @@
+---
+// Lightweight SVG cover art per category (no external images = fast pages).
+// Replace with real photos later by adding an `image` field if you like.
+import { CATEGORIES } from "../lib/site.js";
+import { illustrationFor } from "../lib/illustrations.js";
+import PHOTOS from "../lib/photos.json";
+const { category, seed = "x", title = "", eager = false } = Astro.props;
+const photo = PHOTOS[seed];
+const art = illustrationFor(seed);
+const color = CATEGORIES[category].color;
+let h = 0;
+for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+const r = (n) => { h = (h * 1103515245 + 12345) >>> 0; return h % n; };
+const circles = Array.from({ length: 5 }, () => ({ x: r(800), y: r(500), s: 60 + r(200), o: (2 + r(6)) / 20 }));
+const icons = {
+  home: "M120 250 300 110l180 140v200H360V330H240v120H120Z",
+  garden: "M300 460V250M300 300c-90 0-140-60-150-150 90 0 150 50 150 150Zm0-40c0-100 60-160 160-170 0 100-60 170-160 170Z",
+  energy: "M300 140a90 90 0 1 0 0.1 0ZM300 60v40M300 380v40M140 230h-40M500 230h-40M190 120l28 28M410 120l-28 28M190 340l28-28M410 340l-28-28",
+  ev: "M150 330l40-110h220l40 110v80H150Zm60 0h180M200 410v30M400 410v30M300 100l-40 70h50l-30 60",
+};
+---
+{photo ? <img class="cover-photo" src={`/img/${seed}-800.webp`} srcset={`/img/${seed}-800.webp 800w, /img/${seed}-1600.webp 1600w`} sizes="(max-width: 700px) 100vw, 400px" width="1600" height="1000" alt={title} loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : "auto"} decoding="async" /> : art ? <div role="img" aria-label={title} style="width:100%;height:100%" set:html={art} /> : <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label={title} style="width:100%;height:100%">
+  <rect width="800" height="500" fill={color} />
+  {circles.map((c) => <circle cx={c.x} cy={c.y} r={c.s} fill="#fff" opacity={c.o} />)}
+  <rect y="380" width="800" height="120" fill="#000" opacity=".08" />
+  <g transform={`translate(${100 + r(300)},20) scale(.95)`} fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity=".92">
+    <path d={icons[category]} />
+  </g>
+</svg>}

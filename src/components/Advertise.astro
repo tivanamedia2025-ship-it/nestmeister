@@ -1,0 +1,154 @@
+---
+// Sales page for brands & agencies (replaces the plain "Werben" text page).
+import { SITE, CATEGORIES, TOOLS } from "../lib/site.js";
+import { ADS } from "../lib/ads.js";
+const { lang } = Astro.props;
+const L = (de, en) => (lang === "de" ? de : en);
+const tool = TOOLS[0];
+---
+<div class="ad-page">
+  <section class="ad-hero wrap">
+    <div>
+      <span class="kicker">{L("Für Marken & Agenturen", "For brands & agencies")}</span>
+      <h1>{L("Erreichen Sie Menschen kurz vor der Kaufentscheidung.", "Reach people right before they buy.")}</h1>
+      <p>{L(
+        "Unsere Leser planen gerade ein Balkonkraftwerk, eine Wallbox, eine Renovierung oder ihren Garten – und rechnen mit unseren Rechnern nach, was es kostet. Genau dort steht Ihre Marke.",
+        "Our readers are planning balcony solar, a wallbox, a renovation or their garden – and use our calculators to work out the cost. That's exactly where your brand appears."
+      )}</p>
+      <div class="ad-cta-row">
+        <a href="#anfrage" class="ad-btn">{L("Kooperation anfragen", "Request a partnership")} →</a>
+        <a href="#formate" class="ad-btn ghost">{L("Formate & Preise", "Formats & prices")}</a>
+      </div>
+      <p class="ad-reply">⏱ {L("Antwort mit Themenvorschlag innerhalb von 48 Stunden", "Reply with a topic proposal within 48 hours")}</p>
+    </div>
+    <div class="ad-stats">
+      <div><b>DE + EN</b><span>{L("Zweisprachig: jeder Beitrag erreicht zwei Märkte", "Bilingual: every piece reaches two markets")}</span></div>
+      <div><b>6</b><span>{L("Interaktive Rechner – auch auf anderen Websites eingebunden", "Interactive calculators – also embedded on other sites")}</span></div>
+      <div><b>4</b><span>{L("Themenwelten mit hoher Kaufabsicht", "Topic areas with high purchase intent")}</span></div>
+      <div><b>100 %</b><span>{L("Transparent gekennzeichnet – so bleibt das Vertrauen der Leser", "Clearly labelled – so readers keep trusting us")}</span></div>
+    </div>
+  </section>
+
+  <section class="wrap ad-sec" id="formate">
+    <h2>{L("Formate & Preise", "Formats & prices")}</h2>
+    <p class="ad-lead">{L("Alle Preise zzgl. ggf. USt. Pakete und Serien auf Anfrage.", "All prices plus VAT if applicable. Packages and series on request.")}</p>
+    <div class="ad-plans">
+      {ADS.formats.map((f) => (
+        <div class={`ad-plan${f.featured ? " featured" : ""}`}>
+          {f.featured && <span class="ad-flag">{L("Nur bei Nestmeister", "Only at Nestmeister")}</span>}
+          <span class="ad-ico">{f.icon}</span>
+          <h3>{f[lang].name}</h3>
+          <div class="ad-price">{L("ab", "from")} {f.price} €<small>{f[lang].unit}</small></div>
+          <p>{f[lang].desc}</p>
+          <ul>{f[lang].incl.map((x) => <li>{x}</li>)}</ul>
+          <a href={`#anfrage`} data-format={f.id} class="ad-pick">{L("Dieses Format anfragen", "Request this format")} →</a>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap ad-sec ad-split">
+    <div>
+      <h2>{L("Rechner-Sponsoring: Ihre Marke im Moment der Entscheidung", "Calculator sponsorship: your brand at the moment of decision")}</h2>
+      <p>{L(
+        "Wer unseren Balkonkraftwerk-Rechner nutzt, hat gerade ausgerechnet, dass sich eine Anlage lohnt. Als Partner erscheint Ihre Marke direkt unter dem Ergebnis – auf Nestmeister und auf jeder Website, die den Rechner einbindet.",
+        "Anyone using our balcony solar calculator has just worked out that it pays off. As a partner, your brand appears right below the result – on Nestmeister and on every site that embeds the calculator."
+      )}</p>
+      <ul class="ad-checks">
+        <li>{L("Exklusiv: nur ein Partner pro Rechner", "Exclusive: one partner per calculator")}</li>
+        <li>{L("Logo, ein Satz und Link (gekennzeichnet als Anzeige)", "Logo, one line and link (labelled as an ad)")}</li>
+        <li>{L("Reichweite wächst mit jeder Einbindung", "Reach grows with every embed")}</li>
+      </ul>
+    </div>
+    <div class="ad-mock" aria-hidden="true">
+      <div class="calc-head"><span class="calc-badge">{L("Rechner", "Calculator")}</span><div class="ad-mock-t">{tool[lang][0]}</div></div>
+      <div class="ad-mock-res"><span>{L("Ersparnis pro Jahr", "Savings per year")}</span><b>152 €</b><span>{L("Amortisiert nach", "Pays back after")}</span><b>3,0 {L("Jahren", "years")}</b></div>
+      <div class="ad-mock-sponsor"><small>{L("Anzeige · Präsentiert von", "Ad · Presented by")}</small><div><span class="ad-logo">{L("Ihre Marke", "Your brand")}</span> {L("Komplettsets mit 800-W-Wechselrichter →", "Complete kits with 800 W inverter →")}</div></div>
+    </div>
+  </section>
+
+  <section class="wrap ad-sec">
+    <h2>{L("Passende Themen & typische Partner", "Matching topics & typical partners")}</h2>
+    <div class="ad-topics">
+      {Object.keys(CATEGORIES).map((k) => (
+        <div><b>{CATEGORIES[k][lang].name}</b><span>{ADS.partners[k][lang]}</span></div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap ad-sec">
+    <h2>{L("So läuft eine Kooperation ab", "How a partnership works")}</h2>
+    <ol class="ad-steps">
+      <li><b>{L("Anfrage", "Request")}</b><span>{L("Formular unten ausfüllen – dauert 1 Minute.", "Fill in the form below – takes 1 minute.")}</span></li>
+      <li><b>{L("Themenvorschlag", "Topic proposal")}</b><span>{L("Innerhalb von 48 h mit passendem Artikel bzw. Rechner.", "Within 48 h, with a matching article or calculator.")}</span></li>
+      <li><b>{L("Text & Freigabe", "Draft & approval")}</b><span>{L("Wir schreiben (oder prüfen Ihren Text) – Sie geben frei.", "We write (or review your draft) – you approve.")}</span></li>
+      <li><b>{L("Veröffentlichung", "Publication")}</b><span>{L("Gekennzeichnet, indexiert, mit Link zur Live-URL.", "Labelled, indexed, with the live URL sent to you.")}</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap ad-sec ad-split">
+    <div>
+      <h2>{L("Häufige Fragen von Marken & Agenturen", "FAQ for brands & agencies")}</h2>
+      {ADS.faq.map((f) => <details class="ad-faq"><summary>{f[lang][0]}</summary><p>{f[lang][1]}</p></details>)}
+    </div>
+
+    <form class="ad-form" id="anfrage" onsubmit="return false">
+      <h2>{L("Kooperation anfragen", "Request a partnership")}</h2>
+      <p class="ad-lead">{L("Kein Konto, keine Daten bei uns gespeichert – das Formular erstellt eine fertige E-Mail an", "No account, nothing stored on our side – the form prepares a ready-to-send email to")} <b>{SITE.email}</b>.</p>
+      <fieldset>
+        <legend>{L("Format", "Format")}</legend>
+        <div class="ad-radios">
+          {ADS.formats.map((f, i) => <label><input type="radio" name="format" value={f[lang].name} data-id={f.id} checked={i === 0} />{f.icon} {f[lang].name}</label>)}
+        </div>
+      </fieldset>
+      <div class="ad-two">
+        <label>{L("Themenbereich", "Topic area")}<select name="topic">{Object.keys(CATEGORIES).map((k) => <option>{CATEGORIES[k][lang].name}</option>)}</select></label>
+        <label>{L("Sprache", "Language")}<select name="lang"><option>{L("Deutsch", "German")}</option><option>{L("Englisch", "English")}</option><option>{L("Beide", "Both")}</option></select></label>
+      </div>
+      <div class="ad-two">
+        <label>{L("Firma / Agentur", "Company / agency")}<input name="company" required /></label>
+        <label>{L("Ihr Name", "Your name")}<input name="name" required /></label>
+      </div>
+      <div class="ad-two">
+        <label>{L("Ziel-URL", "Target URL")}<input name="url" type="url" placeholder="https://" /></label>
+        <label>{L("Wunschtermin", "Preferred date")}<input name="month" type="month" /></label>
+      </div>
+      <label>{L("Nachricht (optional)", "Message (optional)")}<textarea name="msg" rows="3"></textarea></label>
+      <button type="submit" class="ad-btn" style="width:100%">{L("E-Mail-Anfrage öffnen", "Open email request")} →</button>
+      <p class="ad-alt" hidden>{L("Kein E-Mail-Programm? Text kopieren und an", "No email app? Copy the text and send it to")} <b>{SITE.email}</b> {L("senden:", "")} <button type="button" class="ad-copy">{L("Text kopieren", "Copy text")}</button></p>
+    </form>
+  </section>
+</div>
+
+<script is:inline define:vars={{ email: SITE.email, lang }}>
+  const form = document.getElementById("anfrage");
+  const L = (de, en) => (lang === "de" ? de : en);
+  document.querySelectorAll(".ad-pick").forEach((a) => a.addEventListener("click", () => {
+    const r = form.querySelector(`input[data-id="${a.dataset.format}"]`); if (r) r.checked = true;
+  }));
+  const build = () => {
+    const d = Object.fromEntries(new FormData(form));
+    const subject = `${L("Kooperationsanfrage", "Partnership request")}: ${d.format} – ${d.company || ""}`;
+    const body = [
+      `${L("Format", "Format")}: ${d.format}`,
+      `${L("Themenbereich", "Topic area")}: ${d.topic}`,
+      `${L("Sprache", "Language")}: ${d.lang}`,
+      `${L("Firma", "Company")}: ${d.company}`,
+      `${L("Name", "Name")}: ${d.name}`,
+      `${L("Ziel-URL", "Target URL")}: ${d.url || "-"}`,
+      `${L("Wunschtermin", "Preferred date")}: ${d.month || "-"}`,
+      "", d.msg || "",
+    ].join("\n");
+    return { subject, body };
+  };
+  form.addEventListener("submit", () => {
+    if (!form.reportValidity()) return;
+    const { subject, body } = build();
+    location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    form.querySelector(".ad-alt").hidden = false;
+  });
+  form.querySelector(".ad-copy").addEventListener("click", async (e) => {
+    const { subject, body } = build();
+    try { await navigator.clipboard.writeText(`${subject}\n\n${body}`); e.target.textContent = L("Kopiert ✓", "Copied ✓"); } catch {}
+  });
+</script>

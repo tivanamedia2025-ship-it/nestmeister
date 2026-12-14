@@ -1,0 +1,18 @@
+---
+import { TEXT } from "../lib/calendar.js";
+const { lang, compact = false } = Astro.props;
+const t = TEXT[lang];
+const file = lang === "de" ? "kalender.ics" : "calendar.ics";
+const https = new URL(`/${lang}/${file}`, Astro.site).href;
+const webcal = https.replace(/^https?:/, "webcal:");
+const google = `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}`;
+---
+<div class={`cal-sub${compact ? " compact" : ""}`}>
+  <div class="cal-sub-t">📅 <b>{t.subscribe}</b></div>
+  {!compact && <p>{t.subNote}</p>}
+  <div class="cal-sub-btns">
+    <a class="cal-btn" href={google} target="_blank" rel="noopener">{t.google}</a>
+    <a class="cal-btn ghost" href={webcal}>{t.apple}</a>
+    <a class="cal-btn ghost" href={`/${lang}/${file}`} download>{t.download}</a>
+  </div>
+</div>

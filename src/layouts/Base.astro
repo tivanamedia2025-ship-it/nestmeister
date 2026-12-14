@@ -1,0 +1,108 @@
+---
+import "../styles/global.css";
+import { SITE, T, CATEGORIES, PAGES, pageUrl } from "../lib/site.js";
+import { ADS_ENABLED } from "../lib/ads.js";
+const { title, description, lang, alternates = {}, jsonLd = [], ogType = "website", noindex = false, ogImagePath } = Astro.props;
+const site = Astro.site;
+const canonical = new URL(Astro.url.pathname, site).href;
+const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const t = T[lang];
+const other = lang === "de" ? "en" : "de";
+const otherUrl = alternates[other] || `/${other}/`;
+const ogImage = new URL(ogImagePath || `/og-${lang}.png`, site).href;
+const orgLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: SITE.name,
+  url: site.href,
+  logo: new URL("/favicon.svg", site).href,
+  email: SITE.email,
+};
+const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: new URL(`/${lang}/`, site).href,
+  potentialAction: { "@type": "SearchAction", target: new URL(`/${lang}/?q={search_term_string}`, site).href, "query-input": "required name=search_term_string" } };
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
+  {Object.entries(alternates).map(([l, u]) => (
+    <link rel="alternate" hreflang={l} href={new URL(u, site).href} />
+  ))}
+  {alternates.de && <link rel="alternate" hreflang="x-default" href={new URL(alternates.de, site).href} />}
+  <meta property="og:type" content={ogType} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:site_name" content={SITE.name} />
+  <meta property="og:locale" content={lang === "de" ? "de_DE" : "en_GB"} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title={`${SITE.name} (${lang.toUpperCase()})`} href={`/${lang}/rss.xml`} />
+  <meta name="theme-color" content="#f6f2ea" />
+  <script type="application/ld+json" set:html={JSON.stringify([orgLd, siteLd, ...jsonLd])} />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a href={`/${lang}/`} class="brand" aria-label={SITE.name}>
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z" fill="#2d3a2e"/><path d="M11 28v-7a5 5 0 0 1 10 0v7" fill="#e7b34a"/></svg>
+        <span>{SITE.name}</span>
+      </a>
+      <nav class="main-nav" aria-label={t.topics}>
+        {Object.keys(CATEGORIES).map((k) => (
+          <a href={`/${lang}/${CATEGORIES[k][lang].slug}/`}>{CATEGORIES[k][lang].name}</a>
+        ))}
+        <a class="nav-tools" href={pageUrl("calendar", lang)}>{lang === "de" ? "📅 Kalender" : "📅 Calendar"}</a>
+        <a class="nav-tools" href={pageUrl("tools", lang)}>{lang === "de" ? "🧮 Rechner" : "🧮 Calculators"}</a>
+      </nav>
+      {ADS_ENABLED && <a class="brand-link" href={pageUrl("advertise", lang)}>{lang === "de" ? "Für Marken" : "For brands"}</a>}
+      <button type="button" class="search-btn" data-search aria-label={lang === "de" ? "Suchen" : "Search"}>🔎 <span>{lang === "de" ? "Frag Nestmeister" : "Ask Nestmeister"}</span><kbd>/</kbd></button>
+      <a class="lang-switch" href={otherUrl} hreflang={other} lang={other}>{t.switchLang}</a>
+    </div>
+  </header>
+  <main id="main">
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="brand"><span>{SITE.name}</span></div>
+        <p>{SITE.tagline[lang]}</p>
+      </div>
+      <div>
+        <h3>{t.topics}</h3>
+        {Object.keys(CATEGORIES).map((k) => <a href={`/${lang}/${CATEGORIES[k][lang].slug}/`}>{CATEGORIES[k][lang].name}</a>)}
+      </div>
+      <div>
+        <h3>{t.company}</h3>
+        <a href={pageUrl("calendar", lang)}>{lang === "de" ? "Jahreskalender" : "Year calendar"}</a>
+        <a href={pageUrl("tools", lang)}>{lang === "de" ? "Rechner" : "Calculators"}</a>
+        <a href={pageUrl("about", lang)}>{lang === "de" ? "Über uns" : "About us"}</a>
+        <a href={pageUrl("editorial", lang)}>{lang === "de" ? "Redaktionelle Richtlinien" : "Editorial policy"}</a>
+        {ADS_ENABLED && <a href={pageUrl("advertise", lang)}>{lang === "de" ? "Werben & Kooperationen" : "Advertise & partnerships"}</a>}
+        <a href={pageUrl("contact", lang)}>{lang === "de" ? "Kontakt" : "Contact"}</a>
+      </div>
+      <div>
+        <h3>{t.legal}</h3>
+        <a href={pageUrl("imprint", lang)}>{lang === "de" ? "Impressum" : "Legal notice"}</a>
+        <a href={pageUrl("privacy", lang)}>{lang === "de" ? "Datenschutz" : "Privacy"}</a>
+        <a href="#" data-consent-reset>{lang === "de" ? "Cookie-Einstellungen" : "Cookie settings"}</a>
+      </div>
+    </div>
+    <div class="wrap copy">© {new Date().getFullYear()} {SITE.name}</div>
+  </footer>
+  <script is:inline src="/calc.js" defer></script>
+  <script is:inline src="/check.js" defer></script>
+  <script is:inline src="/search.js" defer></script>
+  <script is:inline src="/consent.js" defer></script>
+</body>
+</html>

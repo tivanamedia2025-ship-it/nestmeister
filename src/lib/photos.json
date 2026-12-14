@@ -1,0 +1,172 @@
+{
+  "balcony-storage": {
+    "id": "",
+    "slug": "7WzD2mTRWK8",
+    "author": "Sergio Martins"
+  },
+  "bathroom-mould": {
+    "id": "",
+    "slug": "su0bkpknYpU",
+    "author": "Mayur Roxan"
+  },
+  "bidirectional-charging": {
+    "id": "",
+    "slug": "A0L8U-GTL-8",
+    "author": "Andersen EV"
+  },
+  "bleed-radiator": {
+    "id": "",
+    "slug": "AGq9nhgaMRQ",
+    "author": "Yuanzheng Xiang"
+  },
+  "composting": {
+    "id": "",
+    "slug": "-SiJE7NM7q0",
+    "author": "Jeffrey Claeys"
+  },
+  "draught-proofing": {
+    "id": "",
+    "slug": "6iTJzT2sRBs",
+    "author": "Rob Wingate"
+  },
+  "dynamic-tariff": {
+    "id": "",
+    "slug": "0MKzwPmehRE",
+    "author": "Jon Moore"
+  },
+  "ev-battery": {
+    "id": "",
+    "slug": "xfaYAsMV1p8",
+    "author": "CHUTTERSNAP"
+  },
+  "ev-charging-costs": {
+    "id": "",
+    "slug": "YawPVmsnCbw",
+    "author": "Zaptec"
+  },
+  "ev-winter": {
+    "id": "",
+    "slug": "FpF3kSekM20",
+    "author": "Yannik Zimmermann"
+  },
+  "heat-pump-cost": {
+    "id": "",
+    "slug": "kblddocwPa0",
+    "author": "alpha innotec"
+  },
+  "heating-costs": {
+    "id": "",
+    "slug": "ihx1LdtnGXw",
+    "author": "Julian Hochgesang"
+  },
+  "hedge-trimming": {
+    "id": "",
+    "slug": "ovToAyZ2x6s",
+    "author": "Jutta Elisabeth"
+  },
+  "hydraulic-balancing": {
+    "id": "",
+    "slug": "N6KVqGA44ZI",
+    "author": "e24"
+  },
+  "indoor-humidity": {
+    "id": "",
+    "slug": "yeN9XfiUafY",
+    "author": "Danielle Dolson"
+  },
+  "laminate-flooring": {
+    "id": "",
+    "slug": "Odg3JHAROYM",
+    "author": "Maria Kovalets"
+  },
+  "lawn-scarifying": {
+    "id": "",
+    "slug": "l1bt-UFzLdE",
+    "author": "Carl Tronders"
+  },
+  "lawn-sowing": {
+    "id": "",
+    "slug": "LmyPLbbUWhA",
+    "author": "Ochir-Erdene Oyunmedeg"
+  },
+  "plug-in-solar": {
+    "id": "",
+    "slug": "kS2rEtx-JoU",
+    "author": "Yuma Solar"
+  },
+  "raised-bed": {
+    "id": "",
+    "slug": "SI4hH-e76g8",
+    "author": "Emma Renly"
+  },
+  "raised-bed-planting": {
+    "id": "",
+    "slug": "SXztF2mpCTA",
+    "author": "Kiara Martin"
+  },
+  "rose-pruning": {
+    "id": "",
+    "slug": "MBBqt_SDQgI",
+    "author": "Tatiana Zhukova"
+  },
+  "save-electricity": {
+    "id": "",
+    "slug": "ynfmVbvunQU",
+    "author": "Isabella Fischer"
+  },
+  "sealant-renewal": {
+    "id": "",
+    "slug": "PibraWHb4h8",
+    "author": "Jared Rice"
+  },
+  "socket-charging": {
+    "id": "",
+    "slug": "2n7ugRl1YsQ",
+    "author": "Zaptec"
+  },
+  "solar-cost": {
+    "id": "",
+    "slug": "9CalgkSRZb8",
+    "author": "Vivint Solar"
+  },
+  "solar-surplus-charging": {
+    "id": "",
+    "slug": "WOxNF-Vni0U",
+    "author": "Sergej"
+  },
+  "tomatoes": {
+    "id": "",
+    "slug": "4LiUI-Y2mI8",
+    "author": "Dan Gold"
+  },
+  "vinyl-flooring": {
+    "id": "",
+    "slug": "kffkjgreORE",
+    "author": "Julia"
+  },
+  "wall-mould": {
+    "id": "",
+    "slug": "1qeTU99G07Q",
+    "author": "Hydra 4x"
+  },
+  "wall-painting": {
+    "id": "",
+    "slug": "Cl-OpYWFFm0",
+    "author": "Theme Photos"
+  },
+  "wallbox-grant": {
+    "id": "",
+    "slug": "LP9D8zD4Xmw",
+    "author": "dcbel"
+  },
+  "wallbox-install": {
+    "id": "",
+    "slug": "VX6oILb_64k",
+    "author": "dcbel"
+  },
+  "wallpaper-removal": {
+    "id": "",
+    "slug": "c2thq3SXJiA",
+    "author": "charlesdeluvio"
+  }
+}

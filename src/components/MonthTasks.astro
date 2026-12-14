@@ -1,0 +1,23 @@
+---
+import { TASKS, TEXT } from "../lib/calendar.js";
+import { CATEGORIES } from "../lib/site.js";
+import { getCollection } from "astro:content";
+const { lang, m } = Astro.props;
+const arts = await getCollection("articles", (a) => a.data.lang === lang);
+const urlFor = (key) => { const a = arts.find((x) => x.data.key === key); return a ? `/${lang}/${CATEGORIES[a.data.category][lang].slug}/${a.data.slug}/` : null; };
+---
+<ul class="mt-list">
+  {TASKS[m].map((x) => {
+    const u = x.guide && urlFor(x.guide);
+    return (
+      <li>
+        <span class="mt-ico">{x.icon}</span>
+        <div>
+          <b>{x[lang][0]}</b>
+          <p>{x[lang][1]}</p>
+          {u && <a href={u}>{TEXT[lang].guide} →</a>}
+        </div>
+      </li>
+    );
+  })}
+</ul>
