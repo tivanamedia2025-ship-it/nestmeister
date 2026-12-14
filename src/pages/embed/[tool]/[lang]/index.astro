@@ -1,6 +1,9 @@
 ---
 // Minimal embeddable calculator page (used in other sites' iframes).
+import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource-variable/source-serif-4/opsz.css";
 import "../../../../styles/global.css";
+import "../../../../styles/brand.css";
 import { TOOLS, LANGS } from "../../../../lib/site.js";
 export function getStaticPaths() {
   return TOOLS.flatMap((t) => LANGS.map((lang) => ({ params: { tool: t.key, lang }, props: { t } })));

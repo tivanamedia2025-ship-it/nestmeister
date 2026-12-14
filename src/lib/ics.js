@@ -25,7 +25,7 @@ export function buildIcs(lang, site) {
   TASKS.forEach((tasks, m) => {
     const mm = String(m + 1).padStart(2, "0");
     const url = new URL(`/${lang}/${t.hub}/${MONTHS[lang][m]}/`, site).href;
-    const desc = tasks.map((x) => `${x.icon} ${x[lang][0]}`).join("\n") + `\n\n${url}`;
+    const desc = tasks.map((x) => `• ${x[lang][0]}`).join("\n") + `\n\n${url}`;
     lines.push(
       "BEGIN:VEVENT",
       `UID:nestmeister-${lang}-${mm}@nestmeister.de`,
@@ -33,7 +33,7 @@ export function buildIcs(lang, site) {
       `DTSTART;VALUE=DATE:2026${mm}01`,
       `DTEND;VALUE=DATE:2026${mm}02`,
       "RRULE:FREQ=YEARLY",
-      `SUMMARY:${esc(`🏡 ${t.nowIn} ${MONTH_NAMES[lang][m]} – Nestmeister`)}`,
+      `SUMMARY:${esc(`${t.nowIn} ${MONTH_NAMES[lang][m]} – Nestmeister`)}`,
       `DESCRIPTION:${esc(desc)}`,
       `URL:${url}`,
       "TRANSP:TRANSPARENT",

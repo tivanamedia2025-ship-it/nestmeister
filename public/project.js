@@ -113,10 +113,10 @@
   var card = el("section", "pm-card");
   card.setAttribute("aria-label", L.badge);
   card.innerHTML =
-    '<div class="pm-card-t"><span class="pm-badge">🛠 ' + L.badge + '</span><h2>' + L.title + '</h2><p>' + L.text + '</p>' +
-    '<div class="pm-chips"><span>✓ ' + steps.length + " " + L.steps + "</span>" + (mats.length ? "<span>🛒 " + mats.length + " " + L.items + "</span>" : "") + "<span>☕ " + L.pause + "</span></div></div>" +
+    '<div class="pm-card-t"><span class="pm-badge">' + NMI("hammer") + ' ' + L.badge + '</span><h2>' + L.title + '</h2><p>' + L.text + '</p>' +
+    '<div class="pm-chips"><span>✓ ' + steps.length + " " + L.steps + "</span>" + (mats.length ? "<span>" + NMI("shopping-cart") + " " + mats.length + " " + L.items + "</span>" : "") + "<span>" + NMI("coffee") + " " + L.pause + "</span></div></div>" +
     '<div class="pm-card-a"><div class="pm-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5"/><circle class="pm-ring-v" cx="18" cy="18" r="15.5"/></svg><b></b></div>' +
-    '<button type="button" class="pm-go"></button>' + (mats.length ? '<button type="button" class="pm-list-b">🛒 ' + L.list + "</button>" : "") + "</div>";
+    '<button type="button" class="pm-go"></button>' + (mats.length ? '<button type="button" class="pm-list-b">' + NMI("shopping-cart") + ' ' + L.list + "</button>" : "") + "</div>";
   var anchor = main.querySelector(".summary") || main.querySelector(".answer");
   if (anchor) anchor.after(card); else main.insertBefore(card, prose);
   var go = card.querySelector(".pm-go");
@@ -136,7 +136,7 @@
     '<div class="pm-bar">' + steps.map(function () { return "<i></i>"; }).join("") + "</div>" +
     '<div class="pm-dock-in"><span class="pm-lbl"></span>' +
     '<button type="button" class="pm-d-next">' + L.next + " ↓</button>" +
-    (mats.length ? '<button type="button" class="pm-d-list">🛒 <span></span></button>' : "") +
+    (mats.length ? '<button type="button" class="pm-d-list">' + NMI("shopping-cart") + ' <span></span></button>' : "") +
     ("wakeLock" in navigator ? '<button type="button" class="pm-d-wake" aria-pressed="false">☀ ' + L.wake + "</button>" : "") +
     '<button type="button" class="pm-d-x" aria-label="' + L.close + '" title="' + L.close + '">✕</button></div>';
   document.body.appendChild(dock);
@@ -167,7 +167,7 @@
   function openSheet() {
     if (!sheet) {
       sheet = el("dialog", "pm-sheet");
-      sheet.innerHTML = '<div class="pm-sh-h"><b>🛒 ' + L.sheet + '</b><button type="button" class="pm-sh-x" aria-label="' + L.closeSheet + '">✕</button></div><p class="pm-sh-n">' + L.sheetNote + '</p><ul class="pm-sh-l"></ul>' +
+      sheet.innerHTML = '<div class="pm-sh-h"><b>' + NMI("shopping-cart") + ' ' + L.sheet + '</b><button type="button" class="pm-sh-x" aria-label="' + L.closeSheet + '">✕</button></div><p class="pm-sh-n">' + L.sheetNote + '</p><ul class="pm-sh-l"></ul>' +
         '<div class="pm-sh-f"><button type="button" data-a="copy">' + L.copy + "</button>" + (navigator.share ? '<button type="button" data-a="share">' + L.share + "</button>" : "") + '<button type="button" data-a="print">' + L.print + "</button></div>";
       var ul = sheet.querySelector(".pm-sh-l");
       mats.forEach(function (m, i) {
@@ -211,7 +211,7 @@
     go.textContent = all ? "↺ " + L.restart : done ? L.resume + " " + (n + 1) + " " + L.of + " " + steps.length + " →" : L.start + " →";
     // dock
     [].forEach.call(dock.querySelectorAll(".pm-bar i"), function (b, i) { b.className = has(st.s, i) ? "on" : i === n ? "now" : ""; });
-    dock.querySelector(".pm-lbl").innerHTML = all ? "🎉 " + L.done : "<b>" + L.step + " " + (n + 1) + "</b> " + L.of + " " + steps.length + (done ? " · " + done + " ✓" : "");
+    dock.querySelector(".pm-lbl").innerHTML = all ? NMI("party-popper") + " " + L.done : "<b>" + L.step + " " + (n + 1) + "</b> " + L.of + " " + steps.length + (done ? " · " + done + " ✓" : "");
     dock.querySelector(".pm-d-next").textContent = all ? (document.querySelector(".next-step") ? L.goOn + " →" : "↺ " + L.restart) : L.next + " ↓";
     if (dl) dl.querySelector("span").textContent = st.m.length + "/" + mats.length;
     dock.classList.toggle("pm-all", all);

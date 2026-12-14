@@ -1,4 +1,5 @@
 ---
+import Icon from "../../components/Icon.astro";
 import Base from "../../layouts/Base.astro";
 import Card from "../../components/Card.astro";
 import { SITE, T, CATEGORIES, TOOLS, pageUrl } from "../../lib/site.js";
@@ -12,7 +13,6 @@ export const getStaticPaths = () => [{ params: { lang: "de" } }, { params: { lan
 const { lang } = Astro.params;
 const t = T[lang];
 const list = await articlesFor(lang);
-const icons = { home: "🏠", garden: "🌱", energy: "☀️", ev: "🔌" };
 const title = lang === "de" ? `${SITE.name} – Ratgeber für Haus, Garten, Energie & E-Auto` : `${SITE.name} – Guides for Home, Garden, Energy & EV Charging`;
 const description = t.heroText;
 const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: new URL(`/${lang}/`, Astro.site).href, inLanguage: lang }];
@@ -26,9 +26,9 @@ const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.n
         <h2 class="section-title">{lang === "de" ? "Wie viel können Sie zu Hause sparen?" : "How much could you save at home?"}</h2>
         <p class="hero-sub">{t.heroText}</p>
         <div class="hero-proof">
-          <span>✓ {lang === "de" ? "6 kostenlose Rechner" : "6 free calculators"}</span>
-          <span>✓ {lang === "de" ? "Mit offiziellen Quellen" : "Backed by official sources"}</span>
-          <span>✓ {lang === "de" ? "Regeln Stand 2026" : "Rules updated for 2026"}</span>
+          <span><Icon name="check" />{lang === "de" ? "6 kostenlose Rechner" : "6 free calculators"}</span>
+          <span><Icon name="check" />{lang === "de" ? "Mit offiziellen Quellen" : "Backed by official sources"}</span>
+          <span><Icon name="check" />{lang === "de" ? "Regeln Stand 2026" : "Rules updated for 2026"}</span>
         </div>
       </div>
       <div class="check" id="spar-check" data-lang={lang}></div>
@@ -40,7 +40,7 @@ const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.n
         <div class="now-month" data-m={m} hidden={m !== 10}>
           <div class="now-head">
             <div>
-              <span class="kicker">📅 {CAL[lang].title}</span>
+              <span class="kicker">{CAL[lang].title}</span>
               <h2 class="section-title">{CAL[lang].nowIn} {MONTH_NAMES[lang][m]}</h2>
             </div>
             <a href={`/${lang}/${CAL[lang].hub}/${MONTHS[lang][m]}/`}>{lang === "de" ? `Alle Aufgaben im ${MONTH_NAMES[lang][m]}` : `All ${MONTH_NAMES[lang][m]} jobs`} →</a>
@@ -57,7 +57,7 @@ const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.n
       <a href={pageUrl("tools", lang)}>{lang === "de" ? "Alle Rechner →" : "All calculators →"}</a>
     </div>
     <div class="tools-grid">
-      {TOOLS.map((tl) => <a class="tool-tile" href={`${pageUrl("tools", lang)}#${tl.key}`}><i>{tl.icon}</i><b>{tl[lang][0]}</b><span>{tl[lang][1]}</span></a>)}
+      {TOOLS.map((tl) => <a class="tool-tile" href={`${pageUrl("tools", lang)}#${tl.key}`}><i><Icon name={tl.icon} /></i><b>{tl[lang][0]}</b><span>{tl[lang][1]}</span></a>)}
     </div>
 
     <h2 class="section-title">{t.latest}</h2>

@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 // Sales page for brands & agencies (replaces the plain "Werben" text page).
 import { SITE, CATEGORIES, TOOLS } from "../lib/site.js";
 import { ADS } from "../lib/ads.js";
@@ -36,7 +37,7 @@ const tool = TOOLS[0];
       {ADS.formats.map((f) => (
         <div class={`ad-plan${f.featured ? " featured" : ""}`}>
           {f.featured && <span class="ad-flag">{L("Nur bei Nestmeister", "Only at Nestmeister")}</span>}
-          <span class="ad-ico">{f.icon}</span>
+          <span class="ad-ico"><Icon name={f.icon} /></span>
           <h3>{f[lang].name}</h3>
           <div class="ad-price">{L("ab", "from")} {f.price} €<small>{f[lang].unit}</small></div>
           <p>{f[lang].desc}</p>
@@ -98,7 +99,7 @@ const tool = TOOLS[0];
       <fieldset>
         <legend>{L("Format", "Format")}</legend>
         <div class="ad-radios">
-          {ADS.formats.map((f, i) => <label><input type="radio" name="format" value={f[lang].name} data-id={f.id} checked={i === 0} />{f.icon} {f[lang].name}</label>)}
+          {ADS.formats.map((f, i) => <label><input type="radio" name="format" value={f[lang].name} data-id={f.id} checked={i === 0} /><Icon name={f.icon} /> {f[lang].name}</label>)}
         </div>
       </fieldset>
       <div class="ad-two">

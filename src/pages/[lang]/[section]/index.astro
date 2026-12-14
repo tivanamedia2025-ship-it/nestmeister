@@ -1,4 +1,5 @@
 ---
+import Icon from "../../../components/Icon.astro";
 // Handles both category pages (/de/garten/) and static pages (/de/werben/).
 import Base from "../../../layouts/Base.astro";
 import Card from "../../../components/Card.astro";
@@ -139,7 +140,7 @@ if (isTools) ld.push({
             {hubSeason.map(({ m, items }) => (
               <div class={`hs-m${items.length ? "" : " empty"}`} data-m={m}>
                 <a class="hs-name" href={`/${lang}/${CAL[lang].hub}/${MONTHS[lang][m]}/`}>{MONTH_NAMES[lang][m].slice(0, 3)}</a>
-                <ul>{items.map((x) => <li title={x[lang][1]}><span aria-hidden="true">{x.icon}</span> {x[lang][0]}</li>)}</ul>
+                <ul>{items.map((x) => <li title={x[lang][1]}><Icon name={x.icon} /> {x[lang][0]}</li>)}</ul>
               </div>
             ))}
           </div>
@@ -171,7 +172,7 @@ if (isTools) ld.push({
         {TASKS.map((tasks, m) => (
           <a class="cal-month" data-m={m} href={`/${lang}/${CAL[lang].hub}/${MONTHS[lang][m]}/`}>
             <b>{MONTH_NAMES[lang][m]}</b>
-            <ul>{tasks.slice(0, 3).map((x) => <li>{x.icon} {x[lang][0]}</li>)}</ul>
+            <ul>{tasks.slice(0, 3).map((x) => <li><Icon name={x.icon} /> {x[lang][0]}</li>)}</ul>
             <span>+ {tasks.length - 3} {lang === "de" ? "weitere" : "more"} →</span>
           </a>
         ))}
@@ -188,7 +189,7 @@ if (isTools) ld.push({
         <p>{page.description}</p>
       </header>
       <div class="tools-grid">
-        {TOOLS.map((tl) => <a class="tool-tile" href={`#${tl.key}`}><i>{tl.icon}</i><b>{tl[lang][0]}</b><span>{tl[lang][1]}</span></a>)}
+        {TOOLS.map((tl) => <a class="tool-tile" href={`#${tl.key}`}><i><Icon name={tl.icon} /></i><b>{tl[lang][0]}</b><span>{tl[lang][1]}</span></a>)}
       </div>
       <div style="max-width:900px;margin:0 auto">
         {TOOLS.map((tl) => <div class="calc" id={tl.key} data-tool={tl.key} data-lang={lang}></div>)}

@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 // "Hausrundgang": photo tiles for areas of the home, each opening a panel with its guides.
 import { getCollection } from "astro:content";
 import { ZONES } from "../lib/zones.js";
@@ -9,8 +10,8 @@ const { lang } = Astro.props;
 const arts = await getCollection("articles", (a) => a.data.lang === lang);
 const byKey = Object.fromEntries(arts.map((a) => [a.data.key, a]));
 const L = lang === "de"
-  ? { kicker: "🏡 Hausrundgang", h2: "Ihr Zuhause, Raum für Raum", p: "Tippen Sie auf einen Bereich im Haus – wir zeigen Ihnen die passenden Anleitungen.", pick: "Bereich wählen", n: "Anleitungen", min: "Min.", hub: "Zum Themenbereich", all: "Alle Themen:" }
-  : { kicker: "🏡 Home tour", h2: "Your home, room by room", p: "Tap any part of the house – we'll show you the guides that fit.", pick: "Choose an area", n: "guides", min: "min", hub: "Open topic hub", all: "All topics:" };
+  ? { kicker: "Hausrundgang", h2: "Ihr Zuhause, Raum für Raum", p: "Tippen Sie auf einen Bereich im Haus – wir zeigen Ihnen die passenden Anleitungen.", pick: "Bereich wählen", n: "Anleitungen", min: "Min.", hub: "Zum Themenbereich", all: "Alle Themen:" }
+  : { kicker: "Home tour", h2: "Your home, room by room", p: "Tap any part of the house – we'll show you the guides that fit.", pick: "Choose an area", n: "guides", min: "min", hub: "Open topic hub", all: "All topics:" };
 const zones = ZONES.map((z) => ({ ...z, arts: z.keys.map((k) => byKey[k]).filter(Boolean) }));
 ---
 <section class="hx" data-hx aria-labelledby="hx-h">
@@ -25,14 +26,14 @@ const zones = ZONES.map((z) => ({ ...z, arts: z.keys.map((k) => byKey[k]).filter
         <button type="button" class="hx-tile hx-spot" data-z={z.z} role="tab" aria-label={z[lang].name}>
           <img src={`/img/${z.img}-800.webp`} alt="" loading="lazy" decoding="async" width="800" height="500" />
           <span class="hx-num">{i + 1}</span>
-          <span class="hx-lbl">{z.ico} {z[lang].name}</span>
+          <span class="hx-lbl">{z[lang].name}</span>
         </button>
       ))}
     </div>
     <div class="hx-panels">
       {zones.map((z) => (
         <div class="hx-panel" data-z={z.z} role="tabpanel">
-          <div class="hx-ptop"><span class="hx-ico">{z.ico}</span><div><b>{z[lang].name}</b><small>{z.arts.length} {L.n}</small></div></div>
+          <div class="hx-ptop"><span class="hx-ico"><Icon name={z.ico} /></span><div><b>{z[lang].name}</b><small>{z.arts.length} {L.n}</small></div></div>
           <p>{z[lang].desc}</p>
           <ul>{z.arts.map((a) => <li><a href={articleUrl(a)}><span>{a.data.title.split(":")[0]}</span><em>{readingTime(a.body)} {L.min} →</em></a></li>)}</ul>
           <a class="hx-hub" href={`/${lang}/${CATEGORIES[z.cat][lang].slug}/`}>{L.hub}: {CATEGORIES[z.cat][lang].name} →</a>

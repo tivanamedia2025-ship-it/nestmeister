@@ -27,7 +27,8 @@ Cloudflare Pages builds and deploys automatically on every push to `main`
 | Photos | `public/img/<key>-800.webp` and `<key>-1600.webp` (16:10 crop) |
 | OG source photo | `assets/og-photos/<key>-og.jpg` (any 16:10 JPG of the same photo) |
 | Social images | `public/og/<lang>-<slug>.jpg` – run `node scripts/og-images.cjs` (only creates missing ones) |
-| Styles | `src/styles/global.css` (inlined into every page at build) |
+| Styles | `src/styles/global.css` (base) + `src/styles/brand.css` (brand layer: fonts, palette, squared corners – add new design rules here) |
+| Icons | `<Icon name="…" />` (lucide names) in Astro; `NMI("…")` in client scripts (`public/ico.js`, rebuild with `node scripts/build-ico.cjs`). No emoji in the interface. |
 | Article page | `src/components/ArticlePage.astro` (hero, glance bar, reading progress, project mode) |
 
 Frontmatter of an article (both languages share the same `key`):

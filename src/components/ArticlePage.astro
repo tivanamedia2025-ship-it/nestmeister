@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 import { getCollection, render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Card from "./Card.astro";
@@ -99,10 +100,10 @@ if (a.data.faq?.length) {
         {a.data.sources?.length ? <span><b>{a.data.sources.length}</b> {G.src}</span> : null}
       </div>
       <div class="glance-jump">
-        {a.data.answer && <a href="#kurz">⚡ {G.quick}</a>}
-        {stepH2 && <a href={`#${stepH2.slug}`}>🛠 {G.go}</a>}
-        {tool && <a href="#rechner">🧮 {G.calc}</a>}
-        {a.data.faq?.length ? <a href="#faq">💬 FAQ</a> : null}
+        {a.data.answer && <a href="#kurz"><Icon name="zap" />{G.quick}</a>}
+        {stepH2 && <a href={`#${stepH2.slug}`}><Icon name="hammer" />{G.go}</a>}
+        {tool && <a href="#rechner"><Icon name="calculator" />{G.calc}</a>}
+        {a.data.faq?.length ? <a href="#faq"><Icon name="message-circle-question" />FAQ</a> : null}
       </div>
     </div>
     <p class="lede lede-under">{a.data.description}</p>
@@ -110,7 +111,7 @@ if (a.data.faq?.length) {
     <div class="article-layout">
       <nav class="toc" aria-label={t.toc}>
         <b>{t.toc}</b>
-        {tool && <a href="#rechner" class="toc-tool">🧮 {tool[lang][0]}</a>}
+        {tool && <a href="#rechner" class="toc-tool"><Icon name="calculator" />{tool[lang][0]}</a>}
         {h2s.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
         {a.data.faq?.length ? <a href="#faq">{t.faq}</a> : null}
       </nav>
@@ -158,7 +159,7 @@ if (a.data.faq?.length) {
                 <a class="ns-a" href={articleUrl(otherFirst)}><b>{otherFirst.data.title}</b><span>{CATEGORIES[otherHub][lang].name} →</span></a>
               </>
             ) : null}
-            <a class="ns-hub" href={hubUrl}>{HUBS[a.data.category].emoji} {HT.hub}: {cat.name}</a>
+            <a class="ns-hub" href={hubUrl}><Icon name={HUBS[a.data.category].emoji} />{HT.hub}: {cat.name}</a>
           </aside>
         )}
 

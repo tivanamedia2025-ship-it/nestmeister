@@ -1,5 +1,9 @@
 ---
+import Icon from "../components/Icon.astro";
+import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource-variable/source-serif-4/opsz.css";
 import "../styles/global.css";
+import "../styles/brand.css";
 import { SITE, T, CATEGORIES, PAGES, pageUrl } from "../lib/site.js";
 import { ADS_ENABLED } from "../lib/ads.js";
 const { title, description, lang, alternates = {}, jsonLd = [], ogType = "website", noindex = false, ogImagePath } = Astro.props;
@@ -47,6 +51,7 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="alternate" type="application/rss+xml" title={`${SITE.name} (${lang.toUpperCase()})`} href={`/${lang}/rss.xml`} />
   <meta name="theme-color" content="#f6f2ea" />
+  <script is:inline src="/ico.js" defer></script>
   <script type="application/ld+json" set:html={JSON.stringify([orgLd, siteLd, ...jsonLd])} />
 </head>
 <body>
@@ -61,11 +66,11 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
         {Object.keys(CATEGORIES).map((k) => (
           <a href={`/${lang}/${CATEGORIES[k][lang].slug}/`}>{CATEGORIES[k][lang].name}</a>
         ))}
-        <a class="nav-tools" href={pageUrl("calendar", lang)}>{lang === "de" ? "📅 Kalender" : "📅 Calendar"}</a>
-        <a class="nav-tools" href={pageUrl("tools", lang)}>{lang === "de" ? "🧮 Rechner" : "🧮 Calculators"}</a>
+        <a class="nav-tools" href={pageUrl("calendar", lang)}><Icon name="calendar-days" />{lang === "de" ? "Kalender" : "Calendar"}</a>
+        <a class="nav-tools" href={pageUrl("tools", lang)}><Icon name="calculator" />{lang === "de" ? "Rechner" : "Calculators"}</a>
       </nav>
       {ADS_ENABLED && <a class="brand-link" href={pageUrl("advertise", lang)}>{lang === "de" ? "Für Marken" : "For brands"}</a>}
-      <button type="button" class="search-btn" data-search aria-label={lang === "de" ? "Suchen" : "Search"}>🔎 <span>{lang === "de" ? "Frag Nestmeister" : "Ask Nestmeister"}</span><kbd>/</kbd></button>
+      <button type="button" class="search-btn" data-search aria-label={lang === "de" ? "Suchen" : "Search"}><Icon name="search" /><span>{lang === "de" ? "Frag Nestmeister" : "Ask Nestmeister"}</span><kbd>/</kbd></button>
       <a class="lang-switch" href={otherUrl} hreflang={other} lang={other}>{t.switchLang}</a>
     </div>
   </header>

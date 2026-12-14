@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 // Homepage hero: rotating real photos + instant search over /<lang>/search.json.
 import { HS_BODY } from "../lib/home-scripts.js";
 const { lang, count } = Astro.props;
@@ -30,7 +31,7 @@ const js = `(function(){var root=document.querySelector('[data-hs]');if(!root)re
     <h1>{TX.h1}</h1>
     <p class="hs-sub">{TX.sub(count)}</p>
     <form class="hs-form" role="search">
-      <span aria-hidden="true">🔎</span>
+      <Icon name="search" />
       <input class="hs-input" type="search" autocomplete="off" placeholder={TX.ph} aria-label={TX.aria} />
     </form>
     <div class="hs-results" aria-live="polite"></div>

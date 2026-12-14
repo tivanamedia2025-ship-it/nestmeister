@@ -3,8 +3,8 @@
   const lang = document.documentElement.lang === "en" ? "en" : "de";
   const L = (de, en) => (lang === "de" ? de : en);
   const TYPE = {
-    f: ["💬", L("Antwort", "Answer")], a: ["📖", L("Ratgeber", "Guide")], s: ["§", L("Abschnitt", "Section")],
-    k: ["✅", L("Kurz erklärt", "Key point")], c: ["🧮", L("Rechner", "Calculator")], m: ["📅", L("Saison-Tipp", "Seasonal tip")],
+    f: ["message-circle-question", L("Antwort", "Answer")], a: ["book-open", L("Ratgeber", "Guide")], s: ["§", L("Abschnitt", "Section")],
+    k: ["circle-check", L("Kurz erklärt", "Key point")], c: ["calculator", L("Rechner", "Calculator")], m: ["calendar-days", L("Saison-Tipp", "Seasonal tip")],
   };
   const BOOST = { f: 1.25, a: 1.3, c: 1.2, s: 1, k: 0.9, m: 0.85 };
   const SUGGEST = L(
@@ -64,7 +64,7 @@
   dlg.innerHTML = `
     <div class="sx-back"></div>
     <div class="sx-box" role="dialog" aria-modal="true" aria-label="${L("Suche", "Search")}">
-      <div class="sx-bar"><span>🔎</span><input type="search" placeholder="${L("Frag Nestmeister… z. B. „Darf ich ein Balkonkraftwerk anmelden?“", "Ask Nestmeister… e.g. “Do I need to register balcony solar?”")}" autocomplete="off" aria-label="${L("Suchbegriff", "Search")}"><kbd>Esc</kbd></div>
+      <div class="sx-bar"><span>${NMI("search")}</span><input type="search" placeholder="${L("Frag Nestmeister… z. B. „Darf ich ein Balkonkraftwerk anmelden?“", "Ask Nestmeister… e.g. “Do I need to register balcony solar?”")}" autocomplete="off" aria-label="${L("Suchbegriff", "Search")}"><kbd>Esc</kbd></div>
       <div class="sx-res" aria-live="polite"></div>
     </div>`;
   document.body.appendChild(dlg);
@@ -84,7 +84,7 @@
       const [ico, lab] = TYPE[d.t];
       const answer = d.t === "f" || d.t === "m" || d.t === "c";
       return `<a class="sx-item${i === sel ? " on" : ""}${d.t === "f" && i === 0 ? " top" : ""}" href="${d.url}">
-        <span class="sx-ico">${ico}</span>
+        <span class="sx-ico">${ico.length > 2 ? NMI(ico) : ico}</span>
         <span class="sx-body"><span class="sx-meta">${lab}${d.cat ? " · " + esc(d.cat) : ""}</span><b>${mark(d.title, q)}</b>${answer || i === 0 ? `<span class="sx-text">${mark(d.text, q)}</span>` : ""}</span>
       </a>`;
     }).join("");
