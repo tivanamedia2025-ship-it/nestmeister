@@ -8,6 +8,7 @@ import MonthTasks from "../../components/MonthTasks.astro";
 import Subscribe from "../../components/Subscribe.astro";
 import HeroSearch from "../../components/HeroSearch.astro";
 import HouseExplorer from "../../components/HouseExplorer.astro";
+import HomeProfile from "../../components/HomeProfile.astro";
 import { articlesFor } from "../../lib/content.js";
 export const getStaticPaths = () => [{ params: { lang: "de" } }, { params: { lang: "en" } }];
 const { lang } = Astro.params;
@@ -20,6 +21,7 @@ const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.n
 <Base title={title} description={description} lang={lang} alternates={{ de: "/de/", en: "/en/" }} jsonLd={ld}>
   <div class="wrap">
     <HeroSearch lang={lang} count={list.length} />
+    <HomeProfile lang={lang} />
     <section class="hero hero-check hero-check-2">
       <div>
         <span class="kicker">{lang === "de" ? "Spar-Check · 60 Sekunden" : "Savings check · 60 seconds"}</span>
@@ -49,7 +51,7 @@ const ld = [{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.n
         </div>
       ))}
       <Subscribe lang={lang} compact />
-      <script is:inline>{`(function(){var m=new Date().getMonth();document.querySelectorAll('.now-month').forEach(function(e){e.hidden=+e.dataset.m!==m;});})();`}</script>
+      <script is:inline set:html={"(function(){var m=new Date().getMonth();document.querySelectorAll('.now-month').forEach(function(e){e.hidden=+e.dataset.m!==m;});})();"} />
     </section>
 
     <div class="tools-head">

@@ -4,6 +4,7 @@ import "@fontsource-variable/archivo/wdth.css";
 import "@fontsource-variable/source-serif-4/opsz.css";
 import "../styles/global.css";
 import "../styles/brand.css";
+import { RULES as HOME_RULES } from "../lib/profile.js";
 import { SITE, T, CATEGORIES, PAGES, pageUrl } from "../lib/site.js";
 import { ADS_ENABLED } from "../lib/ads.js";
 const { title, description, lang, alternates = {}, jsonLd = [], ogType = "website", noindex = false, ogImagePath } = Astro.props;
@@ -52,6 +53,8 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
   <link rel="alternate" type="application/rss+xml" title={`${SITE.name} (${lang.toUpperCase()})`} href={`/${lang}/rss.xml`} />
   <meta name="theme-color" content="#f6f2ea" />
   <script is:inline src="/ico.js" defer></script>
+  <script is:inline set:html={`window.NM_RULES=${JSON.stringify(HOME_RULES)};`} />
+  <script is:inline src="/home.js" defer></script>
   <script type="application/ld+json" set:html={JSON.stringify([orgLd, siteLd, ...jsonLd])} />
 </head>
 <body>
@@ -68,6 +71,7 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
         ))}
         <a class="nav-tools" href={pageUrl("calendar", lang)}><Icon name="calendar-days" />{lang === "de" ? "Kalender" : "Calendar"}</a>
         <a class="nav-tools" href={pageUrl("tools", lang)}><Icon name="calculator" />{lang === "de" ? "Rechner" : "Calculators"}</a>
+        <a class="nav-tools mz-link" href={`/${lang}/#mein-zuhause`}><Icon name="house" />{lang === "de" ? "Mein Zuhause" : "My home"}</a>
       </nav>
       {ADS_ENABLED && <a class="brand-link" href={pageUrl("advertise", lang)}>{lang === "de" ? "Für Marken" : "For brands"}</a>}
       <button type="button" class="search-btn" data-search aria-label={lang === "de" ? "Suchen" : "Search"}><Icon name="search" /><span>{lang === "de" ? "Frag Nestmeister" : "Ask Nestmeister"}</span><kbd>/</kbd></button>

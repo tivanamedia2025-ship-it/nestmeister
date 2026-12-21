@@ -1,4 +1,5 @@
 ---
+import PHOTOS from "../../../lib/photos.json";
 import Icon from "../../../components/Icon.astro";
 // Handles both category pages (/de/garten/) and static pages (/de/werben/).
 import Base from "../../../layouts/Base.astro";
@@ -86,7 +87,7 @@ if (isTools) ld.push({
       <header class="hub-hero">
         <div class="wrap">
           <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › {cat.name}</div>
-          <div class="hub-photos" aria-hidden="true">{hubSteps.slice(0, 3).map((s) => <img src={`/img/${s.a.data.key}-800.webp`} alt="" width="800" height="500" decoding="async" />)}</div>
+          <div class="hub-photos" aria-hidden="true">{hubSteps.filter((s) => PHOTOS[s.a.data.key]).slice(0, 3).map((s) => <img src={`/img/${s.a.data.key}-800.webp`} alt="" width="800" height="500" decoding="async" />)}</div>
           <h1>{hub.h1}</h1>
           <p class="hub-lead">{hub.lead}</p>
           <ul class="hub-stats">
@@ -111,7 +112,7 @@ if (isTools) ld.push({
             {hubSteps.map((s, i) => (
               <li>
                 <a href={articleUrl(s.a)}>
-                  <span class="hp-thumb"><img src={`/img/${s.a.data.key}-800.webp`} alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="hp-n">{i + 1}</span></span>
+                  <span class="hp-thumb">{PHOTOS[s.a.data.key] ? <img src={`/img/${s.a.data.key}-800.webp`} alt="" width="800" height="500" loading="lazy" decoding="async" /> : <span class="hp-noimg" />}<span class="hp-n">{i + 1}</span></span>
                   <span class="hp-body">
                     <span class="hp-label">{H.step} {i + 1} · {s.label}</span>
                     <b>{s.a.data.title}</b>

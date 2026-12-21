@@ -1,0 +1,67 @@
+---
+// "Mein Zuhause": the visitor describes their home in five taps; guides are re-sorted and marked site-wide.
+// State lives only in this browser (localStorage via public/home.js).
+import Icon from "./Icon.astro";
+import { PROFILE_TEXT } from "../lib/profile.js";
+import { articlesFor } from "../lib/content.js";
+import { articleUrl, catByKey } from "../lib/site.js";
+import PHOTOS from "../lib/photos.json";
+const { lang } = Astro.props;
+const T = PROFILE_TEXT[lang];
+const list = await articlesFor(lang);
+const MZ_JS = `(function(){
+var root=document.getElementById('mein-zuhause');if(!root)return;var form=root.querySelector('.mz-qs'),items=[].slice.call(root.querySelectorAll('[data-pk]')),reset=root.querySelector('.mz-reset'),empty=root.querySelector('.mz-empty');
+function H(){return window.NMHome;}
+function read(){var P={};['t','o','h','p','e'].forEach(function(f){var c=form.querySelector('input[name="'+f+'"]:checked');if(c)P[f]=c.value;});return P;}
+function show(P){var any=P&&Object.keys(P).length>0;var fit=[],gen=[];
+ items.forEach(function(li){var k=li.dataset.pk,r=(window.NM_RULES||{})[k];if(r==null)return;if(r==='')gen.push(li);else if(H().fits(k,P))fit.push(li);});
+ var show=any?fit.slice(0,8):[];if(any&&show.length<6)show=show.concat(gen.slice(0,6-show.length));
+ items.forEach(function(li){li.hidden=show.indexOf(li)<0;li.classList.toggle('fit',fit.indexOf(li)>-1);});
+ show.forEach(function(li){li.parentNode.appendChild(li);});
+ empty.hidden=any;reset.hidden=!any;root.classList.toggle('has-p',any);}
+function init(){if(!H()){return setTimeout(init,50);}var P=H().get()||{};
+ Object.keys(P).forEach(function(f){var i=form.querySelector('input[name="'+f+'"][value="'+P[f]+'"]');if(i)i.checked=true;});show(P);}
+form.addEventListener('change',function(){var P=read();H().set(P);show(P);H().apply();if(window.nmTrack)window.nmTrack('home_profile',{fields:Object.keys(P).length});});
+reset.addEventListener('click',function(){form.reset();H().set(null);show({});H().apply();});
+init();})();`;
+---
+<section class="mz" id="mein-zuhause" aria-labelledby="mz-h">
+  <div class="mz-in">
+    <div class="mz-form">
+      <span class="kicker">{T.kicker}</span>
+      <h2 id="mz-h" class="section-title">{T.title}</h2>
+      <p class="mz-lead">{T.lead}</p>
+      <form class="mz-qs" onsubmit="return false">
+        {Object.entries(T.q).map(([f, [label, opts]]) => (
+          <fieldset class="mz-q">
+            <legend>{label}</legend>
+            <div class="mz-opts">
+              {opts.map(([v, txt, ico]) => (
+                <label class="mz-opt"><input type="radio" name={f} value={v} /><span><Icon name={ico} />{txt}</span></label>
+              ))}
+            </div>
+          </fieldset>
+        ))}
+      </form>
+      <p class="mz-priv"><Icon name="key-round" />{T.privacy} <button type="button" class="mz-reset" hidden>{T.reset}</button></p>
+    </div>
+    <div class="mz-out" aria-live="polite">
+      <h3>{T.picks}</h3>
+      <p class="mz-empty">{T.empty}</p>
+      <ol class="mz-picks">
+        {list.map((a) => {
+          const cat = catByKey(a.data.category, lang);
+          return (
+            <li data-pk={a.data.key} hidden>
+              <a href={articleUrl(a)}>
+                {PHOTOS[a.data.key] ? <img src={`/img/${a.data.key}-800.webp`} alt="" width="160" height="100" loading="lazy" decoding="async" /> : <span class="mz-noimg"><Icon name="book-open" /></span>}
+                <span><small>{cat.name}</small><b>{a.data.title.split(":")[0]}</b></span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  </div>
+  <script is:inline set:html={MZ_JS} />
+</section>

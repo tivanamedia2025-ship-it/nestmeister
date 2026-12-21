@@ -14,7 +14,9 @@ export const ZONES = [
       "socket-charging",
       "ev-winter",
       "ev-battery",
-      "bidirectional-charging"
+      "bidirectional-charging",
+      "charging-cable",
+      "used-ev"
     ],
     "de": {
       "name": "Carport & E-Auto",
@@ -33,7 +35,8 @@ export const ZONES = [
     "keys": [
       "bathroom-mould",
       "sealant-renewal",
-      "indoor-humidity"
+      "indoor-humidity",
+      "drain-unblock"
     ],
     "de": {
       "name": "Bad",
@@ -92,7 +95,8 @@ export const ZONES = [
       "laminate-flooring",
       "vinyl-flooring",
       "wallpaper-removal",
-      "wall-painting"
+      "wall-painting",
+      "wallpapering"
     ],
     "de": {
       "name": "Böden & Wände",
@@ -113,7 +117,9 @@ export const ZONES = [
       "bleed-radiator",
       "hydraulic-balancing",
       "heat-pump-cost",
-      "dynamic-tariff"
+      "dynamic-tariff",
+      "thermostat-settings",
+      "heat-pump-old-house"
     ],
     "de": {
       "name": "Heizung",
@@ -137,7 +143,9 @@ export const ZONES = [
       "rose-pruning",
       "hedge-trimming",
       "lawn-sowing",
-      "composting"
+      "composting",
+      "fruit-tree-pruning",
+      "bird-feeding"
     ],
     "de": {
       "name": "Garten",
