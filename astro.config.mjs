@@ -8,7 +8,7 @@ export default defineConfig({
   build: { inlineStylesheets: "always" },
   integrations: [
     sitemap({
-      filter: (p) => !/\/(impressum|legal-notice|datenschutz|privacy)\/$/.test(p) && !p.includes("/embed/") && new URL(p).pathname !== "/",
+      filter: (p) => !/\/(impressum|legal-notice|datenschutz|privacy|merkliste|saved)\/$/.test(p) && !p.includes("/embed/") && new URL(p).pathname !== "/",
     }),
   ],
 });

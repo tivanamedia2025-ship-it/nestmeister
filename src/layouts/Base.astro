@@ -55,6 +55,7 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
   <script is:inline src="/ico.js" defer></script>
   <script is:inline set:html={`window.NM_RULES=${JSON.stringify(HOME_RULES)};`} />
   <script is:inline src="/home.js" defer></script>
+  <script is:inline src="/saved.js" defer></script>
   <script type="application/ld+json" set:html={JSON.stringify([orgLd, siteLd, ...jsonLd])} />
 </head>
 <body>
@@ -69,11 +70,12 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
         {Object.keys(CATEGORIES).map((k) => (
           <a href={`/${lang}/${CATEGORIES[k][lang].slug}/`}>{CATEGORIES[k][lang].name}</a>
         ))}
-        <a class="nav-tools" href={pageUrl("calendar", lang)}><Icon name="calendar-days" />{lang === "de" ? "Kalender" : "Calendar"}</a>
-        <a class="nav-tools" href={pageUrl("tools", lang)}><Icon name="calculator" />{lang === "de" ? "Rechner" : "Calculators"}</a>
-        <a class="nav-tools mz-link" href={`/${lang}/#mein-zuhause`}><Icon name="house" />{lang === "de" ? "Mein Zuhause" : "My home"}</a>
+        <a class="nav-tools" href={pageUrl("calendar", lang)}><Icon name="calendar-days" /><span class="lbl">{lang === "de" ? "Kalender" : "Calendar"}</span></a>
+        <a class="nav-tools" href={pageUrl("tools", lang)}><Icon name="calculator" /><span class="lbl">{lang === "de" ? "Rechner" : "Calculators"}</span></a>
+        <a class="nav-tools mz-link" href={`/${lang}/#mein-zuhause`} title={lang === "de" ? "Mein Zuhause" : "My home"}><Icon name="house" /><span class="lbl">{lang === "de" ? "Mein Zuhause" : "My home"}</span></a>
       </nav>
       {ADS_ENABLED && <a class="brand-link" href={pageUrl("advertise", lang)}>{lang === "de" ? "Für Marken" : "For brands"}</a>}
+      <a class="sv-head-link" href={pageUrl("saved", lang)} aria-label={lang === "de" ? "Meine Merkliste" : "My saved guides"} title={lang === "de" ? "Meine Merkliste" : "My saved guides"}><Icon name="bookmark" /><span class="sv-head-t">{lang === "de" ? "Merkliste" : "Saved"}</span><span class="sv-count"></span></a>
       <button type="button" class="search-btn" data-search aria-label={lang === "de" ? "Suchen" : "Search"}><Icon name="search" /><span>{lang === "de" ? "Frag Nestmeister" : "Ask Nestmeister"}</span><kbd>/</kbd></button>
       <a class="lang-switch" href={otherUrl} hreflang={other} lang={other}>{t.switchLang}</a>
     </div>

@@ -13,6 +13,8 @@ export const RULES = {
   "heat-pump-cost": "f+h", "heat-pump-old-house": "f+h", "solar-cost": "h+np", "solar-surplus-charging": "p+e",
   "wallbox-install": "e+h", "wallbox-grant": "e+h", "ev-charging-costs": "e", "ev-winter": "e", "ev-battery": "e",
   "socket-charging": "e", "charging-cable": "e", "bidirectional-charging": "e+p", "used-ev": "ep",
+  "window-condensation": "", "floor-tiling": "", "overwinter-pots": "o", "hydrangea-pruning": "g",
+  "home-battery": "h+p", "infrared-heating": "", "thg-quota": "e", "ev-tax": "e",
 };
 
 export const PROFILE_TEXT = {

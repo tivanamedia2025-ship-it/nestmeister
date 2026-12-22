@@ -105,6 +105,7 @@ if (a.data.faq?.length) {
         {stepH2 && <a href={`#${stepH2.slug}`}><Icon name="hammer" />{G.go}</a>}
         {tool && <a href="#rechner"><Icon name="calculator" />{G.calc}</a>}
         {a.data.faq?.length ? <a href="#faq"><Icon name="message-circle-question" />FAQ</a> : null}
+        <button type="button" class="sv-btn sv-glance" data-sv={a.data.key}><Icon name="bookmark-plus" /><span>{lang === "de" ? "Merken" : "Save"}</span></button>
       </div>
     </div>
     <p class="lede lede-under">{a.data.description}</p>

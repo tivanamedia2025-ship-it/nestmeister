@@ -41,6 +41,7 @@ export const PAGES = {
   contact: { de: "kontakt", en: "contact" },
   imprint: { de: "impressum", en: "legal-notice" },
   privacy: { de: "datenschutz", en: "privacy" },
+  saved: { de: "merkliste", en: "saved" },
 };
 
 export const T = {

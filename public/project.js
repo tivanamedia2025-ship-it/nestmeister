@@ -85,7 +85,13 @@
   var KEY = "nm-project:" + location.pathname;
   var st = { a: 0, s: [], m: [] };
   try { var raw = localStorage.getItem(KEY); if (raw) st = Object.assign(st, JSON.parse(raw)); } catch (e) {}
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+    // a started project lands on the reader's board ("Merkliste") as "in progress", or "done" when every step is ticked
+    var hk = document.querySelector(".ahero[data-k]"), M = window.NMSaved;
+    if (st.a && hk && M) { var k = hk.getAttribute("data-k"), v = M.get(), want = st.s.length >= steps.length ? 2 : 1;
+      if (!v[k] || (v[k].s || 0) < want) { v[k] = { s: want, t: Date.now() }; try { localStorage.setItem("nm-saved", JSON.stringify(v)); } catch (e) {} M.add(k); } }
+  }
   function has(arr, i) { return arr.indexOf(i) !== -1; }
   function toggle(arr, i) { var k = arr.indexOf(i); if (k === -1) arr.push(i); else arr.splice(k, 1); }
   function nextIdx() { for (var i = 0; i < steps.length; i++) if (!has(st.s, i)) return i; return -1; }

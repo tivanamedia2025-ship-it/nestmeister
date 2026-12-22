@@ -1,0 +1,68 @@
+---
+import Icon from "./Icon.astro";
+import { CATEGORIES } from "../lib/site.js";
+const { lang } = Astro.props;
+const de = lang === "de";
+const cols = de
+  ? [["Geplant", "Was demnächst ansteht", "notebook-pen"], ["In Arbeit", "Woran Sie gerade arbeiten", "hammer"], ["Erledigt", "Geschafft", "circle-check"]]
+  : [["Planned", "Coming up next", "notebook-pen"], ["In progress", "What you're working on", "hammer"], ["Done", "Finished", "circle-check"]];
+---
+<section class="sv" data-saved-board>
+  <header class="sv-head">
+    <div class="wrap">
+      <div class="crumbs"><a href={`/${lang}/`}>{de ? "Startseite" : "Home"}</a> › {de ? "Merkliste" : "Saved guides"}</div>
+      <span class="sv-kicker"><Icon name="kanban" />{de ? "Ihr Projekt-Board" : "Your project board"}</span>
+      <h1>{de ? "Meine Merkliste" : "My saved guides"}</h1>
+      <p class="sv-lead">{de
+        ? "Alles, was Sie am Haus, im Garten oder beim Energiesparen vorhaben, an einem Ort: Ratgeber merken, vom Plan über die Arbeit bis „Erledigt“ schieben und den Fortschritt aus dem Projekt-Modus sehen."
+        : "Everything you're planning for your home, garden or energy bills in one place: save guides, move them from plan to work to done, and see your progress from project mode."}</p>
+      <div class="sv-tools">
+        <span class="sv-status" aria-live="polite"></span>
+        <span class="sv-bar" aria-hidden="true"><i></i></span>
+        <button type="button" data-share><Icon name="share-2" /><span>{de ? "Link teilen" : "Share link"}</span></button>
+        <button type="button" data-print><Icon name="printer" /><span>{de ? "Drucken" : "Print"}</span></button>
+        <button type="button" data-clear class="sv-clear"><Icon name="trash-2" /><span>{de ? "Liste leeren" : "Clear list"}</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="sv-shared" hidden>
+      <Icon name="link" />
+      <div><b>{de ? "Jemand hat Ihnen eine Merkliste geschickt" : "Someone sent you a list of guides"}</b><p></p></div>
+      <button type="button" data-take>{de ? "Übernehmen" : "Add to my list"}</button>
+      <button type="button" data-skip class="sv-ghost">{de ? "Nein danke" : "No thanks"}</button>
+    </div>
+
+    <div class="sv-intro">
+      <Icon name="bookmark-plus" />
+      <div>
+        <b>{de ? "Ihre Merkliste ist noch leer" : "Your list is empty"}</b>
+        <p>{de
+          ? "Tippen Sie auf das Lesezeichen an einem Ratgeber oder auf „Merken“ in einer Anleitung. Gemerkte Ratgeber landen hier in der Spalte „Geplant“."
+          : "Tap the bookmark on any guide card or “Save” in a guide. Saved guides land here in the “Planned” column."}</p>
+        <div class="sv-cats">{Object.keys(CATEGORIES).map((k) => <a href={`/${lang}/${CATEGORIES[k][lang].slug}/`}>{CATEGORIES[k][lang].name}</a>)}</div>
+      </div>
+    </div>
+
+    <div class="sv-board">
+      {cols.map(([name, hint, ico], i) => (
+        <div class={`sv-col sv-col-${i}`}>
+          <h2><Icon name={ico} />{name} <span class="sv-n">0</span></h2>
+          <p class="sv-hint">{hint}</p>
+          <ol></ol>
+        </div>
+      ))}
+    </div>
+
+    <aside class="sv-sug" data-start="window-condensation,heating-costs,plug-in-solar,overwinter-pots,wallbox-install,wall-mould" hidden>
+      <h2></h2>
+      <ul></ul>
+    </aside>
+
+    <p class="sv-privacy"><Icon name="info" />{de
+      ? "Ihre Merkliste wird nur in diesem Browser gespeichert und nicht an uns übertragen. Über „Link teilen“ nehmen Sie sie auf ein anderes Gerät mit oder schicken sie jemandem, der mithilft."
+      : "Your list is stored only in this browser and is never sent to us. Use “Share link” to move it to another device or send it to someone who's helping."}</p>
+    <noscript><p>{de ? "Für die Merkliste wird JavaScript benötigt." : "Saved guides need JavaScript."}</p></noscript>
+  </div>
+</section>

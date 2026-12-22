@@ -11,6 +11,7 @@ import Advertise from "../../../components/Advertise.astro";
 import { ADS_ENABLED } from "../../../lib/ads.js";
 import { MONTHS, MONTH_NAMES, TEXT as CAL, TASKS } from "../../../lib/calendar.js";
 import Subscribe from "../../../components/Subscribe.astro";
+import SavedBoard from "../../../components/SavedBoard.astro";
 import { HUBS, HUB_TEXT } from "../../../lib/hubs.js";
 import { readingTime } from "../../../lib/content.js";
 import { articleUrl, fmtDate } from "../../../lib/site.js";
@@ -46,6 +47,11 @@ if (kind === "cat") {
     ? { title: "Haus & Garten Jahreskalender: Was ist wann zu tun?", description: "Monat für Monat die wichtigsten Aufgaben für Haus, Garten, Heizung, Solar und E-Auto – mit Anleitungen und als Kalender-Abo." }
     : { title: "Home & Garden Year Calendar: what to do when", description: "Month by month, the key jobs for your home, garden, heating, solar and EV – with guides and as a calendar subscription." };
   for (const l of LANGS) alternates[l] = `/${l}/${PAGES[key][l]}/`;
+} else if (key === "saved") {
+  page = lang === "de"
+    ? { title: "Meine Merkliste: Ihr Projekt-Board für Haus & Garten", description: "Gemerkte Ratgeber planen, abarbeiten und abhaken – gespeichert nur in Ihrem Browser." }
+    : { title: "My saved guides: your home & garden project board", description: "Plan, work through and tick off the guides you saved – stored only in your browser." };
+  for (const l of LANGS) alternates[l] = `/${l}/${PAGES[key][l]}/`;
 } else if (key === "tools") {
   page = lang === "de"
     ? { title: "Kostenlose Rechner für Haus, Garten & Energie", description: "Balkonkraftwerk, Heizkosten, E-Auto laden, Schimmelrisiko, Hochbeet und Laminat: sofort berechnen – kostenlos und ohne Anmeldung." }
@@ -58,7 +64,7 @@ if (kind === "cat") {
     : { title: "Advertise on Nestmeister: formats, prices & enquiry", description: "Sponsored guides, mentions and calculator sponsorship for home, garden, energy and EV brands. Prices and enquiry in 1 minute." };
   for (const l of LANGS) alternates[l] = `/${l}/${PAGES[key][l]}/`;
 }
-const noindex = kind === "page" && ["imprint", "privacy"].includes(key);
+const noindex = kind === "page" && ["imprint", "privacy", "saved"].includes(key);
 let ld = kind === "cat" ? [{
   "@context": "https://schema.org", "@type": "BreadcrumbList",
   itemListElement: [
@@ -196,6 +202,8 @@ if (isTools) ld.push({
         {TOOLS.map((tl) => <div class="calc" id={tl.key} data-tool={tl.key} data-lang={lang}></div>)}
       </div>
     </div>
+  ) : key === "saved" ? (
+    <SavedBoard lang={lang} />
   ) : (
     <article class="page prose">
       <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › {page.title}</div>
