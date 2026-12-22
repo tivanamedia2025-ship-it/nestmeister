@@ -72,6 +72,8 @@ Kaum ein Gemüse belohnt so sehr wie die eigene Tomate: sonnenwarm gepflückt sc
 
 **Boden:** Tomaten sind Starkzehrer. Sie mögen tiefgründigen, humosen, gut durchlässigen Boden. Arbeiten Sie vor dem Pflanzen **3–5 Liter reifen Kompost pro m²** ein. Im Kübel verwenden Sie hochwertige Gemüse- oder Tomatenerde.
 
+![Rote Tomaten an einer Rispe mit grünen Blättern](/img/a/tomatoes-1.webp "Tomaten reifen auch nach der Ernte nach – bei Kälte im Herbst grüne Früchte im Haus nachreifen lassen.")
+
 ## Werkzeug und Material
 
 - Tomaten-Jungpflanzen (oder selbst vorgezogene Pflanzen)
@@ -199,6 +201,8 @@ In den Blattachseln von Stabtomaten wachsen **Geiztriebe**. Brechen Sie sie wöc
 | Tagetes, Ringelblume | locken Nützlinge, gegen Fadenwürmer | Gurken (im Freiland) | brauchen feuchteres Klima |
 | Salat, Spinat, Radieschen | schnelle Unterkultur, schattieren den Boden | Mais | große Konkurrenz um Nährstoffe |
 | Kapuzinerkresse | zieht Läuse von den Tomaten ab |  |  |
+
+![Junge Pflanzen in Töpfen auf einer sonnigen Fensterbank](/img/a/tomatoes-2.webp "Tomaten werden ab Ende Februar bis Mitte März auf der hellen Fensterbank vorgezogen.")
 
 ## Die besten Tomatensorten für Garten und Balkon
 

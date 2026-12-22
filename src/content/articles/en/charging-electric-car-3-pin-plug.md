@@ -67,6 +67,8 @@ Many granny chargers let you choose between several current settings, such as 6,
 
 UK plugs are fused at 13 A and sockets are rated for 13 A, but that rating assumes typical household use – a kettle for a few minutes, a heater for an evening. An EV can draw near-maximum current for 10–30 hours at a time. Contacts warm up, and any weakness – a loose terminal, a worn socket, an undersized cable – shows up as heat. That’s why many granny chargers default to 10 A or less.
 
+![Hand plugging a charging cable into a white electric car](/img/a/socket-charging-1.webp "Charging from a household socket draws a high current for hours – have the socket and wiring checked first.")
+
 ## Charging times from a 3-pin plug
 
 At 2.3 kW, about 2 kWh per hour reaches the battery after charging losses.
@@ -186,6 +188,8 @@ In Germany, the equivalent is the blue CEE socket, and red three-phase CEE socke
 ## German readers: Schuko sockets
 
 The same advice applies to Schuko sockets: charge at up to 10 A (about 2.3 kW), plug directly into a checked wall socket, avoid extension leads and get the circuit checked by an electrician. For daily charging, an 11 kW three-phase wallbox is the standard – and it qualifies for reduced network fees under §14a of the Energy Industry Act. See our guide to [EV charging costs in Germany](/en/ev-charging/ev-charging-costs-germany/).
+
+![White electric car at a charging station with a power display](/img/a/socket-charging-2.webp "An 11 kW wallbox charges about five times faster than a domestic socket delivering around 2.3 kW.")
 
 ## Choosing a granny charger
 

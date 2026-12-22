@@ -104,6 +104,8 @@ Check that all boxes share the same **batch number** – shades can vary between
 
 **Worked example:** a 2.4 × 3.1 m bathroom is 7.44 m². Add 15 % and you need about 8.6 m², so order 9 m². With 60 × 60 cm tiles (0.36 m² each) that's about 25 tiles.
 
+![Walk-in shower with large light floor tiles and a glass screen](/img/a/floor-tiling-1.webp "Large-format tiles with narrow joints look calm – in a shower area the floor still needs a fall towards the drain.")
+
 ## Tools and materials
 
 | Item | Used for |
@@ -310,6 +312,8 @@ Ripping up old tiles is noisy, dusty and can damage the screed. Tiling over them
 - there's **no water damage** underneath.
 
 Then degrease thoroughly with a strong cleaner, apply a primer designed for non-porous surfaces (often a grit-filled bonding primer – German retailer OBI notes its grip fades over time, so only prime what you'll tile soon), and use a flexible, polymer-modified adhesive. Offset the new joints from the old ones where you can.
+
+![Patterned floor tiles with brown and beige ornaments](/img/a/floor-tiling-2.webp "With patterned tiles, dry-lay them first so you can see how the motif continues across the floor.")
 
 ## Grouting and sealing
 

@@ -99,6 +99,8 @@ Billige Mischungen enthalten oft Futtergräser, die schnell und hoch wachsen, ab
 | Straußgras | 10–14 Tage | sehr fein, kurz mähbar | pflegeintensiv |
 | Rohrschwingel | 10–14 Tage | sehr tiefwurzelnd, hitzeverträglich | etwas gröber |
 
+![Frisch gemähter, gestreifter Rasen in einem sonnigen Garten](/img/a/lawn-sowing-1.webp "Ein dichter Rasen braucht nach der Aussaat einige Monate – die ersten Schnitte erst bei rund 8 bis 10 Zentimetern Wuchshöhe.")
+
 ## Saatgutmenge berechnen
 
 | Situation | Menge pro m² (ca.) | Beispiel: 100 m² |
@@ -272,6 +274,8 @@ Am besten früh morgens gießen: Dann verdunstet weniger Wasser, und die Halme t
 | Folgejahr: März/April, Juni, September | Rasendünger nach Bedarf | gleichmäßiges Wachstum |
 
 Organische Dünger wirken langsamer und schonender, mineralische schneller. Düngen Sie nie bei praller Sonne auf trockenen Rasen und wässern Sie nach dem Ausbringen.
+
+![Junge Keimlinge wachsen aus der Erde](/img/a/lawn-sowing-2.webp "Bis zur Keimung muss der Boden gleichmäßig feucht bleiben – schon kurzes Austrocknen lässt Keimlinge absterben.")
 
 ## Häufige Probleme nach der Aussaat
 

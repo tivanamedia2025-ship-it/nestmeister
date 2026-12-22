@@ -93,6 +93,8 @@ Ein häufiger Irrtum: „Dynamisch“ heißt nicht, dass der gesamte Strompreis 
 
 Die festen Bestandteile machen meist den größeren Teil des Endpreises aus. Selbst bei einem Börsenpreis von null zahlen Sie also weiterhin einen deutlichen Betrag pro Kilowattstunde. Umgekehrt dämpfen diese Fixkosten die prozentuale Wirkung von Preisspitzen.
 
+![Reihen von Stromzählern an einer Wand](/img/a/dynamic-tariff-1.webp "Für einen dynamischen Stromtarif brauchen Sie ein intelligentes Messsystem, das den Verbrauch viertelstündlich erfasst.")
+
 ## Ein typischer Tag: Wann Strom günstig und wann teuer ist
 
 | Uhrzeit | Typisches Preisniveau an der Börse | Warum |
@@ -308,6 +310,8 @@ Viele Haushalte zögern beim Smart Meter wegen des Datenschutzes. Die wichtigste
 - **Zweckbindung:** Messstellenbetreiber, Netzbetreiber und Lieferant dürfen die Daten nur für die gesetzlich vorgesehenen Zwecke nutzen – etwa Abrechnung und Netzbetrieb.
 - **Viertelstundenwerte nur bei Bedarf:** Für einen dynamischen Tarif werden die Viertelstundenwerte an den Lieferanten übermittelt, weil sie für die Abrechnung nötig sind. Ohne dynamischen Tarif genügen oft Monats- oder Jahreswerte.
 - **Einblick für Sie:** Sie haben Anspruch auf Einsicht in Ihre Verbrauchsdaten, meist über ein Portal oder eine App. Das hilft auch, Stromfresser zu finden.
+
+![Mehrere Stromzähler an einer roten Hauswand](/img/a/dynamic-tariff-2.webp "Ältere Ferraris-Zähler können keine Zeitfenster messen – der Messstellenbetreiber muss sie gegen einen Smart Meter tauschen.")
 
 ## Glossar: Die wichtigsten Begriffe
 

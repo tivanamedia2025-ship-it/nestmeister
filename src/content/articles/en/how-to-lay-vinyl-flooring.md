@@ -84,6 +84,8 @@ Prefer laminate? See our guide on [how to lay laminate flooring](/en/home/how-to
 
 **Example, 20 m² living room:** click vinyl at £30/m² plus 10% waste (22 m², about £660), 18 m of beading (about £70) and tools (£40) come to around **£770** DIY. A fitter typically adds £250–600 for labour.
 
+![Living room with wooden floor, armchair and sideboard](/img/a/vinyl-flooring-1.webp "Wood-effect vinyl feels warm underfoot and is quiet – click vinyl can be floated much like laminate.")
+
 ## Tools and materials
 
 - Click vinyl plus 5–10% extra for waste (10–15% for rooms with many corners)

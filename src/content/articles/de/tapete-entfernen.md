@@ -75,6 +75,8 @@ Lösen Sie mit einem Spachtel an einer unauffälligen Stelle, etwa hinter dem Sc
 | Dampf-Tapetenablöser | mehrere Schichten, Lack, große Flächen | sehr wirksam | Gerät nötig, heiß, Vorsicht bei Gipskarton |
 | Schleifen | Reste von Papier oder Kleister | glättet | viel Staub, nur kleine Flächen |
 
+![Raum im Rohbauzustand mit Stützen und Schutt](/img/a/wallpaper-removal-1.webp "Bei einer Komplettsanierung lohnt es sich, alte Tapeten und losen Putz gleich mit zu entfernen.")
+
 ## Werkzeug und Material
 
 - Breiter Spachtel (Tapetenspachtel, 10–15 cm) und ein schmaler Spachtel für Ecken
@@ -163,6 +165,8 @@ Malerbetriebe rechnen meist mit **etwa 4–10 € pro m² Wandfläche**, je nach
 - **Spachteln:** Löcher, Dübellöcher und Risse mit Füllspachtel schließen, nach dem Trocknen glatt schleifen.
 - **Grundieren:** Saugende, sandende oder fleckige Flächen mit Tiefengrund behandeln.
 - **Streichen oder tapezieren:** Für eine glatte, moderne Wand eignet sich Vlies zum Überstreichen oder ein Qualitätsanstrich auf gespachteltem Untergrund.
+
+![Renovierungsbaustelle mit Leiter und Werkzeug auf Abdeckfolie](/img/a/wallpaper-removal-2.webp "Boden und Steckdosen vor dem Einweichen der Tapete abdecken – Wasser und Kleisterreste sind schwer zu entfernen.")
 
 ## Mietwohnung: Muss die Tapete raus?
 

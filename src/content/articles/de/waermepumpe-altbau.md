@@ -114,6 +114,8 @@ Beispiel: 22.000 kWh Gasverbrauch ÷ 2.200 h ≈ **10 kW**. Ein zu groß dimensi
 
 Notieren Sie für jeden Raum Typ, Höhe, Länge und Bautiefe der Heizkörper. Ein Plattenheizkörper „Typ 22“ (zwei Platten, zwei Konvektorlagen) liefert bei niedriger Vorlauftemperatur deutlich mehr Wärme als ein alter Rippenheizkörper gleicher Größe. Der Fachbetrieb kann mit diesen Daten ausrechnen, welche Leistung jeder Heizkörper bei 45 oder 55 °C bringt.
 
+![Mehrere Wärmepumpen-Außeneinheiten an einer Gebäudewand](/img/a/heat-pump-old-house-1.webp "Bei größeren Gebäuden können mehrere Außeneinheiten kombiniert werden, um den Wärmebedarf zu decken.")
+
 ## Heizkörper: Was tun, wenn sie zu klein sind?
 
 Oft sind nur zwei oder drei Räume das Problem – Wohnzimmer mit großer Fensterfläche, Bad, Eckzimmer unter dem Dach. Typische Lösungen:
@@ -303,6 +305,8 @@ Diese Fragen helfen Ihnen, Angebote vergleichbar zu machen und unseriöse Anbiet
 - [ ] Wie schnell ist der **Kundendienst** im Störungsfall erreichbar?
 
 Ein Angebot, das ohne Hausbesuch, ohne Fragen nach Verbrauch und Heizkörpern und mit Zeitdruck („Förderung nur noch diese Woche“) kommt, sollten Sie kritisch prüfen.
+
+![Altes Holzfenster wird ausgebaut, Werkzeug auf der Fensterbank](/img/a/heat-pump-old-house-2.webp "Undichte alte Fenster erhöhen den Wärmebedarf – oft reicht es, die schlimmsten Schwachstellen vor dem Wärmepumpen-Einbau zu beheben.")
 
 ## Warmwasser mit der Wärmepumpe
 

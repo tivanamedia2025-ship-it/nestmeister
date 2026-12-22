@@ -69,6 +69,8 @@ Planen Sie bei der Erde **10–20 % Reserve** ein, weil sie sich setzt. Ihre eig
 
 > **Tipp:** Hochbeeterde aus dem Sack kostet je nach Qualität etwa 0,20–0,50 € pro Liter. Wer Kompost aus dem eigenen Garten oder vom kommunalen Kompostwerk nutzt, spart bei einem 2-Meter-Beet leicht 100 € und mehr.
 
+![Hochbeete aus Holz mit Pflanzen an einem Gehweg](/img/a/raised-bed-1.webp "Hochbeete aus unbehandeltem Lärchen- oder Douglasienholz halten ohne Holzschutzmittel viele Jahre.")
+
 ## Herbst oder Frühjahr: Wann befüllen?
 
 **Der Herbst ist ideal.** Beim Gehölzschnitt und Laubrechen fällt genau das Material an, das Sie für die unteren Schichten brauchen – kostenlos. Über den Winter setzt sich die Füllung, die Verrottung kommt in Gang, und im März ist das Beet pflanzbereit. Füllen Sie im Frühjahr dann nur die abgesackte Erde auf.
@@ -136,6 +138,8 @@ Verwenden Sie **kein druckimprägniertes Holz** mit chemischem Holzschutz – Si
 1. **Rasensoden** auf der Grundfläche abstechen (später umgedreht als Schicht 2 verwenden).
 2. **Engmaschiges Drahtgitter** (Volierendraht, Maschenweite ca. 13 mm) auf den Boden legen und an den Seiten einige Zentimeter hochziehen.
 3. Bei Holz die Innenwände mit **Noppenfolie** auskleiden – Noppen zum Holz. Den Boden **nicht** mit Folie abdecken.
+
+![Hochbeet mit Salat und Kräutern im Garten](/img/a/raised-bed-2.webp "Die Arbeitshöhe von rund 80 bis 90 Zentimetern schont den Rücken beim Pflanzen und Ernten.")
 
 ## Was pflanze ich im ersten Jahr?
 

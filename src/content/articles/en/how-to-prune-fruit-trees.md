@@ -70,6 +70,8 @@ Understanding a few principles makes every decision easier:
 - **Fruit buds look different.** Fruit buds are fat and rounded; growth (leaf) buds are slim and pointed and lie flat against the shoot.
 - **Cut to where you want growth.** A shoot cut above an outward-facing bud will grow outwards from that bud.
 
+![Apple tree with red fruit against a bright sky](/img/a/fruit-tree-pruning-1.webp "An open canopy lets sun reach every fruit – apples grow bigger and colour better.")
+
 ## When to prune: winter or summer?
 
 | Fruit | Main pruning time | Why |
@@ -333,6 +335,8 @@ Pruning is only part of the story. Thinning fruit in early summer, after the nat
 | Pruning tip bearers like spur bearers | Cutting off the crop | Identify how your variety fruits |
 | Pruning in hard frost | Bark damage | Wait for milder days |
 | Blunt tools | Ragged wounds | Sharpen and clean blades |
+
+![Secateurs, gloves and garden tools on a white surface](/img/a/fruit-tree-pruning-2.webp "Sharp secateurs, a pruning saw and gloves are enough for most pruning work on young fruit trees.")
 
 ## Branch angles, spreaders and tying down
 

@@ -340,3 +340,11 @@ button,.btn,.cal-btn,.pm-go{font-family:var(--sans)}
 @media(max-width:640px){.header-in{gap:8px}.brand{font-size:20px;gap:6px}.brand svg{width:24px;height:24px}.lang-switch{padding:5px 8px;font-size:13px}.search-btn{padding:6px 8px}.sv-head-link{padding:0 8px;gap:5px}}
 @media(max-width:380px){.header-in{gap:6px}.brand span{font-size:17px}.lang-switch{padding:4px 6px;font-size:12px}.sv-head-link{padding:0 6px}.search-btn{padding:6px}}
 .tools-grid>*{min-width:0;overflow-wrap:anywhere}
+
+/* ---- inline article figures ---- */
+.prose .afig,.afig{margin:34px 0;padding:0}
+.afig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:4px;background:#e3e6df}
+.afig figcaption{margin-top:10px;font-size:14.5px;line-height:1.5;color:var(--muted);border-left:3px solid var(--signal,#ffd23c);padding-left:12px}
+.afig figcaption span{color:var(--ink)}
+.afig-credit{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
+.afig-credit a{color:inherit}

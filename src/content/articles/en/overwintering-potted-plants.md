@@ -83,6 +83,8 @@ Evergreen plants keep photosynthesising in winter. Warmth makes them use more en
 
 The RHS defines frost-free as a night-time minimum of 4°C. The Berlin plant protection office recommends a range of frost-free up to 10°C for most winter quarters, with around 10°C in a heated greenhouse as ideal.
 
+![Potted plant on a snow-covered garden table](/img/a/overwinter-pots-1.webp "Pots that stay outside over winter need root protection: wrap the pot and stand it on wood or polystyrene.")
+
 ## Plant-by-plant overwintering table
 
 This table combines guidance from the RHS, the Berlin plant protection office, the Saxony and Bavarian garden academies. Where sources differ, a range is given. Treat the figures as guide values, not hard limits.
@@ -190,6 +192,8 @@ Overwintering plants are packed close together in still air with little light, a
 | Root rot | Wilting despite wet compost, sour smell | Water less, repot in spring, trim rotten roots |
 
 The Berlin plant protection office notes that if a whole plant is heavily infested, approved pesticides work best at daytime temperatures of around 15°C – many are ineffective in a cold greenhouse. Always follow the label. Prevention – light, air and careful watering – beats cure. If plants share a living space with you, keep an eye on indoor humidity: our guide to [ideal humidity in the house](/en/home/ideal-humidity-in-house/) explains why very dry heated air stresses citrus and encourages spider mite.
+
+![Small tree in a bowl next to a bright window](/img/a/overwinter-pots-2.webp "Tender plants overwinter best somewhere bright and cool – an unheated room or conservatory is ideal.")
 
 ## Special cases: pelargoniums and fuchsias
 

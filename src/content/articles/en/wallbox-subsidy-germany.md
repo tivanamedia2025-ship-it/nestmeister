@@ -70,6 +70,8 @@ Planning a wallbox in Germany in 2026, you’ll find plenty of outdated articles
 
 Since then there’s been no federal grant for a private wallbox at a single-family home. If an article still mentions “KfW 440”, it’s out of date.
 
+![Wallbox on a wooden wall with a white car next to it](/img/a/wallbox-grant-1.webp "Grant schemes usually only apply if you apply before buying and installing.")
+
 ## The 2026 federal programme for apartment buildings
 
 From **15 April to 10 November 2026**, the Federal Ministry of Transport funded charging points in and at existing multi-unit residential buildings with up to **€500 million**.
@@ -154,6 +156,8 @@ Your own PV system cuts charging costs the most: with solar surplus charging, da
 | Total | approx. €30,500–54,000 |
 
 With the 2026 federal programme (6 spaces × €1,500), the grant was up to **€9,000**. Even without it, joint planning pays: the expensive base installation happens once, and later owners connect for a few hundred euros plus their wallbox. Load management avoids upgrading the house connection for every new EV.
+
+![Charging cable plugged into a white wallbox on a house wall](/img/a/wallbox-grant-2.webp "Some schemes only fund wallboxes with green electricity or smart control – check the conditions first.")
 
 ## Find your funding in 5 steps
 

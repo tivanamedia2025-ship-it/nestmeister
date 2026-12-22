@@ -92,6 +92,8 @@ A thermostatic radiator valve (TRV) doesn’t set power – it sets a **target t
 
 Turning it to 5 does **not** warm a cold room faster; it just keeps the valve open longer and the room overheats. Set the number you want to end up at.
 
+![Hand pressing a button on a digital thermostat](/img/a/heating-costs-1.webp "Turning the room temperature down by just one degree noticeably reduces heating energy use.")
+
 ## Free, starting today
 
 ### 1. Lower the temperature by one degree
@@ -153,6 +155,8 @@ Many boilers send water to the radiators hotter than the house needs. Have the *
 ### 14. Insulate pipes and service the system
 
 **Uninsulated heating and hot-water pipes** in the cellar heat spaces that don’t need it; pipe insulation is cheap and quick to fit. And have the boiler or heat pump **serviced** regularly – a well-tuned system burns less fuel and breaks down less.
+
+![Smoking chimney on a house roof in morning mist](/img/a/heating-costs-2.webp "Homes heated with gas or oil have also paid a CO₂ price since 2021 – one more reason to cut consumption.")
 
 ## Hot water: the second-biggest cost
 

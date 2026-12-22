@@ -70,6 +70,8 @@ Bakterien, Pilze, Regenwürmer, Asseln und viele andere Bodenlebewesen zersetzen
 
 **Faustregel:** Etwa gleiche Volumenanteile, eher etwas mehr Braun als Grün. Wer viel Rasenschnitt hat, braucht entsprechend viel Laub oder Häckselgut.
 
+![Offene Holzkomposter mit Gartenabfällen](/img/a/composting-1.webp "Mehrere Kammern erleichtern das Umsetzen: Eine wird befüllt, in der anderen reift der Kompost.")
+
 ## Was darf nicht auf den Kompost?
 
 - Fleisch, Wurst, Fisch, Knochen, Milchprodukte und gekochte Speisen (Ratten, Geruch)
@@ -151,6 +153,8 @@ Nach 2–3 Monaten setzen Sie den Kompost um: Alles mit der Grabegabel umschicht
 | Verwendung | Mulch unter Sträuchern und Bäumen | Beete, Aussaat, Hochbeet, Rasen |
 
 **Kressetest:** Füllen Sie etwas Kompost in ein Glas, säen Sie Kresse aus und halten Sie sie feucht. Keimt die Kresse gleichmäßig und bleibt grün, ist der Kompost reif genug für empfindliche Pflanzen.
+
+![Kompost aus Laub und Pflanzenresten vor einem Holzzaun](/img/a/composting-2.webp "Grüne und braune Materialien im Wechsel schichten – so bleibt der Kompost locker und riecht nicht.")
 
 ## Kompost sieben und verwenden
 

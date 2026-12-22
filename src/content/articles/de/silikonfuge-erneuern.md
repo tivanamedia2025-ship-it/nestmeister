@@ -68,6 +68,8 @@ Eine Silikonfuge ist unscheinbar – bis sie schwarz wird, reißt oder sich lös
 
 Achten Sie auf einen passenden Farbton zur Fliesenfuge (weiß, grau, manhattan, jasmin, transparent) – Hersteller bieten viele Farbtöne an.
 
+![Modernes Bad mit freistehender Badewanne und Steinwand](/img/a/sealant-renewal-1.webp "Silikonfugen an Wanne und Dusche sind Wartungsfugen – sie müssen alle paar Jahre erneuert werden.")
+
 ## Werkzeug und Material
 
 - Sanitärsilikon (eine 300-ml-Kartusche reicht für etwa 10–15 m Fuge bei 5–6 mm Breite)
@@ -133,6 +135,8 @@ Ziehen Sie das Malerkrepp sofort nach dem Glätten ab, solange das Silikon noch 
 - Seifen- und Shampooreste abspülen – sie sind Nahrung für Schimmel.
 - Duschvorhang und Badematte regelmäßig waschen.
 - Mehr zur Luftfeuchtigkeit: [Luftfeuchtigkeit in der Wohnung](/de/wohnen/luftfeuchtigkeit-wohnung/).
+
+![Badezimmer mit Dusche, Waschtisch und Glasabtrennung](/img/a/sealant-renewal-2.webp "Vor dem Neuverfugen müssen alte Silikonreste vollständig entfernt und die Fuge trocken sein.")
 
 ## Was kostet es?
 

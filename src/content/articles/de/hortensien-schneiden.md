@@ -76,6 +76,8 @@ Ein Sonderfall sind **remontierende Bauernhortensien** wie die Serie ‘Endless 
 
 **Tipp, wenn das Etikett fehlt:** Schauen Sie sich die Pflanze im Herbst oder Winter an. Sitzen an den Triebspitzen dicke, rundliche Knospen, handelt es sich fast sicher um eine Hortensie der Gruppe 1. Bei Rispen- und Schneeballhortensien sind die Knospen im Winter klein und unscheinbar, die Triebe wirken dünn und gleichmäßig. Wenn Sie unsicher sind, schneiden Sie ein Jahr lang nur verblühte Blüten ab und beobachten Sie, wo im Sommer die neuen Blüten erscheinen.
 
+![Blühende blaue und violette Hortensien in dichtem Laub](/img/a/hydrangea-pruning-1.webp "Bauern- und Tellerhortensien blühen am vorjährigen Holz – wer sie im Frühjahr stark zurückschneidet, schneidet die Blüten weg.")
+
 ## Der richtige Zeitpunkt: Hortensien-Schnittkalender
 
 Für fast alle Hortensien gilt: **Hauptschnitt im zeitigen Frühjahr**, wenn die stärksten Fröste vorbei sind. Ratgeber wie ÖKO-TEST nennen den Zeitraum von Ende Februar bis Anfang April als ideal, toom empfiehlt für die Schnittgruppe 1 Anfang bis Mitte März, für die Gruppe 2 Ende Februar bis Anfang März. In rauen Lagen (Mittelgebirge, Alpenvorland, Ostdeutschland mit kontinentalem Klima) dürfen Sie bei Bauernhortensien gern bis Anfang April warten. Im Weinbauklima am Oberrhein oder in milden Stadtlagen kann es etwas früher losgehen.
@@ -224,6 +226,8 @@ Die Kletterhortensie klettert mit Haftwurzeln an Mauern, Zäunen oder Bäumen un
 **Verjüngung:** Ältere Kletterhortensien vertragen einen starken Rückschnitt im Frühjahr. Wer aber alles auf einmal zurücknimmt, verzichtet für ein paar Sommer auf Blüten. Die RHS empfiehlt, eine radikale Verkleinerung über drei bis vier Jahre zu verteilen.
 
 **Vögel beachten:** Dichte Kletterhortensien sind beliebte Brutplätze. Schauen Sie vor dem Sommerschnitt genau hin. § 39 Bundesnaturschutzgesetz untersagt vom 1. März bis 30. September das starke Zurückschneiden von Hecken, Gebüschen und anderen Gehölzen; schonende Form- und Pflegeschnitte bleiben erlaubt. Ob die Regel auch für Ziersträucher im Hausgarten gilt, wird unterschiedlich ausgelegt – unabhängig davon ist es immer verboten, besetzte Nester zu stören. Mehr dazu finden Sie in unserem Ratgeber [Hecke schneiden](/de/garten/hecke-schneiden/).
+
+![Großer Strauch mit rosa Hortensienblüten](/img/a/hydrangea-pruning-2.webp "Ältere, dichte Sträucher verjüngen Sie, indem Sie jedes Jahr einige der ältesten Triebe bodennah entfernen.")
 
 ## Verblühtes: abschneiden oder stehen lassen?
 

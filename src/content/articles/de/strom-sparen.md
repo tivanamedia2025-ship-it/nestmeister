@@ -80,6 +80,8 @@ Die Werte sind grobe Orientierungen. Liegen Sie deutlich darüber, gibt es fast 
 
 **Was eine Kilowattstunde bedeutet:** Ein Gerät mit 1.000 Watt verbraucht in einer Stunde 1 kWh. Bei 35 ct/kWh kostet ein Gerät mit 10 Watt Dauerverbrauch rund 31 € im Jahr, mit 100 Watt rund 307 €.
 
+![Glühbirne mit leuchtendem Glühfaden](/img/a/save-electricity-1.webp "Alte Glühlampen verbrauchen ein Vielfaches einer LED mit gleicher Helligkeit – der Tausch rechnet sich schnell.")
+
 ## Stromfresser finden
 
 1. **Zählerstand regelmäßig ablesen:** wöchentlich oder monatlich notieren – Ausreißer fallen sofort auf.
@@ -231,6 +233,8 @@ Rechnen Sie bei alten Geräten aus, wann sich ein Austausch lohnt, prüfen Sie e
 | Wasserkocher (5× Tee) | – | ca. 10 ct | nur benötigte Menge kochen |
 
 Ein Heizlüfter im Arbeitszimmer kann an einem Arbeitstag mehr kosten als alle anderen Geräte zusammen in einer Woche.
+
+![Sicherungskasten mit beschrifteten Leitungsschutzschaltern](/img/a/save-electricity-2.webp "Mit einem Strommessgerät oder dem Smart Meter finden Sie heraus, welche Stromkreise und Geräte am meisten verbrauchen.")
 
 ## Strom sparen mit Kindern und in der Familie
 

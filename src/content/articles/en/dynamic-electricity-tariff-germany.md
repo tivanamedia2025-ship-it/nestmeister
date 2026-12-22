@@ -83,6 +83,8 @@ Your dynamic tariff uses this wholesale price as the energy part of your price p
 
 The fixed components usually make up most of the final price. Even at a wholesale price of zero you still pay a significant amount per kWh. That also softens the effect of price spikes in percentage terms.
 
+![Rows of electricity meters on a wall](/img/a/dynamic-tariff-1.webp "A dynamic tariff needs a smart meter that records consumption every quarter of an hour.")
+
 ## A typical day
 
 | Time | Typical wholesale level | Why |
@@ -163,6 +165,8 @@ With **Module 3** your grid operator sets time windows with low, standard and hi
 | Surprise bills | no smart meter, standard load profile billing | switch only with a smart meter |
 | Higher fixed costs | metering, base fee | compare total cost, not just the energy price |
 | Automation failure | app or device errors | check charge plans and notifications |
+
+![Several electricity meters on a red house wall](/img/a/dynamic-tariff-2.webp "Older analogue meters can't measure time slots – the meter operator has to replace them with a smart meter.")
 
 ## Choosing a provider: checklist
 

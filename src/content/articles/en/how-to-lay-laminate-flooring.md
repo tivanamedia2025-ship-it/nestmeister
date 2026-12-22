@@ -69,6 +69,8 @@ In most cases, yes. You don’t need special skills, but you do need **care in t
 
 **Example, 20 m²:** laying it yourself with mid-range laminate costs about €300–700 in materials. A fitter adds roughly €300–600 in labour plus skirting. These are 2026 guide prices from Germany; prices vary by region and country.
 
+![Close-up of dark wooden floorboards](/img/a/laminate-flooring-1.webp "Laminate and floorboards look calmest when laid in the direction of the incoming light.")
+
 ## Choosing the right laminate
 
 - **Wear rating:** AC3/class 31 for bedrooms, **AC4/class 32 for living rooms, hallways and kitchens**, AC5/class 33 for very heavy use.
@@ -200,6 +202,8 @@ Laminate can go on underfloor heating if **both the laminate and the underlay ar
 | Cloakroom/WC | possible with water-resistant laminate | seal edges around the toilet with flexible sealant |
 
 “Water-resistant” laminate tolerates spills for a limited time, not standing water – the manufacturer states for how long.
+
+![Light wooden surface with natural grain](/img/a/laminate-flooring-2.webp "Modern laminate designs mimic wood grain convincingly – the usage class tells you more about durability.")
 
 ## Laying through doorways and several rooms
 

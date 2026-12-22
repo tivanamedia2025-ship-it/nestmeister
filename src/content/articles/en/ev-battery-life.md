@@ -103,6 +103,8 @@ Other analyses by breakdown organisations and battery-testing firms broadly agre
 
 These figures are averages; individual cars vary with chemistry, climate and charging habits.
 
+![Dashboard of an electric car with a large screen](/img/a/ev-battery-1.webp "The displayed range is an estimate – the actual battery condition can only be measured with a battery test.")
+
 ## What speeds up ageing?
 
 | Factor | Why | What you can do |
@@ -216,6 +218,8 @@ This is why modern EVs show much less degradation than early models without acti
 | Software updates | rare | over-the-air improvements |
 
 If you’re buying an older used EV without active cooling, a battery health check is especially important – particularly if it has lived in a hot climate.
+
+![Small electric car on a snowy forest road](/img/a/ev-battery-2.webp "Cold temporarily reduces range but doesn't damage the battery permanently – heat matters more for ageing.")
 
 ## What degradation means for resale value
 

@@ -117,6 +117,8 @@ Achten Sie darauf, dass alle Pakete dieselbe **Charge (Brand- bzw. Sortiernummer
 
 **Rechenbeispiel:** Ein Bad mit 2,40 × 3,10 m hat 7,44 m². Mit 10 % Verschnitt sind das 8,2 m², mit einem Reservepaket bestellen Sie also rund 9 m². Bei 60 × 60-cm-Fliesen (etwa 3 Stück pro m² laut BAUHAUS) sind das rund 25 Fliesen.
 
+![Ebenerdige Dusche mit großformatigen hellen Bodenfliesen und Glaswand](/img/a/floor-tiling-1.webp "Großformatige Fliesen mit schmalen Fugen wirken ruhig – im Duschbereich braucht der Boden trotzdem Gefälle zum Ablauf.")
+
 ## Werkzeug und Material: Die Checkliste
 
 | Werkzeug / Material | Wofür | Hinweis |
@@ -362,6 +364,8 @@ Fliesen ab 60 × 60 cm, Langformate von 120 cm und mehr oder gar 120 × 120 cm s
 - **Bewegungsfugen:** Feldbegrenzungen und Bewegungsfugen im Estrich müssen im Fliesenbelag exakt übernommen werden.
 
 Wenn Sie zum ersten Mal fliesen, ist ein mittleres Format (z. B. 30 × 60 cm) im Drittelverband ein guter Kompromiss: wirkt großzügig, ist aber deutlich gutmütiger.
+
+![Gemusterte Bodenfliesen mit Ornamenten in Braun und Beige](/img/a/floor-tiling-2.webp "Bei Musterfliesen vorher trocken auslegen: So sehen Sie, wie sich das Motiv über die Fläche fortsetzt.")
 
 ## Fliese auf Fliese verlegen
 

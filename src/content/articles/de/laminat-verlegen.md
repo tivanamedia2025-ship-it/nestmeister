@@ -69,6 +69,8 @@ In den meisten Fällen ja. Sie brauchen kein Spezialwissen, aber **Sorgfalt bei 
 
 **Beispiel 20 m²:** Selbst verlegt mit mittlerem Laminat zahlen Sie rund 300–700 € Material. Lassen Sie verlegen, kommen etwa 300–600 € Arbeitslohn plus Sockelleisten dazu. Angaben sind Richtwerte für 2026; regionale Preise schwanken.
 
+![Dunkle Holzdielen in Nahaufnahme](/img/a/laminate-flooring-1.webp "Laminat und Dielen wirken am ruhigsten, wenn sie in Richtung des Lichteinfalls verlegt werden.")
+
 ## Das richtige Laminat wählen
 
 - **Nutzungsklasse:** 21–23 für Wohnbereiche mit wenig Belastung, **31–32 für Wohnzimmer, Flur und Küche**, 33 für sehr stark genutzte Flächen.
@@ -170,6 +172,8 @@ Diele exakt auf die vorletzte Reihe legen, mit einer zweiten Diele den Abstand z
 ### Schritt 10: Sockelleisten und Übergänge
 
 Abstandskeile entfernen und Sockelleisten **an der Wand befestigen, nicht am Boden** – der Boden muss sich frei bewegen können. An Türschwellen und Übergängen zu anderen Böden setzen Sie ein **Übergangsprofil**.
+
+![Helle Holzoberfläche mit natürlicher Maserung](/img/a/laminate-flooring-2.webp "Moderne Laminatdekore bilden Holzmaserungen täuschend echt nach – die Nutzungsklasse sagt mehr über die Strapazierfähigkeit.")
 
 ## Laminat, Vinyl oder Parkett?
 

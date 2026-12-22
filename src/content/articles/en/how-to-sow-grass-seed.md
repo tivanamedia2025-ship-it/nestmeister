@@ -87,6 +87,8 @@ Cheap mixes can contain coarse agricultural grasses that grow fast but don’t f
 | Browntop bent | 10–14 days | very fine, close mowing | needs care |
 | Tall fescue | 10–14 days | very deep roots, heat tolerant | coarser leaf |
 
+![Freshly mown striped lawn in a sunny garden](/img/a/lawn-sowing-1.webp "A dense lawn takes a few months after sowing – make the first cuts only once the grass is about 8 to 10 centimetres tall.")
+
 ## How much seed?
 
 | Job | Rate (typical – check pack) | 50 m² lawn |
@@ -237,6 +239,8 @@ Early autumn is the best time to overseed.
 | May–June | first cuts, mow off annual weeds |
 | June–August | water deeply in hot, dry spells |
 | September | overseed patches, autumn feed |
+
+![Young seedlings emerging from the soil](/img/a/lawn-sowing-2.webp "Until germination, keep the soil evenly moist – even brief drying out can kill seedlings.")
 
 ## Watering guide for new grass
 

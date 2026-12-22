@@ -63,6 +63,8 @@ Garden birds fall roughly into two groups:
 
 The best feeding station caters for both: hanging feeders for seed-eaters and a ground tray or table for soft-billed birds.
 
+![Two goldfinches at a feeder filled with sunflower seeds](/img/a/bird-feeding-1.webp "Tube feeders are more hygienic than open bird tables because the birds can't walk in the food.")
+
 ## The best foods
 
 | Food | Who eats it | Tips |
@@ -168,6 +170,8 @@ Concentrating many birds in one place can spread disease. The most serious is **
 5. **If you see sick birds:** stop feeding and empty birdbaths for at least two weeks so birds disperse, then restart gradually with clean feeders. You can report sick or dead birds to Garden Wildlife Health.
 
 Other conditions to watch for include avian pox (warty growths, mainly on great tits), salmonellosis and aspergillosis from mouldy food.
+
+![Robin on a mossy branch](/img/a/bird-feeding-2.webp "Robins prefer to feed on the ground – oats, raisins or mealworms in a ground tray.")
 
 ## Cats, sparrowhawks and window strikes
 

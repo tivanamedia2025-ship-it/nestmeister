@@ -67,6 +67,8 @@ Die Ladenorm IEC 61851-1 legt für kabelgebundenes Laden einen Mindeststrom von 
 
 Die meisten Wallboxen in Deutschland sind dreiphasig mit 11 kW angeschlossen. Ohne Phasenumschaltung startet das reine Solarladen damit erst bei rund 4,1 kW Überschuss. Zwischen 3,7 kW (einphasig maximal bei 16 A) und 4,1 kW (dreiphasig minimal) entsteht eine kleine Lücke, die Wallboxen mit Umschaltung über Hysterese-Werte überbrücken.
 
+![Elektroauto lädt unter einem Carport an einer Wallbox neben dem Hauseingang](/img/a/solar-surplus-charging-1.webp "Mit PV-Überschussladen fließt nur der Strom ins Auto, den das Haus gerade nicht selbst braucht.")
+
 ## Phasenumschaltung: das wichtigste Ausstattungsmerkmal
 
 | Wallbox | Laden ab | Bis | Vorteil | Nachteil |
@@ -122,6 +124,8 @@ Wie hoch der Solaranteil ist, hängt davon ab, wie oft das Auto tagsüber zu Hau
 | Mai–August | häufig 4–7 kW über viele Stunden | täglich, auch dreiphasig |
 | März–April, September–Oktober | 1,5–4 kW, wechselhaft | mit Phasenumschaltung gut |
 | November–Februar | selten über 1,4 kW | kaum, Netz- oder Tarifladen nötig |
+
+![Solarmodule auf einem Flachdach bei Sonnenuntergang](/img/a/solar-surplus-charging-2.webp "Abends und im Winter reicht der Überschuss selten – dann lädt die Wallbox mit Netzstrom oder wartet auf den nächsten Sonnentag.")
 
 ## PV-Überschussladen einrichten in 7 Schritten
 

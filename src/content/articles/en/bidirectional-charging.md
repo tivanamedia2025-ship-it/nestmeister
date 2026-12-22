@@ -78,6 +78,8 @@ The battery stores direct current (DC); your home runs on alternating current (A
 
 The practical upshot: not every charger works with every car. In 2026, bidirectional charging essentially works only with **combinations approved by the carmaker**.
 
+![Grey charging station on a wooden wall](/img/a/bidirectional-charging-1.webp "Bidirectional charging needs a charger designed for it and a vehicle that is allowed to send power back.")
+
 ## The rules in Germany since 2026
 
 - **No more double grid fees:** owners used to pay grid fees when charging and effectively again when the fed-back power was used. The amended Energy Industry Act (passed November 2025) removed this double burden **from 1 January 2026**, putting EVs on a par with stationary home batteries.
@@ -140,6 +142,8 @@ If you commute by car during the day, V2H and solar don’t match well – the c
 - **Warranty:** some manufacturers cap discharge energy or operating hours for V2H/V2G. Check before activating.
 - **Minimum charge:** good systems let you set a floor, say 40%, so the car is always ready to drive.
 - **Departure time:** the energy manager knows when the car must be full.
+
+![Compact charging post next to a parked electric car](/img/a/bidirectional-charging-2.webp "Whether your own car supports vehicle-to-home is listed in its specifications or available from the manufacturer.")
 
 ## Backup power: can the car run your house in a power cut?
 

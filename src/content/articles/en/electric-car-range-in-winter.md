@@ -75,6 +75,8 @@ These are guide figures. Model, heat pump, battery insulation, trip length and d
 
 **Example:** a car with a WLTP range of 250 miles might do around 220 miles in real summer driving. At about 0 °C with 20% higher consumption, expect roughly 175–190 miles; on a frosty motorway, perhaps 145–165 miles.
 
+![Snow-covered cars parked along a street](/img/a/ev-winter-1.webp "If you park outside, plan your departure: preheating while plugged in saves battery and range.")
+
 ## Charging in winter
 
 **At home:** a 7 kW home charger works fine with a cool battery. The car warms the battery if needed. Tip: schedule charging so it finishes just before you leave – the battery will still be warm.
@@ -154,6 +156,8 @@ More on battery ageing: [EV battery life](/en/ev-charging/ev-battery-life/).
 | SUV | 3.0–3.5 miles/kWh | 2.4–2.8 miles/kWh | 190 / 150 miles |
 
 These are rough averages for mixed driving and vary widely by model and journey type.
+
+![Dark car driving through a snowy landscape](/img/a/ev-winter-2.webp "Cold cuts range mainly through cabin heating and a cold battery – more on short trips than on long ones.")
 
 ## What does heating cost in an EV?
 

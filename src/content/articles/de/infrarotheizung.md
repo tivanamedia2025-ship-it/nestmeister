@@ -97,6 +97,8 @@ Laut Vattenfall braucht eine Natursteinheizung etwa 15 bis 30 Minuten, eine Glas
 
 Hersteller werben gern damit, dass Sie mit Infrarot die Raumluft um 2 bis 3 Grad niedriger halten können, ohne zu frieren. Plausibel ist der Effekt, weil warme Oberflächen die gefühlte Temperatur erhöhen. Die Größenordnung ist aber umstritten: Der britische Bericht von 2025 nennt in seiner Literaturauswertung eine Absenkung der Lufttemperatur um 0,6 Grad bei gleichem Komfort. Rechnen Sie deshalb lieber nicht mit großen Spareffekten durch niedrigere Raumtemperatur – jedes eingesparte Grad bringt laut EnBW zwar bis zu 6 Prozent weniger Heizenergie, aber die Wunschtemperatur bestimmt am Ende Ihr Wohlbefinden.
 
+![Raum mit klassischem Heizkörper unter dem Fenster](/img/a/infrared-heating-1.webp "Klassische Heizkörper erwärmen vor allem die Luft; Infrarotpaneele geben dagegen Strahlungswärme an Wände, Möbel und Menschen ab.")
+
 ## Vor- und Nachteile im Überblick
 
 | Vorteile | Nachteile |
@@ -284,6 +286,8 @@ Ein spezieller Wärmepumpentarif würde die Wärmepumpe noch günstiger machen; 
 - Der Wärmebedarf ist sehr klein (Passivhaus, kleine sehr gut gedämmte Wohnung), sodass die Investition in eine Wärmepumpe sich nie amortisieren würde.
 - Es geht nur um einzelne Räume oder wenige Wochen im Jahr.
 - Eine Wärmepumpe ist baulich nicht möglich oder in der Mietwohnung keine Option.
+
+![Elektrischer Heizlüfter mit Drehreglern](/img/a/infrared-heating-2.webp "Heizlüfter und Infrarotpaneele laufen beide mit Strom – als Dauerheizung sind beide nur bei sehr niedrigem Wärmebedarf sinnvoll.")
 
 ## Infrarotheizung vs. Nachtspeicher und Heizlüfter
 

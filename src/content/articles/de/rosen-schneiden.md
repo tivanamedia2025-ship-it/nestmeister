@@ -71,6 +71,8 @@ Rosen danken einen guten Schnitt mit kräftigen Trieben, gesundem Laub und viele
 
 In milden Regionen kann der Frühjahrsschnitt früher erfolgen, in rauen Lagen auch erst Mitte April. Entscheidend ist: Starke Fröste sollten vorbei sein.
 
+![Hand schneidet mit einer Rosenschere einen grünen Trieb](/img/a/rose-pruning-1.webp "Eine scharfe Bypass-Schere macht glatte Schnitte, die schnell verheilen – stumpfe Klingen quetschen die Triebe.")
+
 ## Werkzeug und Material
 
 - Scharfe Bypass-Rosenschere (zwei aneinander vorbeigleitende Klingen)
@@ -138,6 +140,8 @@ Diese Rosen blühen öfter und brauchen jedes Frühjahr einen kräftigen Schnitt
 ## Strauchrosen
 
 Öfter blühende Strauchrosen werden um etwa ein Drittel gekürzt, damit sie ihre natürliche, ausladende Form behalten. Entfernen Sie alle zwei bis drei Jahre einen der ältesten Triebe bodennah – so verjüngt sich der Strauch laufend. Einmal blühende Strauchrosen schneiden Sie nach der Blüte, indem Sie einige alte Triebe herausnehmen.
+
+![Beet mit vielen rot blühenden Rosen](/img/a/rose-pruning-2.webp "Öfter blühende Beetrosen werden im Frühjahr kräftig auf drei bis fünf Augen zurückgeschnitten.")
 
 ## Kletterrosen und Rambler
 

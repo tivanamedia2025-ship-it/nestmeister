@@ -84,6 +84,8 @@ Wallpaper only stays up on a suitable wall. It must be **sound, clean, dry, smoo
 
 **Sizing** means brushing on diluted paste (or a dedicated size) to seal porous walls. It stops the wall sucking the moisture out of the paste and makes the paper easier to slide into position.
 
+![Hands with a filling knife and trowel smoothing a wall](/img/a/wallpapering-1.webp "Before wallpapering, fill and sand holes and cracks – every unevenness will show through later.")
+
 ## How many rolls do I need?
 
 A standard UK/European roll is **0.53 m × 10.05 m** (about 5.3 m²). Wide non-woven papers come in around 1.06 m widths and longer lengths.

@@ -78,6 +78,8 @@ Eine Autobatterie speichert Gleichstrom (DC), das Hausnetz arbeitet mit Wechsels
 
 Für Sie entscheidend: Nicht jede Wallbox funktioniert mit jedem Auto. Bidirektionales Laden funktioniert 2026 praktisch nur mit **vom Autohersteller freigegebenen Kombinationen**.
 
+![Graue Ladestation an einer Holzwand](/img/a/bidirectional-charging-1.webp "Für bidirektionales Laden braucht es eine dafür ausgelegte Ladestation und ein Fahrzeug, das Strom zurückgeben darf.")
+
 ## Rechtslage 2026: Was sich geändert hat
 
 - **Keine doppelten Netzentgelte mehr:** Bisher zahlten Halter Netzentgelte beim Laden und praktisch noch einmal beim späteren Verbrauch des zurückgespeisten Stroms. Mit der Novelle des Energiewirtschaftsgesetzes vom November 2025 entfällt diese Doppelbelastung **seit dem 1. Januar 2026** – das Auto wird stationären Heimspeichern gleichgestellt.
@@ -129,6 +131,8 @@ Zum Vergleich: Eine normale 11-kW-Wallbox kostet 500–1.500 €, ein stationär
 ## Notstrom: Kann das Auto bei Stromausfall das Haus versorgen?
 
 Nur mit einer **ersatzstromfähigen** Anlage. Dafür muss das Haus bei Netzausfall automatisch und sicher vom öffentlichen Netz getrennt werden, damit keine Spannung ins Netz zurückfließt. Viele V2H-Systeme bieten das nicht oder nur mit zusätzlicher Umschalteinrichtung. Die einfache Alternative: Mit **V2L** und einem Verlängerungskabel betreiben Sie im Notfall gezielt einzelne Geräte wie Kühlschrank, Router oder Heizungspumpe (nur mit geeignetem Anschluss durch eine Elektrofachkraft).
+
+![Kompakte Ladesäule neben einem geparkten Elektroauto](/img/a/bidirectional-charging-2.webp "Ob das eigene Auto Vehicle-to-Home unterstützt, steht in den technischen Daten oder erfahren Sie beim Hersteller.")
 
 ## Bidirektional laden: in 6 Schritten zum eigenen System
 

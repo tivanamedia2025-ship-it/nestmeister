@@ -69,6 +69,8 @@ Dazu kommen **Ladeverluste**: Beim Laden mit Wechselstrom gehen etwa 10 % verlor
 
 Achten Sie bei Ladetarifen auf **Grundgebühren** und **Blockiergebühren** (Minutenpreise nach einer bestimmten Standzeit) – sie sind im kWh-Preis nicht enthalten.
 
+![Weißes Elektroauto an einer Ladesäule mit Display](/img/a/ev-charging-costs-1.webp "An öffentlichen Ladesäulen kostet die Kilowattstunde meist deutlich mehr als zu Hause – der Tarif macht den Unterschied.")
+
 ## Was kostet eine Ladung?
 
 Beispiel: Akku mit 60 kWh, Laden von 20 auf 80 % (36 kWh plus ca. 10 % Verluste = ca. 40 kWh):
@@ -134,6 +136,8 @@ Einige Betreiber testen **zeitabhängige Preise**: Nachts oder bei wenig Auslast
 ## Kostenlos laden: Gibt es das noch?
 
 Ja, aber seltener. Kostenlose Säulen finden Sie gelegentlich bei **Supermärkten, Möbelhäusern, Hotels** und Restaurants – meist als Service für Kunden, oft mit begrenzter Ladedauer. **Laden beim Arbeitgeber** ist für Beschäftigte steuerfrei und damit besonders attraktiv. Planen Sie Gratis-Laden aber nicht fest ein: Viele Angebote wurden in den letzten Jahren gestrichen oder kostenpflichtig.
+
+![Elektroauto lädt an einer blauen Schnellladesäule](/img/a/ev-charging-costs-2.webp "Schnellladen ist bequem auf Langstrecken, aber in der Regel die teuerste Art zu laden.")
 
 ## E-Auto oder Benziner: Was kosten 100 km?
 

@@ -88,6 +88,8 @@ These ranges match the advice of the German Environment Agency, consumer advice 
 | Spring/autumn | 45–60% | 45–55% | regular wide-open ventilation; don’t let rooms go cold |
 | Summer | 50–70% | below 60% | ventilate morning and night; keep windows shut in the heat |
 
+![Many potted houseplants in front of a bright window](/img/a/indoor-humidity-1.webp "Houseplants release moisture – rooms with mould problems shouldn't be crowded with them.")
+
 ## The dew point: why cold walls are the real problem
 
 Mould doesn’t grow in the air – it grows **on surfaces**. And next to a cold wall, humidity is much higher than in the middle of the room. The **dew point** is the temperature at which water vapour turns back into liquid water.
@@ -200,6 +202,8 @@ Below about **30–35%** it gets uncomfortable: dry eyes, cracked lips, irritate
 | Ultrasonic | creates a fine mist | quiet, cheap | spreads germs and limescale unless you use demineralised water and clean daily |
 
 Whatever you choose: **change the water daily**, clean the tank weekly and limit it to 50% with a humidistat. A badly maintained humidifier is worse for your health than dry air.
+
+![Digital hygrometer showing temperature and humidity](/img/a/indoor-humidity-2.webp "An inexpensive hygrometer shows whether humidity is in the recommended range of roughly 40 to 60 percent.")
 
 ## Problem rooms: bedroom, bathroom, cellar, new build
 

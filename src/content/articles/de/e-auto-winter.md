@@ -77,6 +77,8 @@ Die Werte sind Richtwerte. Wie stark ein Auto betroffen ist, hängt von Modell, 
 
 **Rechenbeispiel:** Ein Auto mit 400 km WLTP-Reichweite schafft im Sommer real vielleicht 350 km. Im Winter bei 0 °C mit 20 % Mehrverbrauch sind es eher 280–300 km, auf der Autobahn bei Frost auch nur 230–260 km.
 
+![Verschneite Autos am Straßenrand](/img/a/ev-winter-1.webp "Wer draußen parkt, sollte die Abfahrt planen: Vorheizen am Ladekabel schont Akku und Reichweite.")
+
 ## Laden im Winter
 
 **An der Wallbox zu Hause** ist Kälte kaum ein Problem: Die Ladeleistung von 11 kW kann auch ein kühler Akku meist aufnehmen. Das Auto heizt den Akku bei Bedarf selbst. Tipp: Laden Sie so, dass der Ladevorgang kurz vor der Abfahrt endet – dann ist der Akku noch warm. Mehr zur Installation: [Wallbox installieren](/de/e-auto/wallbox-installieren/).
@@ -159,6 +161,8 @@ Wer an öffentlichen Säulen lädt, sollte im Winter:
 | SUV | 18–22 kWh/100 km | 22–27 kWh/100 km | 300 / 240 km |
 
 Die Werte sind grobe Durchschnittswerte für gemischte Fahrten inklusive Ladeverluste und schwanken stark nach Modell und Fahrprofil.
+
+![Dunkles Auto fährt durch eine verschneite Landschaft](/img/a/ev-winter-2.webp "Kälte senkt die Reichweite vor allem durch die Heizung und einen kalten Akku – auf Kurzstrecken stärker als auf langen Fahrten.")
 
 ## Was kostet das Heizen im E-Auto?
 

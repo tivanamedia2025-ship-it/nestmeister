@@ -104,6 +104,8 @@ People who have just paid for new double or triple glazing are often alarmed to 
 
 Misting, droplets or a milky film *inside* a double-glazed unit has nothing to do with your ventilation or heating. Sealed units are made airtight in the factory with dry air or an inert gas between the panes. Which? notes that damaged seals let moisture get in between the panes. Once the edge seal has failed, the unit insulates less well and the fogging will not go away. The fix is to replace the sealed glazing unit – the frame can often stay. Which? also points out that double glazing often comes with a 10-year, 20-year or lifetime guarantee, so check your paperwork before paying for a replacement.
 
+![Condensation droplets on a window pane in warm evening light](/img/a/window-condensation-1.webp "Droplets on the inside show the room air is humid and the glass is cold enough for water to condense.")
+
 ## Why persistent condensation matters
 
 A misted window for half an hour does no harm. Water that sits on the same surfaces day after day does:
@@ -222,6 +224,8 @@ Warmer glass attracts less condensation. Homebuilding & Renovating gives typical
 - **Old double glazing:** early units without low-E coatings run much colder than current ones. Replacing just the sealed units is sometimes possible.
 - **Insulation:** Which? and Checkatrade both point to loft and cavity wall insulation as longer-term fixes, because warmer walls and ceilings mean fewer cold spots around the window.
 - **New windows and airtightness:** new windows are much more airtight than old ones, so after replacement you need to rely on trickle vents and fans far more. Many people find condensation gets *worse* after new windows go in, purely because draughts used to do the ventilating.
+
+![Misted window pane with water droplets in front of a green garden](/img/a/window-condensation-2.webp "Windows that mist up in the morning are a sign of too little ventilation overnight – a burst of airing helps straight away.")
 
 ## Black mould on window sills, frames and seals
 

@@ -72,6 +72,8 @@ Before you look at ads, answer these questions:
 
 A simple rule: aim for a **real-world winter range** of at least twice your normal daily distance, so you aren't charging every day and have a buffer.
 
+![Interior of a modern electric car with steering wheel and display](/img/a/used-ev-1.webp "On a test drive, check the battery menus: many cars show remaining capacity or charging history.")
+
 ## The battery: checking the heart of the car
 
 ### Why the battery matters
@@ -283,6 +285,8 @@ Avoid cars with structural damage or damage near the battery unless a qualified 
 - **Out of warranty:** many faults can be fixed by replacing individual **modules** rather than the whole pack; specialist EV repairers are becoming more common.
 - **Full replacement** is expensive, but rare on modern cars.
 - **Second-life:** old batteries are increasingly reused as stationary storage and then recycled.
+
+![Electric car cockpit with a large touchscreen](/img/a/used-ev-2.webp "Software updates and transferable connected services belong on the checklist for a used EV.")
 
 ## Insurance
 

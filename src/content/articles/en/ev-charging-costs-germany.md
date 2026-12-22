@@ -69,6 +69,8 @@ Add **charging losses**: with AC charging, about 10% is lost, so more power come
 
 With charging tariffs, watch out for **monthly fees** and **blocking fees** (per-minute charges after a certain time) – they’re not included in the price per kWh.
 
+![White electric car at a charging station with a display](/img/a/ev-charging-costs-1.webp "At public chargers a kilowatt-hour usually costs much more than at home – the tariff makes the difference.")
+
 ## What does one charge cost?
 
 Example: 60 kWh battery, charging from 20 to 80% (36 kWh plus about 10% losses = about 40 kWh):
@@ -132,6 +134,8 @@ Some operators are testing **time-based prices** – cheaper at night or when de
 ## Free charging: does it still exist?
 
 Yes, but less often. You’ll occasionally find free chargers at **supermarkets, furniture stores, hotels** and restaurants, usually as a customer service with a time limit. **Charging at work** is tax-free for employees in Germany, which makes it particularly attractive. Don’t plan on free charging, though: many offers have been cut or now charge.
+
+![Electric car charging at a blue rapid charger](/img/a/ev-charging-costs-2.webp "Rapid charging is convenient on long trips, but usually the most expensive way to charge.")
 
 ## EV vs. petrol and diesel: cost per 100 km
 

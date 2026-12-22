@@ -74,6 +74,8 @@ Ein Hochbeet erwärmt sich im Frühjahr schneller als ein Bodenbeet. So können 
 
 > **Tipp:** Kalte Nächte im März und April? Ein Vlies oder ein einfacher Folienaufsatz macht aus dem Hochbeet ein Mini-Frühbeet.
 
+![Holzkiste mit frisch geerntetem Gemüse](/img/a/raised-bed-planting-1.webp "Im ersten Jahr ist das Hochbeet besonders nährstoffreich – ideal für Starkzehrer wie Tomaten, Kürbis und Kohl.")
+
 ## Pflanzpläne nach Jahreszeit: Frühling, Sommer, Herbst
 
 Ein Hochbeet kann dreimal im Jahr belegt werden. So nutzen Sie die Fläche voll aus – Beispiel für ein Beet von 2 × 1 m:
@@ -155,6 +157,8 @@ In der Mischkultur stehen Pflanzen zusammen, die sich ergänzen – etwa weil si
 | Tomaten + Kartoffeln | gleiche Pilzkrankheiten (Kraut- und Braunfäule) |
 | Erbsen + Bohnen | konkurrieren um dieselben Ansprüche |
 | Kohl + Erdbeeren | wachsen schlechter nebeneinander |
+
+![Junge Gemüsepflanzen in schwarzen Töpfen von oben](/img/a/raised-bed-planting-2.webp "Vorgezogene Jungpflanzen erst nach den Eisheiligen Mitte Mai ins Hochbeet setzen.")
 
 ## Beispiel: Pflanzplan für ein Hochbeet (2 × 1 m) im ersten Jahr
 

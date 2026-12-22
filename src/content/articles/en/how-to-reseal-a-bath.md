@@ -79,6 +79,8 @@ Water stains on the ceiling below, swollen bath panels, loose tiles or a musty s
 
 Pick a colour that matches your grout or bath: white, clear, grey or almond are common.
 
+![Modern bathroom with a freestanding bath and a stone wall](/img/a/sealant-renewal-1.webp "Silicone joints around baths and showers are maintenance joints – they need renewing every few years.")
+
 ## Tools and materials
 
 - Sanitary silicone (one 300 ml cartridge does about 10–15 m of a 5–6 mm bead)
@@ -188,6 +190,8 @@ Clear silicone looks invisible when new but can show dirt and mould more readily
 | Over 15 mm | backer rod plus sealant, or a trim; check why the gap is so large |
 
 The sealant should bond to the two sides of the joint (bath and tile), not to the back. Backer rod stops three-sided adhesion, which makes the joint tear when the bath moves.
+
+![Bathroom with shower, vanity and glass screen](/img/a/sealant-renewal-2.webp "Before resealing, all old silicone must be removed and the joint must be completely dry.")
 
 ## When the gap keeps opening: fixing a moving bath
 

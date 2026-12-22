@@ -73,6 +73,8 @@ Grundsätzlich gilt: **Ein Schnitt im Winter regt das Wachstum an, ein Schnitt i
 
 Schneiden Sie nicht bei starkem Frost (Holz wird spröde) und möglichst an trockenen Tagen, damit Pilzsporen nicht in die frischen Wunden gespült werden.
 
+![Apfelbaum mit roten Früchten vor hellem Himmel](/img/a/fruit-tree-pruning-1.webp "Ein lichter Baum lässt Sonne an jede Frucht – die Äpfel werden größer und färben besser aus.")
+
 ## Was erlaubt das Gesetz?
 
 Das **Bundesnaturschutzgesetz (§ 39 Abs. 5)** verbietet es, Bäume außerhalb des Waldes, von Kurzumtriebsplantagen und **gärtnerisch genutzten Grundflächen** sowie Hecken und Gebüsche in der Zeit vom **1. März bis 30. September** abzuschneiden oder auf den Stock zu setzen. Schonende Form- und Pflegeschnitte zur Beseitigung des Zuwachses sind ausdrücklich erlaubt.
@@ -185,6 +187,8 @@ Abgetragenes, hängendes Fruchtholz an den Leitästen schneiden Sie auf einen j�
 | **Pfirsich / Nektarine** | Zur Blüte im Frühjahr | Einjährigem Holz | Jährlich kräftig schneiden, sonst vergreist der Baum |
 | **Aprikose** | Nach der Ernte | Ein- und zweijährigem Holz | Pilzempfindlich, nur bei trockenem Wetter schneiden |
 | **Walnuss** | Spätsommer | Endknospen | Möglichst wenig schneiden, nur totes und störendes Holz |
+
+![Gartenschere, Handschuhe und Gartenwerkzeug auf weißem Untergrund](/img/a/fruit-tree-pruning-2.webp "Scharfe Schere, Astsäge und Handschuhe reichen für die meisten Schnittarbeiten an jungen Obstbäumen.")
 
 ## Sonderformen: Spalier, Säule und Halbstamm
 

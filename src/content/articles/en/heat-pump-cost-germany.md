@@ -79,6 +79,8 @@ The unit is usually only about a third of the bill. A typical quote for an air-t
 
 **Example – existing home, 140 m², built 1985, partly renovated:** heat pump €13,000, cylinder €2,500, hydraulics and fitting €6,000, base and electrics €3,000, removing the gas boiler €800, hydraulic balancing €900, two larger radiators €2,200 – about **€28,400** in total.
 
+![Heat pump outdoor unit next to a white house with a gravel bed](/img/a/heat-pump-cost-1.webp "The outdoor unit needs a solid base and enough distance from neighbours – both affect installation costs.")
+
 ## Costs by house size and heat load
 
 | House | Typical heat load | Unit size | Total installed (approx.) |
@@ -179,6 +181,8 @@ A rooftop PV system can supply part of the heat pump’s electricity – but les
 | Saving per year | – | approx. €335 |
 
 It pays best when you’re installing PV anyway. Make sure the heat pump and PV talk to each other through an energy manager that heats water at midday.
+
+![Air-to-water heat pump in front of a family home on a lawn](/img/a/heat-pump-cost-2.webp "Quotes for air-to-water heat pumps vary widely – comparing several often saves thousands.")
 
 ## Payback: when does a heat pump pay off?
 

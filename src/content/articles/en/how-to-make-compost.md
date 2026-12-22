@@ -109,6 +109,8 @@ When these are balanced, aerobic microbes multiply rapidly and generate heat. A 
 - **A spade of garden soil or finished compost:** introduces microbes to a new heap.
 - **Urine:** diluted, it’s a powerful nitrogen activator (a traditional gardeners’ trick).
 
+![Open wooden compost bins with garden waste](/img/a/composting-1.webp "Several bays make turning easier: one is filled while the compost matures in another.")
+
 ## What not to compost
 
 | Material | Why not |
@@ -380,6 +382,8 @@ A compost heap is a mini nature reserve. Slow-worms, frogs, toads, hedgehogs, be
 - **Leave one heap undisturbed** over winter if you can.
 - **Avoid slug pellets** around the heap – slugs and snails help break down material and are food for wildlife.
 - **Provide access:** leave a small gap at ground level.
+
+![Compost of leaves and plant remains in front of a wooden fence](/img/a/composting-2.webp "Layer green and brown materials alternately – this keeps the compost airy and stops it smelling.")
 
 ## Compost safety
 

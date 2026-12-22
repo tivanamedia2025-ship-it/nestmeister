@@ -91,6 +91,8 @@ Die folgende Tabelle fasst die Empfehlungen des Pflanzenschutzamts Berlin, der G
 
 Weitere Pflanzen aus dem Berliner Merkblatt: Bei hellen 4–8 °C überwintern auch Aukube, Plumbago (Bleiwurz), Solanum (Enzianstrauch) und Pittosporum. Um 10 °C mit gutem Licht mögen es Akazie, Passionsblume, Tibouchina, Abutilon, Cordyline, Margeriten (Argyranthemum), Zistrose und Neuseeländer Flachs. Dunkel bei rund 6 °C können neben Feige und Granatapfel auch Crinum, Eucomis, Hedychium und Korallenstrauch (Erythrina) stehen.
 
+![Topfpflanze mit Schnee auf einem verschneiten Gartentisch](/img/a/overwinter-pots-1.webp "Draußen überwinternde Kübel brauchen Schutz für die Wurzeln: Topf einpacken, auf Holz oder Styropor stellen.")
+
 ## Wann einräumen? Gestaffelt nach Frosthärte
 
 Kübelpflanzen müssen nicht alle am selben Tag hinein. Sinnvoll ist ein gestaffeltes Einräumen, das das Pflanzenschutzamt Berlin ausdrücklich empfiehlt:
@@ -200,6 +202,8 @@ So schützen Sie Kübel draußen:
 - **Nicht zu früh einpacken:** Jutehauben erst überziehen, wenn die ersten Frostnächte angesagt sind. Bei langen milden Phasen öffnen, damit es unter der Hülle nicht schwitzt und fault.
 
 Für Vögel ist eine geschützte Terrasse mit Kübeln und Reisig übrigens ein guter Rastplatz – Tipps dazu im Ratgeber [Vögel füttern im Winter](/de/garten/voegel-fuettern-im-winter/).
+
+![Kleiner Baum in einer Schale an einem hellen Fenster](/img/a/overwinter-pots-2.webp "Nicht winterharte Pflanzen überwintern am besten hell und kühl – ein ungeheiztes Zimmer oder ein Wintergarten ist ideal.")
 
 ## Geranien und Fuchsien: zwei Spezialfälle
 

@@ -99,6 +99,8 @@ Ein Angebot für einen Stromspeicher besteht fast nie nur aus „der Batterie“
 
 Zusatzkosten entstehen vor allem, wenn der **Zählerschrank** nicht mehr den aktuellen technischen Anschlussbedingungen entspricht. Ein Umbau oder neuer Zählerschrank kann je nach Haus deutlich ins Geld gehen – lassen Sie den Elektriker das vorab prüfen und schriftlich ins Angebot aufnehmen. Auch lange Kabelwege zwischen Wechselrichter und Speicherstandort, ein Wanddurchbruch oder eine Brandschutzwand im Technikraum erhöhen den Preis.
 
+![Elektrische Anschlusskästen an einer Hauswand](/img/a/home-battery-1.webp "Ein Stromspeicher wird vom Elektrofachbetrieb an Zählerschrank und Wechselrichter angeschlossen – das ist keine Heimwerkerarbeit.")
+
 ## Welche Speichertypen gibt es?
 
 ### AC- oder DC-gekoppelt?
@@ -289,6 +291,8 @@ Suchen Sie auf der Website Ihres Bundeslandes, Ihrer Stadt und Ihres Stadtwerks 
 ### Netzentgelte und Steuerbarkeit (§ 14a EnWG)
 
 Seit 1. Januar 2024 müssen neu installierte Speicher ab 4,2 kW Leistung, die auch aus dem Netz laden können, für den Netzbetreiber steuerbar sein (Verbraucherzentrale). Im Gegenzug sind reduzierte Netzentgelte möglich – der ADAC beziffert die Ersparnis auf rund 110–190 € pro Jahr. Ob und wie das für Ihren Speicher gilt, hängt von der Anmeldung beim Netzbetreiber und Ihrem Zähler ab.
+
+![Nahaufnahme von Solarmodulen auf einem Dach](/img/a/home-battery-2.webp "Ein Speicher lohnt sich vor allem, wenn die PV-Anlage tagsüber deutlich mehr Strom erzeugt, als im Haushalt verbraucht wird.")
 
 ## Notstrom und Ersatzstrom
 

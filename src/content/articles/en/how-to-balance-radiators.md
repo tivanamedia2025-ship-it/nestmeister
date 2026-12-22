@@ -67,6 +67,8 @@ The common workaround is turning up the boiler temperature or pump speed until t
 
 **Bleed first.** Air in radiators causes similar symptoms – cold tops, gurgling. Before balancing, bleed every radiator and top up the system pressure if you have a sealed system. See [how to bleed a radiator](/en/energy/how-to-bleed-a-radiator/).
 
+![Pipes and valves of a heating system](/img/a/hydraulic-balancing-2.webp "In hydronic balancing, the installer sets the flow rates so that every radiator gets enough hot water.")
+
 ## DIY balancing vs professional hydraulic balancing
 
 |  | DIY balancing | Professional hydraulic balancing |

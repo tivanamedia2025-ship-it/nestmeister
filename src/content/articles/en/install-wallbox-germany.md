@@ -63,6 +63,8 @@ In Germany, only an **electrical contractor registered in your grid operator’s
 
 What you *can* do yourself, after agreeing it with the electrician: prepare the parking space, dig a trench for an underground cable, or have a conduit laid. That saves paid working hours.
 
+![Wall-mounted charger with the charging cable hung up](/img/a/wallbox-install-1.webp "A wallbox must be registered with the grid operator and connected by a qualified electrician.")
+
 ## 11 kW or 22 kW: which wallbox do you need?
 
 Most home wallboxes come in **11 kW** or **22 kW** versions. For the vast majority of households, 11 kW is the better choice:
@@ -147,6 +149,8 @@ The biggest cost drivers are the **cable length** from the meter cabinet to the 
 | Reduced network fees under § 14a | a saving, often over €100 depending on the area |
 
 In many grid areas the reduced network fees cover or exceed the metering costs. The exact figures are in your grid operator’s price sheet.
+
+![Charging station on a post in front of a brick wall](/img/a/wallbox-install-2.webp "If the wallbox can't go on the house wall, a post or pillar is the alternative – with a correspondingly longer supply cable.")
 
 ## Are there subsidies?
 

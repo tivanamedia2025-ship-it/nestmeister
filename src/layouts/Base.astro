@@ -57,6 +57,7 @@ const siteLd = { "@context": "https://schema.org", "@type": "WebSite", name: SIT
   <script is:inline src="/home.js" defer></script>
   <script is:inline src="/saved.js" defer></script>
   <script type="application/ld+json" set:html={JSON.stringify([orgLd, siteLd, ...jsonLd])} />
+  <slot name="head" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

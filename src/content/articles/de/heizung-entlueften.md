@@ -72,6 +72,8 @@ Eine Warmwasserheizung ist ein geschlossener Kreislauf. Trotzdem gelangt mit der
 
 **Faustregel:** Entlüften Sie **einmal im Jahr vor der Heizperiode** – im September oder Oktober – und zusätzlich, sobald es gluckert.
 
+![Weißer Rippenheizkörper vor einer hellgrünen Wand](/img/a/bleed-radiator-1.webp "Gluckert der Heizkörper oder bleibt er oben kalt, ist meist Luft im System – dann wird entlüftet.")
+
 ## Werkzeug und Material
 
 - Entlüftungsschlüssel (Vierkant, meist 5 mm; im Baumarkt für 1–3 €)

@@ -73,6 +73,8 @@ Between each number, the small marks or dots are roughly **1 °C** apart. Some v
 
 **Older valves and different scales:** some older UK valves run from 0 to 6, and some continental heads use 1–5 with wider spacing. A few valves show temperatures directly. The principle is the same: higher number, higher target temperature.
 
+![Finger adjusting a digital room thermostat on a wall](/img/a/thermostat-settings-1.webp "A room thermostat controls the heating centrally; the valves on each radiator fine-tune the individual rooms.")
+
 ## The right setting for each room
 
 | Room | Comfortable temperature | Typical TRV setting |
@@ -174,6 +176,8 @@ Replacing just the **head** is easy and doesn't involve draining anything:
 5. **Set your target** and check the radiator warms and cools as expected.
 
 Replacing the **valve body** is a different job: the system needs isolating or draining, and in many cases it's best left to a professional.
+
+![White panel radiator with a thermostatic head on a concrete wall](/img/a/thermostat-settings-2.webp "The thermostatic head measures the temperature right at the radiator – curtains or furniture in front of it distort the reading.")
 
 ## Manual, programmable or smart TRVs?
 

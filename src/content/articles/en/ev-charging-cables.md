@@ -66,6 +66,8 @@ Buying an electric car means learning a new vocabulary: Type 2, CCS, Mode 3, 32 
 
 To check yours, open the charging flap: a Type 2 inlet has seven pins in a round socket with a flattened top. A CCS inlet has the same Type 2 shape on top plus two large pins underneath.
 
+![Type 2 plug inserted in a car's charging port](/img/a/charging-cable-1.webp "The Type 2 plug is the European standard for AC charging at wallboxes and public chargers.")
+
 ## The four charging modes explained
 
 - **Mode 1:** direct connection to a normal socket without protection – not used for cars.
@@ -181,6 +183,8 @@ Exact prices change often; compare a few reputable suppliers.
 - **Inspect regularly:** cuts in the sheath, cracked housings, bent or discoloured pins or a damaged control box mean the cable must be replaced, not taped up.
 - **Don't drive over cables** or let them get trapped in doors.
 - **Route cables** so people won't trip over them – especially when charging on a pavement. In the UK, trailing cables across pavements can be an offence; use approved cable channels where councils permit them.
+
+![Charging cable hanging from a charging post in the rain](/img/a/charging-cable-2.webp "Charging cables and plugs are designed for rain – caps protect the contacts when the cable isn't in use.")
 
 ## Care and storage
 

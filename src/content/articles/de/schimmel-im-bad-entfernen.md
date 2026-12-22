@@ -60,6 +60,8 @@ Rötliche Beläge in der Dusche sind dagegen meist **Bakterien** (Rosa Schleim) 
 | Schimmel kommt nach kurzer Zeit wieder | Ursache prüfen lassen (Wärmebrücke, Leck?) |
 | Allergiker, Asthma, Schwangere, Kleinkinder im Haushalt | Fachbetrieb, nicht selbst entfernen |
 
+![Weiße Metrofliesen mit hellen Fugen](/img/a/bathroom-mould-1.webp "Fugen sind die Schwachstelle im Bad: Nach dem Duschen abziehen und trocknen lassen beugt Schimmel vor.")
+
 ## Mittel gegen Schimmel im Bad im Vergleich
 
 | Mittel | Wirkung | Geeignet für | Hinweise |
@@ -116,6 +118,8 @@ Die Decke ist ein typischer Problembereich: Warme, feuchte Luft steigt nach oben
 - Kleine Flecken wie oben beschrieben entfernen, **Leiter und Schutzbrille** nicht vergessen – Mittel tropft leicht ins Gesicht.
 - Danach mit **Silikat- oder Kalkfarbe** streichen; Kalk ist alkalisch und erschwert neuen Befall.
 - Kommt der Schimmel zurück: **Lüftung verbessern** (Lüfter mit Nachlauf, Tür zu beim Duschen) und prüfen lassen, ob die Decke schlecht gedämmt ist.
+
+![Helles Badezimmer mit freistehender Badewanne und Fenster](/img/a/bathroom-mould-2.webp "Ein Fenster oder ein Lüfter ist im Bad Pflicht – nach dem Duschen mindestens zehn Minuten lüften.")
 
 ## Silikon oder Fliesenfuge: Was ist der Unterschied?
 

@@ -74,6 +74,8 @@ Die typische Reaktion: Man dreht die Pumpe höher oder erhöht die Vorlauftemper
 
 **Erst entlüften:** Bevor Sie an einen fehlenden Abgleich denken, sollten Sie die Heizkörper entlüften und den Anlagendruck prüfen. Luft im System macht ähnliche Symptome. Eine Anleitung finden Sie unter [Heizung entlüften](/de/energie/heizung-entlueften/).
 
+![Rohrleitungen und Ventile einer Heizungsanlage](/img/a/hydraulic-balancing-2.webp "Beim hydraulischen Abgleich stellt der Fachbetrieb die Durchflussmengen so ein, dass jeder Heizkörper genug Heizwasser bekommt.")
+
 ## Was bringt der hydraulische Abgleich?
 
 - **Energieeinsparung:** typischerweise etwa 5–15 % Heizenergie, je nach Haus und Ausgangszustand.

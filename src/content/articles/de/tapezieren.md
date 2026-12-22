@@ -90,6 +90,8 @@ Die beste Tapete hält nur auf einem geeigneten Untergrund. Er muss **fest, saub
 
 **Makulatur** ist eine dünne Untertapete aus Papier oder ein Pulver zum Anrühren. Sie gleicht die Saugfähigkeit an, verbessert die Haftung und erleichtert späteres Entfernen. Bei hochwertigen Tapeten auf schwierigen Wänden lohnt sie sich.
 
+![Hände mit Spachtel und Glättkelle beim Verputzen einer Wand](/img/a/wallpapering-1.webp "Vor dem Tapezieren Löcher und Risse spachteln und schleifen – jede Unebenheit zeichnet sich später durch.")
+
 ## Bedarf berechnen: So viele Rollen brauchen Sie
 
 Die Standard-Euro-Rolle misst **0,53 m × 10,05 m** (ca. 5,3 m²). Vliestapeten gibt es auch in **1,06 m Breite** und 25 m Länge, Raufaser in 0,53 × 17 m oder 0,53 × 33,5 m.

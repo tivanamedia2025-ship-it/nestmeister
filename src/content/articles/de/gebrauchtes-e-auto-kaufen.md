@@ -78,6 +78,8 @@ Bevor Sie Inserate durchsuchen, beantworten Sie diese Fragen:
 4. **Wie viel Platz brauche ich?** Kofferraum, Rücksitz, Anhängelast (nicht alle E-Autos dürfen ziehen).
 5. **Wie lange will ich das Auto halten?** Bei langer Haltedauer lohnt ein Auto mit noch lange laufender Batteriegarantie.
 
+![Innenraum eines modernen Elektroautos mit Lenkrad und Display](/img/a/used-ev-1.webp "Bei der Probefahrt die Menüs zum Akku prüfen: Viele Autos zeigen Restkapazität oder Ladehistorie an.")
+
 ## Der Akku: Das Herzstück prüfen
 
 ### Was bedeutet State of Health (SoH)?
@@ -378,6 +380,8 @@ Die Angst vor dem „Akkutod“ ist bei Gebrauchtkäufern groß. Die Realität i
 - **12-Volt-Batterie:** Die häufigste Pannenursache bei E-Autos ist übrigens nicht der große Akku, sondern die kleine 12-Volt-Bordbatterie. Sie kostet je nach Modell meist etwa 100 bis 300 Euro und sollte bei älteren Fahrzeugen geprüft werden.
 
 Fazit: Mit einem guten SoH-Nachweis und laufender Batteriegarantie ist das finanzielle Risiko überschaubar.
+
+![Cockpit eines Elektroautos mit großem Touchscreen](/img/a/used-ev-2.webp "Software-Updates und übertragbare Online-Dienste gehören bei gebrauchten E-Autos auf die Checkliste.")
 
 ## Versicherung: Worauf bei E-Autos achten?
 

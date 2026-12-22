@@ -71,6 +71,8 @@ Lift a corner with a scraper somewhere hidden, such as behind a wardrobe, and pu
 | Steamer | several layers, painted, large areas | very effective | hot, needs a machine, careful on plasterboard |
 | Sanding | small leftover bits | smooths | dusty, small areas only |
 
+![Room stripped back with props and rubble](/img/a/wallpaper-removal-1.webp "In a full renovation it is worth removing old wallpaper and loose plaster at the same time.")
+
 ## Tools and materials
 
 - Wide stripping knife (10–15 cm) and a narrow one for corners
@@ -152,6 +154,8 @@ Let the wall dry for at least 24 hours with good ventilation. Then fill holes an
 | 70 m² of wall (large living room) | 1–1.5 days | £210–560 |
 
 Decorators typically charge **roughly £3–8 per m² of wall** (about €4–10 in Germany), depending on the paper, layers and region; painted woodchip and multiple layers cost more. Doing it yourself costs about **£15–50** for tools and materials, plus £15–25 a day to hire a steamer.
+
+![Renovation site with a ladder and tools on a dust sheet](/img/a/wallpaper-removal-2.webp "Cover the floor and sockets before soaking the wallpaper – water and paste residue are hard to remove.")
 
 ## After stripping: preparing the wall
 

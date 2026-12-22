@@ -82,6 +82,8 @@ You'll often read that infrared panels are “100% efficient”. That's true in 
 
 Because radiant heat warms surfaces and people directly, some sellers say you can keep the air 2–3°C cooler without feeling cold. The effect is real in principle, but its size is disputed. The 2025 UK report's literature review cited infrared rooms being around **0.6°C cooler** for the same comfort. In its chamber tests with 114 participants, comfort was strongly linked to **line of sight** to the panel, and comfort votes showed no significant difference between infrared and a gas boiler with radiators. Don't bank on large savings from a lower thermostat setting.
 
+![Room with a conventional radiator below the window](/img/a/infrared-heating-1.webp "Conventional radiators mainly heat the air; infrared panels instead give off radiant heat to walls, furniture and people.")
+
 ## Types of infrared heater
 
 | Type | Where it suits | Notes |
@@ -267,6 +269,8 @@ The catch is the tariff. Infrared panels run when you need heat – mostly durin
 **Plain electric heaters** (convectors, oil-filled radiators, fan heaters) turn electricity into heat just as efficiently as infrared – 1 kWh in, 1 kWh out. Infrared's possible advantage is comfort at a slightly lower air temperature and better control, which may trim consumption. Don't expect miracles: claims of 30–50% savings usually compare against badly controlled electric heating, not against gas or heat pumps.
 
 **Gas boilers** are much cheaper per kWh of fuel at today's prices, and the Energy Saving Trust's illustration shows direct electric space heating costing roughly four times as much as gas for the same home. The 2025 UK report's focus groups said people would want infrared to be **10–50% cheaper to run than gas** before switching – a bar it doesn't clear at current prices for whole-house heating.
+
+![Electric fan heater with control knobs](/img/a/infrared-heating-2.webp "Fan heaters and infrared panels both run on electricity – as a main heating system both only make sense where heat demand is very low.")
 
 ## Where infrared panels make the most sense
 

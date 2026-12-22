@@ -72,6 +72,8 @@ A wet central heating system is a closed loop, but air still gets in over time �
 
 **Rule of thumb:** bleed **once a year before the heating season** – September or October – and whenever a radiator gurgles.
 
+![White column radiator against a pale green wall](/img/a/bleed-radiator-1.webp "If a radiator gurgles or stays cold at the top, there is usually air in the system – time to bleed it.")
+
 ## Tools and materials
 
 - Radiator key (usually 5 mm square; £1–3 at DIY shops)

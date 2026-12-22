@@ -70,6 +70,8 @@ Wer zum ersten Mal ein Elektroauto fährt, steht schnell vor einer Frage: Welche
 
 Seit 2013/2014 ist **Typ 2** in der EU als Standard für AC-Ladepunkte festgelegt, für Schnelllader **CCS2**. Fast alle neuen E-Autos haben deshalb eine **CCS2-Buchse**, deren oberer Teil eine normale Typ-2-Buchse ist. Ein Blick auf die Ladeklappe genügt: Sehen Sie sieben Kontakte im runden oberen Teil und darunter zwei große Pole, haben Sie CCS2 – und brauchen für AC-Laden ein Typ-2-Kabel.
 
+![Typ-2-Ladestecker steckt in der Ladebuchse eines Autos](/img/a/charging-cable-1.webp "Der Typ-2-Stecker ist in Europa Standard für das Laden mit Wechselstrom an Wallbox und Ladesäule.")
+
 ## Die vier Lademodi einfach erklärt
 
 - **Mode 1:** Laden an einer normalen Steckdose ohne Kommunikation und ohne Schutzeinrichtung im Kabel. Für Elektroautos in Deutschland **nicht zulässig bzw. nicht vorgesehen** (nur bei Kleinfahrzeugen wie E-Rollern).
@@ -177,6 +179,8 @@ Preise liegen je nach Ausstattung häufig zwischen etwa 300 und 900 Euro. Für d
 - **Hitze:** Ein Ladekabel, das sich ungewöhnlich heiß anfühlt, deutet auf ein Problem mit Kontakten, Steckdose oder Kabel hin.
 - **Stolperfallen:** Kabel möglichst nicht quer über Gehwege legen. Wer zu Hause über den Bürgersteig laden möchte, braucht oft eine Genehmigung der Gemeinde.
 - **Kinder und Haustiere:** Kabel nicht frei herumliegen lassen, Mode-2-Boxen nicht als Spielzeug.
+
+![Ladekabel hängt an einer Ladesäule im Regen](/img/a/charging-cable-2.webp "Ladekabel und Stecker sind für Regen ausgelegt – Kappen schützen die Kontakte, wenn das Kabel nicht benutzt wird.")
 
 ## Pflege und Aufbewahrung
 

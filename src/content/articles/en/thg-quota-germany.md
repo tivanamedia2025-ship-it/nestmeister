@@ -92,6 +92,8 @@ The person **in whose name the vehicle is registered** can claim. The UBA treats
 
 How much you drive is irrelevant: the flat rate applies once per vehicle per calendar year, even if the car was only registered for part of the year (UBA FAQ).
 
+![White electric SUV charging in an underground car park](/img/a/thg-quota-1.webp "The GHG quota can be claimed every year as long as the EV is registered to you – regardless of where you charge.")
+
 ## How much is the THG bonus? 2022–2026 and the 2027 outlook
 
 The bonus depends on the market price for THG certificates, which swings a lot:
@@ -227,6 +229,8 @@ The UBA only certifies fully electric vehicles **that require registration**, be
 - **Excluded:** e-kick scooters, pedelecs and unregistered e-bikes, mopeds up to 45 km/h with an insurance plate (*Versicherungskennzeichen*).
 - **Possible:** registered light motorcycles and motorbikes with an official number plate and registration certificate, for example classes L3e and L4e, plus registered quads and light vehicles.
 - **Amount:** from 2027, these "other classes" get a flat 500 kWh a year – a quarter of a car. Some providers only accept two-wheelers above a certain power; AUTO BILD cites an 11 kW threshold (December 2026). Check before you upload.
+
+![Blue charging cable plugged into the rear of an electric car](/img/a/thg-quota-2.webp "For the claim a photo of the registration document is usually enough – the intermediary pays out the bonus.")
 
 ## Wallboxes, public chargers and solar
 

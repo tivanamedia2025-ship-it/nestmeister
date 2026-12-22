@@ -70,6 +70,8 @@ Most wall mould comes from **condensation**, but some comes from **damp** gettin
 
 Also look out for **look-alikes**: white crystals that crumble when rubbed are usually salt deposits, not mould. Grey streaks above radiators that wipe off easily are dust (“fogging”). Yellow-brown rings point to a leak.
 
+![White wall with extensive black mould](/img/a/wall-mould-1.webp "Extensive mould should be handled by professionals – the cause must be found in every case.")
+
 ## Why does mould grow on walls?
 
 Mould mainly needs **moisture**. Indoor air contains water vapour – from breathing, cooking, showering and plants. When warm, moist air meets a **cold wall**, it condenses. Humidity at the surface then rises enough for mould to grow.
@@ -132,6 +134,8 @@ Painting straight over mould only hides it: it keeps growing underneath and show
 3. **Treat the surface** once more with alcohol or a chlorine-free mould remover and let it dry.
 4. **Use breathable paint:** silicate or lime paint buffers moisture and is naturally alkaline, which mould dislikes. In rooms that stay humid, an **anti-mould paint** with a fungicide is an option.
 5. **Avoid vinyl and plastic-based paints** on outside walls – they trap moisture in the wall.
+
+![Close-up of grey mould spots on a wall surface](/img/a/wall-mould-2.webp "Small spots can be treated with 70 percent alcohol – don't forget gloves, a mask and good ventilation.")
 
 ## Mould on furniture, fabric and other surfaces
 

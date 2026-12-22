@@ -75,6 +75,8 @@ The type decides how you plant, support and prune, so check the seed packet or p
 
 **Why not earlier?** Tomatoes barely grow below about 10 °C and die in frost. Cold nights also turn leaves purple and stall growth for weeks. A few days’ patience pays off.
 
+![Red tomatoes on a truss with green leaves](/img/a/tomatoes-1.webp "Tomatoes keep ripening after picking – in cold autumn weather let green fruit ripen indoors.")
+
 ## The right spot
 
 - **Sunny and warm:** at least 6–8 hours of sun – a south-facing wall is ideal.
@@ -190,6 +192,8 @@ On cordon tomatoes, **side shoots** grow in the angle between leaf and stem. Sna
 | Marigolds (French and pot) | attract hoverflies, deter whitefly | Brassicas | compete for nutrients |
 | Nasturtiums | lure aphids away | Sweetcorn | heavy competition |
 | Lettuce, spinach, radishes | quick undercrop that shades the soil |  |  |
+
+![Young plants in pots on a sunny windowsill](/img/a/tomatoes-2.webp "Tomatoes are started on a bright windowsill from late February to mid-March.")
 
 ## Best tomato varieties
 

@@ -75,6 +75,8 @@ Was sich 2024 geändert hat:
 
 Wichtig: Die 800 Watt beziehen sich auf die **Ausgangsleistung des Wechselrichters**, nicht auf die Module. Mehr Modulleistung ist erlaubt und sinnvoll, damit die Anlage morgens, abends und bei Wolken näher an die 800 Watt herankommt.
 
+![Balkonkraftwerk mit Solarmodul an einem roten Balkongeländer](/img/a/plug-in-solar-1.webp "Am Geländer montierte Module müssen sturmsicher befestigt sein – auf geeignete Halterungen achten.")
+
 ## Diese Daten brauchen Sie für die Anmeldung
 
 Legen Sie vorher bereit – dann dauert die Eintragung kaum 15 Minuten:
@@ -119,6 +121,8 @@ Die realistischeren Risiken:
 | Dauerhafter Abbau | Anlage als „endgültig stillgelegt“ melden | 1 Monat |
 
 Ein Abmelden und Neuanmelden beim Umzug ist nicht nötig – das Ändern des Eintrags genügt. Wechselt durch den Umzug der Netzbetreiber, informiert ihn das Register wiederum automatisch.
+
+![Nahaufnahme eines Solarmoduls am Balkon](/img/a/plug-in-solar-2.webp "Schon ein Modul mit rund 400 Watt deckt einen Teil der Grundlast von Kühlschrank, Router und Standby-Geräten.")
 
 ## Mieter und Eigentümergemeinschaften
 

@@ -60,6 +60,8 @@ Pink or reddish slime in the shower is usually **bacteria**, not mould. It’s u
 | Mould returns quickly | have the cause checked (thermal bridge, leak?) |
 | Allergies, asthma, pregnancy or small children at home | professional, don’t remove it yourself |
 
+![White subway tiles with light grout](/img/a/bathroom-mould-1.webp "Grout is the weak point in a bathroom: wiping it down after showering and letting it dry helps prevent mould.")
+
 ## What is black mould?
 
 “Black mould” is an everyday name for dark mould growth. In bathrooms it’s often common species such as *Cladosporium* or *Aspergillus*, occasionally *Stachybotrys*. You can’t identify the species by eye, and colour says little about how harmful it is – so treat all mould the same way: remove it safely and deal with the moisture.
@@ -121,6 +123,8 @@ Warm, moist air rises and condenses on the coldest surface – often a ceiling b
 - Remove small patches as above; wear **goggles** on a ladder, as liquid drips easily.
 - Repaint with a **breathable silicate or lime paint**, or an anti-mould bathroom paint.
 - If it returns, improve **ventilation** and check whether the loft insulation above is missing or patchy.
+
+![Bright bathroom with a freestanding bath and a window](/img/a/bathroom-mould-2.webp "A window or extractor fan is essential in a bathroom – ventilate for at least ten minutes after showering.")
 
 ## Sealant or grout: what’s the difference?
 

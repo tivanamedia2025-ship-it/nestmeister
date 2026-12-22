@@ -9,6 +9,7 @@ import { CATEGORIES, T, SITE, catByKey, articleUrl, fmtDate, toolForArticle } fr
 import { readingTime, translationOf } from "../lib/content.js";
 import { HUBS, HUB_TEXT, hubPosition } from "../lib/hubs.js";
 import PHOTOS from "../lib/photos.json";
+import INLINE from "../lib/inline-photos.json";
 
 
 const { a } = Astro.props;
@@ -24,6 +25,7 @@ if (tr) alternates[tr.data.lang] = articleUrl(tr);
 const url = new URL(articleUrl(a), Astro.site).href;
 const updated = a.data.updated || a.data.date;
 const photo = PHOTOS[a.data.key];
+const heroAlt = photo ? (lang === "de" ? `Titelbild: ${a.data.title.split(": ")[0]}` : `Cover photo: ${a.data.title.split(": ")[0]}`) : "";
 const ci = a.data.title.indexOf(": ");
 const h1Main = ci > 0 ? a.data.title.slice(0, ci) : a.data.title;
 const h1Sub = ci > 0 ? a.data.title.slice(ci + 2) : null;
@@ -54,7 +56,7 @@ const ld = [
     datePublished: a.data.date.toISOString(),
     dateModified: updated.toISOString(),
     mainEntityOfPage: url,
-    image: new URL(`/og/${lang}-${a.data.slug}.jpg`, Astro.site).href,
+    image: [new URL(`/og/${lang}-${a.data.slug}.jpg`, Astro.site).href, ...Object.keys(INLINE).filter((id) => id.startsWith(a.data.key + "-") && /-\d+$/.test(id) && id.slice(0, id.lastIndexOf("-")) === a.data.key).map((id) => ({ "@type": "ImageObject", url: new URL(`/img/a/${id}-1200.webp`, Astro.site).href, width: 1200, height: 800, caption: INLINE[id][lang].caption, creditText: `${INLINE[id].author} / Unsplash` }))],
     author: { "@type": "Organization", name: t.team, url: new URL(`/${lang}/${lang === "de" ? "ueber-uns" : "about"}/`, Astro.site).href },
     publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: new URL("/favicon.svg", Astro.site).href } },
   },
@@ -77,10 +79,11 @@ if (a.data.faq?.length) {
 }
 ---
 <Base title={a.data.seoTitle || a.data.title} description={a.data.description} lang={lang} alternates={alternates} jsonLd={ld} ogType="article" ogImagePath={fs.existsSync(`public/og/${lang}-${a.data.slug}.jpg`) ? `/og/${lang}-${a.data.slug}.jpg` : undefined}>
+  {photo && <link slot="head" rel="preload" as="image" href={`/img/${a.data.key}-1600.webp`} imagesrcset={`/img/${a.data.key}-800.webp 800w, /img/${a.data.key}-1600.webp 1600w`} imagesizes="(min-width: 1300px) 1240px, 100vw" fetchpriority="high" />}
   <div class="readbar" aria-hidden="true"><i></i></div>
   <article>
     <header class="ahero" style={`--hub:${cat.color}`} data-k={a.data.key}>
-      {photo && <img class="ahero-img" src={`/img/${a.data.key}-1600.webp`} srcset={`/img/${a.data.key}-800.webp 800w, /img/${a.data.key}-1600.webp 1600w`} sizes="100vw" alt="" width="1600" height="1000" fetchpriority="high" />}
+      {photo && <img class="ahero-img" src={`/img/${a.data.key}-1600.webp`} srcset={`/img/${a.data.key}-800.webp 800w, /img/${a.data.key}-1600.webp 1600w`} sizes="(min-width: 1300px) 1240px, 100vw" alt={heroAlt} width="1600" height="1000" fetchpriority="high" loading="eager" decoding="async" />}
       <div class="ahero-in">
         <div class="crumbs"><a href={`/${lang}/`}>{t.home}</a> › <a href={`/${lang}/${cat.slug}/`}>{cat.name}</a></div>
         <span class="fit-slot"><span class="ahero-cat">{cat.name}</span></span>

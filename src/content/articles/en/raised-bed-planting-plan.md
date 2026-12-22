@@ -84,6 +84,8 @@ After about 5–6 years the filling is used up – then the bed is layered again
 - **Flower-only beds:** fill them leaner (less compost, more grit) for lavender, catmint, cranesbill or sedum.
 - **Compact shrubs:** small evergreens, winter-flowering heathers, dwarf blueberries (in acidic compost) or lavender give year-round structure in a decorative bed.
 
+![Wooden crate full of freshly harvested vegetables](/img/a/raised-bed-planting-1.webp "In its first year a raised bed is especially rich in nutrients – ideal for hungry crops such as tomatoes, squash and cabbage.")
+
 ## What to plant when: the yearly calendar
 
 A raised bed warms up faster in spring than a ground bed, so you can start earlier:
@@ -135,6 +137,8 @@ A raised bed warms up faster in spring than a ground bed, so you can start earli
 - **A cold-frame lid or polytunnel hoop** turns the raised bed into a mini greenhouse – sowing can start 2–4 weeks earlier.
 - **Dark mulch in spring** warms the soil faster; light straw in summer keeps it cool.
 - **Winter cover:** an empty bed gets leaves, straw or green manure so nutrients don’t wash out.
+
+![Young vegetable plants in black pots seen from above](/img/a/raised-bed-planting-2.webp "Plant out seedlings raised indoors only after the last frosts in mid-May.")
 
 ## Companion planting: these plants are good neighbours
 

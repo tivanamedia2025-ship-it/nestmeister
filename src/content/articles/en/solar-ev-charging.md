@@ -70,6 +70,8 @@ The charging standard IEC 61851-1 sets a minimum charging current of **6 amps**.
 
 **German and many continental homes** are three-phase, and wallboxes usually run at 11 kW. Without phase switching, solar-only charging only starts once you have about 4.1 kW spare – which many systems rarely reach outside summer.
 
+![Electric car charging at a wallbox under a carport next to the front door](/img/a/solar-surplus-charging-1.webp "With solar surplus charging, only the electricity the house isn't using right now goes into the car.")
+
 ## Phase switching (three-phase homes)
 
 | Charger | Starts from | Up to | Good for |
@@ -176,6 +178,8 @@ If you have an off-peak or dynamic tariff, let the charger top up in the cheapes
 ### Step 8: Review after a few weeks
 
 Check the solar percentage in the app and tweak thresholds, priorities and timings to push more sunshine into the car.
+
+![Solar panels on a flat roof at sunset](/img/a/solar-surplus-charging-2.webp "In the evening and in winter there is rarely enough surplus – then the wallbox uses grid power or waits for the next sunny day.")
 
 ## Home batteries and smart tariffs
 

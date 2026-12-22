@@ -71,6 +71,8 @@ Your bill has two main parts:
 
 Electric heating, electric showers, immersion heaters, heat pumps and EV charging push usage much higher. If you’re well above these figures without them, there’s likely good savings potential.
 
+![Light bulb with a glowing filament](/img/a/save-electricity-1.webp "Old incandescent bulbs use several times more electricity than an LED with the same brightness – swapping them pays off quickly.")
+
 ## Find the energy-hungry appliances
 
 1. **Read your meter or app weekly** – spot sudden jumps.
@@ -218,6 +220,8 @@ Switch off standby, set fridge temperatures, use eco programmes, swap to LEDs, s
 ### Step 5: Review upgrades and your tariff
 
 Work out whether replacing an old appliance pays off, compare tariffs, and consider solar if you own your home. Check your meter after three months to see what changed.
+
+![Fuse box with labelled circuit breakers](/img/a/save-electricity-2.webp "A plug-in energy meter or a smart meter helps you find out which circuits and appliances use the most.")
 
 ## Working from home
 

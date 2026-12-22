@@ -67,6 +67,8 @@ Unter Naturschützern wird das Füttern seit Jahren diskutiert. Die wichtigsten 
 
 **Regelmäßigkeit zählt:** Wenn Vögel sich an eine Futterstelle gewöhnt haben, sollten Sie bei strengem Winterwetter nicht plötzlich aufhören. Planen Sie also, wer füttert, wenn Sie über Weihnachten verreisen.
 
+![Zwei Stieglitze an einem Futterspender mit Sonnenblumenkernen](/img/a/bird-feeding-1.webp "Futtersäulen sind hygienischer als offene Futterhäuschen, weil die Vögel nicht im Futter herumlaufen.")
+
 ## Welcher Vogel frisst was?
 
 Die Schnabelform verrät viel: Kräftige, kegelförmige Schnäbel knacken Körner, dünne, spitze Schnäbel sind auf Insekten und weiche Nahrung ausgelegt. Im Winter teilen sich die Gartenvögel grob in drei Gruppen.
@@ -153,6 +155,8 @@ An Futterstellen treffen viele Vögel auf engem Raum zusammen. Krankheitserreger
 7. **Hände waschen** nach dem Reinigen und Befüllen.
 
 Bei Ausbrüchen von Geflügelpest (Vogelgrippe) in Ihrer Region können Behörden Hinweise für Wildvogelfütterung veröffentlichen. Tote Wildvögel nicht mit bloßen Händen anfassen; Funde größerer Mengen oder von Wasser- und Greifvögeln melden Sie dem örtlichen Veterinäramt.
+
+![Rotkehlchen auf einem bemoosten Ast](/img/a/bird-feeding-2.webp "Rotkehlchen fressen am liebsten am Boden – Haferflocken, Rosinen oder Mehlwürmer auf einer Bodenschale.")
 
 ## Wasser im Winter
 

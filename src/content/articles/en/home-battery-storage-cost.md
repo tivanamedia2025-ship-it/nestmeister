@@ -115,6 +115,8 @@ Anker's UK guide gives an example of a battery advertised at £3,000 that become
 
 Ask for the **usable capacity** in kWh and work out the cost per usable kWh of the whole installed system. Anker puts this at about £500–£1,200 per usable kWh in the UK. That is the only fair way to compare quotes with different battery sizes.
 
+![Electrical junction boxes mounted on a house wall](/img/a/home-battery-1.webp "A home battery is connected to the meter cabinet and inverter by a qualified electrician – this is not a DIY job.")
+
 ## VAT relief on home batteries in the UK
 
 This is one of the biggest changes of recent years. HMRC's guidance confirms that, from **1 February 2024**, electrical storage batteries are included in the energy-saving materials relief. The zero rate applies when a battery is installed in residential accommodation in three situations:
@@ -270,6 +272,8 @@ If you need finance, check whether you qualify for a Warm Homes Loan or other lo
 ### Step 7: Installation and set-up
 
 Your installer mounts the battery, connects it, notifies your network operator and commissions the system. Afterwards, check the charging schedule in the app: on a time-of-use tariff the battery should fill in the cheap window; with solar it should still have room for the midday surplus.
+
+![Close-up of solar panels on a roof](/img/a/home-battery-2.webp "A battery pays off mainly when the solar system produces far more electricity during the day than the household uses.")
 
 ## Lifespan, cycles and warranty
 

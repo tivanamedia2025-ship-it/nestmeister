@@ -105,6 +105,8 @@ A professional installer must carry out a **room-by-room heat loss calculation**
 
 Note each radiator's height, length and type (single panel, double panel with fins, etc.). Larger, double-panel convector radiators deliver far more heat at low temperatures. Your installer will compare each radiator's output at your planned flow temperature with each room's heat loss.
 
+![Several heat pump outdoor units on a building wall](/img/a/heat-pump-old-house-1.webp "In larger buildings several outdoor units can be combined to cover the heat demand.")
+
 ## Radiators: what to do if they're too small
 
 You rarely need to replace every radiator. Options:
@@ -275,6 +277,8 @@ Lower the heating curve step by step as long as rooms stay comfortable. Leave mo
 - Will you carry out balancing and set weather compensation?
 - How do I read the energy meter and heat meter?
 - What does servicing cost, and what warranty is included?
+
+![Old wooden window being removed, tools on the sill](/img/a/heat-pump-old-house-2.webp "Draughty old windows raise heat demand – fixing the worst weak spots before installing a heat pump is often enough.")
 
 ## Hot water with a heat pump
 

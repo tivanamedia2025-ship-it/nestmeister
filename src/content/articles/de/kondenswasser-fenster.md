@@ -90,6 +90,8 @@ Viele Besitzer neuer Fenster sind irritiert, wenn morgens die **Außenseite** be
 
 Hier hilft weder Lüften noch Heizen. Der Raum zwischen den Gläsern einer Isolierverglasung ist ab Werk luftdicht verschlossen. Feuchtigkeit oder Schlieren im Scheibenzwischenraum bedeuten, dass der Randverbund nicht mehr dicht ist. Die Dämmwirkung lässt dann nach, und die Einheit muss ersetzt werden. Bei jüngeren Fenstern lohnt ein Blick in Rechnung und Garantieunterlagen. Öko-Test weist darauf hin, dass sich ein reiner Glastausch vor allem lohnt, wenn der Glasaufbau gleich bleiben kann – etwa bei Fenstern aus den späten 1980er- und frühen 1990er-Jahren, bei denen ein altes Glas mit Ug 3 W/(m²K) durch eines mit rund 1,1 bis 1,3 W/(m²K) in gleicher Stärke ersetzt werden kann.
 
+![Kondenswassertropfen auf einer Fensterscheibe im warmen Abendlicht](/img/a/window-condensation-1.webp "Tropfen an der Innenseite zeigen: Die Raumluft ist feucht und die Scheibe kalt genug, dass Wasser kondensiert.")
+
 ## Wann wird Kondenswasser gefährlich?
 
 Ein beschlagenes Fenster für eine halbe Stunde richtet keinen Schaden an. Kritisch wird es, wenn Feuchtigkeit über Tage und Wochen immer wieder an denselben Stellen steht:
@@ -185,6 +187,8 @@ Bei Holzfenstern mit Schimmel im Holz, bei größeren Flächen in der Laibung od
 Die Spalte „Kosten“ ist bewusst grob gehalten, weil Preise je nach Händler und Modell stark schwanken; nur der Hygrometer-Preis stammt aus den genannten Quellen.
 
 **Beispielrechnung Luftentfeuchter (Annahmen):** Ein Gerät mit 200 Watt Leistungsaufnahme, das im Winter täglich 8 Stunden läuft, verbraucht 1,6 kWh pro Tag. Bei einem angenommenen Strompreis von 35 Cent pro kWh sind das rund 0,56 Euro am Tag oder etwa 17 Euro im Monat. Prüfen Sie Leistungsaufnahme Ihres Geräts und Ihren eigenen Tarif – die Rechnung ändert sich entsprechend.
+
+![Beschlagene Fensterscheibe mit Wassertropfen vor grünem Garten](/img/a/window-condensation-2.webp "Morgens beschlagene Scheiben sind ein Zeichen, dass nachts zu wenig gelüftet wurde – Stoßlüften hilft sofort.")
 
 ## Neue Fenster: Warum es danach oft schlimmer wird
 

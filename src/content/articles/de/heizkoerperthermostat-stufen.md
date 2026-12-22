@@ -83,6 +83,8 @@ Die **Striche zwischen den Zahlen** stehen jeweils für etwa 1 °C. Die Werte si
 
 Manche älteren Modelle haben sechs oder sieben Stufen oder eine Skala von 1 bis 9. Hier lässt sich die Temperatur nicht direkt ablesen. Faustregel: Die Mitte der Skala liegt meist um 20 °C. Messen Sie mit einem Thermometer nach und markieren Sie sich die passende Stellung.
 
+![Finger stellt ein digitales Raumthermostat an der Wand ein](/img/a/thermostat-settings-1.webp "Ein Raumthermostat steuert die Heizung zentral; die Thermostatventile an den Heizkörpern regeln jeden Raum einzeln.")
+
 ## Die richtige Stufe für jeden Raum
 
 | Raum | Empfohlene Temperatur | Stufe ca. |
@@ -169,6 +171,8 @@ Ein defekter oder veralteter Thermostatkopf lässt sich in den meisten Fällen o
 Elektronische und smarte Thermostate laufen meist mit Batterien, die ein bis zwei Heizperioden halten. Achten Sie auf Kompatibilität mit Ihrem Ventil und – bei smarten Systemen – auf den Datenschutz sowie die Frage, ob die Geräte auch ohne Cloud-Verbindung funktionieren.
 
 **Lohnt sich das?** Smarte Thermostate sparen vor allem dann, wenn Räume zu unterschiedlichen Zeiten genutzt werden und man vergisst, manuell herunterzudrehen. Wer ohnehin konsequent regelt, spart mit einem mechanischen Kopf fast genauso viel.
+
+![Weißer Flachheizkörper mit Thermostatkopf an einer Betonwand](/img/a/thermostat-settings-2.webp "Der Thermostatkopf misst die Temperatur direkt am Heizkörper – Vorhänge oder Möbel davor verfälschen die Messung.")
 
 ## Besonderheiten: Wärmepumpe, Fußbodenheizung und Fernwärme
 

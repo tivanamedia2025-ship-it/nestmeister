@@ -77,6 +77,8 @@ Nicht jeder Fleck ist Schimmel – und nicht jeder Schimmel ist schwarz. So ordn
 
 Die Farbe sagt **nichts über die Gefährlichkeit** aus: Jeder Schimmelbefall gehört entfernt und seine Ursache abgestellt. Eine Laboranalyse brauchen Sie nur, wenn es zum Streit mit dem Vermieter kommt oder Beschwerden auftreten.
 
+![Weiße Wand mit großflächigem schwarzem Schimmelbefall](/img/a/wall-mould-1.webp "Großflächiger Befall gehört in die Hände von Fachleuten – die Ursache muss in jedem Fall gefunden werden.")
+
 ## Ist Schimmel an der Wand gefährlich?
 
 Schimmelpilze geben **Sporen und Stoffwechselprodukte** in die Raumluft ab. Das kann bei jedem Menschen die Atemwege reizen und Allergien, allergisches Asthma oder Bindehautentzündungen auslösen oder verstärken. Typische Beschwerden sind Husten, Schnupfen, Kopfschmerzen und gereizte Augen, die sich bessern, wenn man die Wohnung länger verlässt.
@@ -181,6 +183,8 @@ Heizkosten sparen und Schimmel vermeiden widersprechen sich nicht, wenn Sie dies
 - [ ] **Stoßlüften statt Kipplüften** – gekippte Fenster kühlen die Laibung aus.
 - [ ] Heizkörper nicht mit Möbeln oder Vorhängen zustellen.
 - [ ] Kalte Außenwand-Ecken mit dem Infrarot-Thermometer prüfen; unter etwa 12–13 °C wird es kritisch.
+
+![Nahaufnahme von grauen Schimmelflecken auf einer Wandoberfläche](/img/a/wall-mould-2.webp "Kleine Flecken lassen sich mit 70-prozentigem Alkohol behandeln – Handschuhe, Maske und gutes Lüften nicht vergessen.")
 
 ## Typische Stellen: Was tun bei Schimmel …
 

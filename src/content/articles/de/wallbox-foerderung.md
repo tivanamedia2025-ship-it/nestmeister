@@ -72,6 +72,8 @@ Wer 2026 eine Wallbox plant, stößt auf viele veraltete Artikel, die noch 900 �
 
 Seitdem gibt es für die private Wallbox am Einfamilienhaus keinen Bundeszuschuss mehr. Wer heute noch „KfW 440“ liest, hat einen veralteten Artikel vor sich.
 
+![Wallbox an einer Holzwand, daneben ein weißes Auto](/img/a/wallbox-grant-1.webp "Förderprogramme gelten meist nur, wenn der Antrag vor Kauf und Installation gestellt wird.")
+
 ## Das Bundesprogramm für Mehrparteienhäuser (2026)
 
 Vom **15. April bis 10. November 2026** förderte das Bundesministerium für Verkehr mit bis zu **500 Millionen Euro** Ladepunkte in und an bestehenden Mehrparteienhäusern.
@@ -158,6 +160,8 @@ Mit Förderung (6 Stellplätze mit Wallbox × 1.500 €) gab es bis zu **9.000 �
 ## Unternehmen und Selbstständige
 
 Für Firmen gibt es 2026 ebenfalls keine allgemeine Bundesförderung für Wallboxen. Einige Länder und Kommunen fördern Ladepunkte auf Betriebsgeländen oder öffentlich zugängliche Ladepunkte; daneben lassen sich die Kosten als Betriebsausgabe bzw. über die Abschreibung geltend machen. Wer Beschäftigten das Laden ermöglicht, bietet ihnen einen steuerfreien Vorteil – ein Argument bei der Mitarbeitergewinnung.
+
+![Ladekabel steckt in einer weißen Wallbox an einer Hauswand](/img/a/wallbox-grant-2.webp "Manche Programme fördern nur Wallboxen mit Ökostrom-Nachweis oder intelligenter Steuerung – Bedingungen vorab prüfen.")
 
 ## Was kostet eine Wallbox – und was bleibt nach dem Sparen?
 

@@ -100,6 +100,8 @@ Die genauen Daten stehen auf Ihrem Kfz-Steuerbescheid vom Zoll. Für E-Autos, di
 
 Ob ein Auto als reines Elektrofahrzeug gilt, sehen Sie in der Zulassungsbescheinigung Teil I im Feld P.3 (Kraftstoffart/Energiequelle): Dort muss „Elektro“ stehen.
 
+![Weißes Elektroauto lädt in einer Garage](/img/a/ev-tax-1.webp "Reine Elektroautos mit Erstzulassung bis Ende 2030 sind in Deutschland von der Kfz-Steuer befreit, längstens bis Ende 2035.")
+
 ## Kfz-Steuer nach Ablauf der Befreiung: so wird gerechnet
 
 Für Elektroautos gilt keine Hubraum- und keine CO₂-Steuer. Stattdessen zählt das **zulässige Gesamtgewicht** (Feld F.2 im Fahrzeugschein) – nicht das Leergewicht. Für Elektro-Pkw bis 3,5 Tonnen ist der Satz um 50 % ermäßigt, und zwar dauerhaft. Die folgenden Werte sind bereits die halbierten Beträge, wie sie ADAC, EnBW und mobile.de übereinstimmend nennen:
@@ -188,6 +190,8 @@ Zusätzlich gilt: Strom, den der Arbeitgeber im Betrieb kostenlos bereitstellt, 
 - **THG-Quote:** Als Halter eines E-Autos können Sie jährlich Ihre eingesparten Treibhausgasemissionen verkaufen. Wie das geht und was es bringt, steht in unserem Ratgeber zur [THG-Quote](/de/e-auto/thg-quote/).
 - **Handwerkerleistungen:** Die Arbeitskosten für die Installation einer Wallbox lassen sich unter Umständen als Handwerkerleistung absetzen – Details im Artikel [Wallbox-Förderung](/de/e-auto/wallbox-foerderung/).
 - **Laden zu Hause:** Die laufenden Kosten hängen stark vom Strompreis ab. Wie Sie günstig laden, zeigt [E-Auto laden: Kosten](/de/e-auto/e-auto-laden-kosten/).
+
+![Designstudie eines Elektroautos vor dunklem Hintergrund](/img/a/ev-tax-2.webp "Nach dem Ende der Befreiung richtet sich die Steuer bei E-Autos nach dem zulässigen Gesamtgewicht.")
 
 ## Kosten im Überblick: Kfz-Steuer über 10 Jahre
 

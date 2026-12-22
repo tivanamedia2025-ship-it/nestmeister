@@ -79,6 +79,8 @@ A handful of modern mophead cultivars, sold under names such as the **Endless Su
 
 If you remember nothing else from this article, remember this: **old-wood hydrangeas get a light spring tidy; new-wood hydrangeas get a firm late-winter cut.**
 
+![Blue and purple hydrangeas in full bloom among dense leaves](/img/a/hydrangea-pruning-1.webp "Mophead and lacecap hydrangeas flower on last year's wood – cut them back hard in spring and you remove the flowers.")
+
 ## How to tell which hydrangea you have
 
 If you still have the plant label, the botanical name settles it. If not, there are reliable clues.
@@ -334,6 +336,8 @@ Hydrangeas themselves are hardy in most of the UK, but their soft new spring sho
 3. Accept that frosted mopheads may flower later, less or not at all that year. Reblooming types like Endless Summer recover better because they also flower on new wood.
 
 **Prevention:** leave the old flower heads on over winter, don’t prune old-wood types too early, and if a late frost is forecast after growth has started, throw a layer of horticultural fleece over smaller shrubs overnight – a tip Garden Ninja also gives. In cold gardens, choose a site sheltered from early-morning sun, which makes frost damage worse by thawing tissues too quickly.
+
+![Large shrub covered in pink hydrangea flowers](/img/a/hydrangea-pruning-2.webp "Rejuvenate older, crowded shrubs by removing a few of the oldest stems near the ground each year.")
 
 ## How to prune an overgrown or neglected hydrangea
 

@@ -88,6 +88,8 @@ Diese Werte decken sich mit den Empfehlungen von Umweltbundesamt, Verbraucherzen
 | Übergangszeit | 45–60 % | 45–55 % | regelmäßig stoßlüften, Räume nicht auskühlen |
 | Sommer (Jun–Aug) | 50–70 % | unter 60 % | morgens und nachts lüften, tagsüber Fenster zu |
 
+![Viele Zimmerpflanzen in Töpfen vor einem hellen Fenster](/img/a/indoor-humidity-1.webp "Zimmerpflanzen geben Feuchtigkeit ab – in Räumen mit Schimmelproblemen sollten nicht zu viele stehen.")
+
 ## Der Taupunkt: Warum kalte Wände das eigentliche Problem sind
 
 Schimmel wächst nicht in der Luft, sondern **auf Oberflächen**. Und an einer kalten Wand ist die Luftfeuchte viel höher als in der Raummitte. Der **Taupunkt** ist die Temperatur, bei der Wasserdampf zu Wasser kondensiert.
@@ -198,6 +200,8 @@ Unter etwa **30–35 %** wird es unangenehm. Anzeichen sind trockene Augen, riss
 | Ultraschall-Vernebler | erzeugt feinen Nebel | leise, günstig | verteilt Keime und Kalk, nur mit entkalktem Wasser und täglicher Reinigung |
 
 Wichtig bei jedem Gerät: **Wasser täglich wechseln**, Behälter wöchentlich reinigen und mit Hygrostat auf höchstens 50 % begrenzen. Ein schlecht gepflegter Befeuchter ist ungesünder als trockene Luft.
+
+![Digitales Hygrometer zeigt Temperatur und Luftfeuchtigkeit](/img/a/indoor-humidity-2.webp "Ein günstiges Hygrometer zeigt, ob die Luftfeuchtigkeit im empfohlenen Bereich von etwa 40 bis 60 Prozent liegt.")
 
 ## Problemräume: Schlafzimmer, Bad, Keller, Neubau
 

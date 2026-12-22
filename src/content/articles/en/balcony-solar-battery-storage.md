@@ -70,6 +70,8 @@ Germany’s Environment Agency considers a battery **rather uneconomical at aver
 
 > **Rule of thumb:** the more panel capacity and the less daytime use, the more likely a battery pays off.
 
+![Apartment building with solar panels on a balcony](/img/a/balcony-storage-1.webp "A battery raises the self-consumption of plug-in solar – but only pays off if there is a regular daytime surplus.")
+
 ## What size battery do you need?
 
 Many brands sell large batteries – but bigger isn’t better. A battery that doesn’t fill up on most days costs money without saving more.
@@ -127,6 +129,8 @@ There are two designs:
 A common misunderstanding: a balcony solar battery does **not** keep your flat running in a power cut. For safety, every grid-connected system shuts down when the grid fails – otherwise lines being repaired could be live.
 
 Some units offer a **separate emergency socket** on the battery itself. In an outage you can plug single devices into it: router, lamp, phone charger or, for a few hours, the fridge. If that matters to you, check the socket’s **power rating** (often 800–2,000 W) and whether it switches over automatically.
+
+![Dark solar panels in sunlight](/img/a/balcony-storage-2.webp "In summer the panels often generate more than the flat uses during the day – exactly the surplus a battery uses.")
 
 ## Buying checklist
 

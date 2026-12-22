@@ -68,6 +68,8 @@ In German and continental homes, the **roller shutter box** above the window is 
 
 **Professional options:** a thermal imaging survey in winter or an air-tightness (blower door) test shows leaks across the whole house – worthwhile before a retrofit.
 
+![Small red wooden window in a weathered timber wall](/img/a/draught-proofing-1.webp "Old wooden windows lose their seal over the years – new draught strips often help a lot.")
+
 ## Which fix suits my window?
 
 | Window type | Typical problem | Best fix |
@@ -152,6 +154,8 @@ Rubber (EPDM) and silicone strips last far longer than foam. Adhesive strips los
 **Continental box windows (Kastenfenster):** seal only the inner window, never the outer one. If the outer is tighter than the inner, warm room air condenses on the cold outer pane and the timber rots.
 
 **Old timber windows without a groove** can be retrofitted by a joiner with a **routed-in seal**: a slot is cut into the sash and a durable tube seal inserted. It lasts much longer than adhesive strips and is nearly invisible.
+
+![Old window with wooden shutters on a yellow facade](/img/a/draught-proofing-2.webp "A candle or paper test helps you find leaks around window sashes and frames.")
 
 ## Draught-proofing, ventilation and mould
 

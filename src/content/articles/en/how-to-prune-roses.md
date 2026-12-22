@@ -67,6 +67,8 @@ Repeat-flowerers bloom on stems that grow the same year, so a firm spring prune 
 
 In mild coastal gardens you can prune earlier; in cold areas wait until mid-March or April. The aim is to avoid hard frosts on fresh cuts.
 
+![Hand cutting a green stem with bypass secateurs](/img/a/rose-pruning-1.webp "Sharp bypass secateurs make clean cuts that heal quickly – blunt blades crush the stems.")
+
 ## Tools and materials
 
 - Sharp bypass secateurs
@@ -136,6 +138,8 @@ These repeat-flowerers need a firm prune every spring. Keep three to five strong
 ## Shrub and English roses
 
 Repeat-flowering shrub and English roses are reduced by about a third to a half, keeping their natural shape. Every two or three years, remove one of the oldest stems at the base so the shrub renews itself. Once-flowering shrub roses are pruned after flowering by removing a few old stems.
+
+![Bed of many red flowering roses](/img/a/rose-pruning-2.webp "Repeat-flowering bedding roses are cut back hard in spring to three to five buds.")
 
 ## Climbers and ramblers
 

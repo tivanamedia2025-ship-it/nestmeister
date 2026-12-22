@@ -80,6 +80,8 @@ Rasenfilz entsteht aus abgestorbenen Halmen, Mähresten und Wurzeln, die nicht s
 - **Bedeckter, milder Tag** ideal; für die Tage danach ist feuchtwarmes Wetter perfekt.
 - Kein Frost und keine Hitzewelle in Sicht.
 
+![Grüner Rasenmäher auf hohem Gras](/img/a/lawn-scarifying-1.webp "Vor dem Vertikutieren den Rasen kurz mähen, damit die Messer den Filz gut erreichen.")
+
 ## Vertikutieren, Lüften oder Aerifizieren?
 
 | Methode | Werkzeug | Was passiert | Wann sinnvoll |
@@ -162,6 +164,8 @@ Halten Sie die Fläche **drei bis vier Wochen gleichmäßig feucht**, bei trocke
 | ca. Woche 6 | Rasen wieder normal belastbar; ggf. erneut düngen (wenn nicht vorher gedüngt) |
 
 **Düngen nach dem Vertikutieren:** Wenn Sie nicht vorher gedüngt haben, geben Sie direkt nach dem Vertikutieren einen **Starterdünger** – er versorgt alte und neue Gräser gleichzeitig. Im Herbst einen kaliumbetonten Herbstdünger verwenden, der die Gräser winterfest macht.
+
+![Zwei alte Rechen lehnen an einer Hauswand](/img/a/lawn-scarifying-2.webp "Nach dem Vertikutieren den herausgezogenen Filz und das Moos gründlich abrechen.")
 
 ## Moos im Rasen dauerhaft loswerden
 

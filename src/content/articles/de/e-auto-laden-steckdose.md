@@ -69,6 +69,8 @@ Laden ganz ohne Steuerbox (Mode 1) ist für E-Autos nicht zulässig. Die Steuerb
 
 Schuko-Steckdosen sind zwar für 16 A gekennzeichnet, aber für kurze Lasten wie Wasserkocher oder Staubsauger gedacht. Beim E-Auto fließt der Strom stundenlang – die Kontakte erwärmen sich, und alte, korrodierte oder lockere Verbindungen können überhitzen. Daher die Empfehlung: **maximal 10 A**.
 
+![Hand steckt ein Ladekabel in ein weißes Elektroauto](/img/a/socket-charging-1.webp "Beim Laden an der Haushaltssteckdose fließt stundenlang hoher Strom – Steckdose und Leitung sollten vorher geprüft werden.")
+
 ## Ladezeiten an der Schuko-Steckdose
 
 Bei 2,3 kW und rund 10–15 % Ladeverlusten kommen etwa 2 kWh pro Stunde im Akku an.
@@ -156,6 +158,8 @@ Bei langsamer Ladung laufen Bordelektronik, Steuergeräte und Batteriemanagement
 *Annahme: 18 kWh/100 km, Strompreis 33 ct/kWh. Die tatsächlichen Werte hängen vom Fahrzeug und der Temperatur ab.
 
 **Rechenbeispiel:** Bei 12.000 km pro Jahr und 10 Prozentpunkten mehr Verlust an der Schuko-Steckdose als an der Wallbox verbrauchen Sie rund 220 kWh mehr – etwa 70 € pro Jahr.
+
+![Weißes Elektroauto an einer Ladestation mit Leistungsanzeige](/img/a/socket-charging-2.webp "Eine Wallbox lädt mit 11 kW etwa fünfmal so schnell wie eine Schuko-Steckdose mit rund 2,3 kW.")
 
 ## CEE-Steckdose als Zwischenlösung
 

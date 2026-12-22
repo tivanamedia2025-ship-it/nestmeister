@@ -69,6 +69,8 @@ Bevor Sie loslegen, lohnt eine Minute Diagnose. Sie entscheidet, ob Sie mit der 
 - **Waschmaschine:** Flusen, Münzen, kleine Socken oder Haargummis, die das Flusensieb passieren.
 - **Ältere Häuser:** Ablagerungen in Gussrohren, wenig Gefälle, Wurzeleinwuchs in der Grundleitung.
 
+![Edelstahlspüle mit Abfluss und Schneidebrett](/img/a/drain-unblock-1.webp "In der Küchenspüle sind Fett und Essensreste die häufigste Ursache für Verstopfungen.")
+
 ## Werkzeug und Material: Was Sie brauchen
 
 | Hilfsmittel | Wofür | Preis ca. |
@@ -212,6 +214,8 @@ Pumpt die Maschine nicht ab, zuerst das **Flusensieb** (unten vorne hinter einer
 - Die Verstopfung kommt immer wieder – dann lohnt eine Kamerainspektion.
 
 Profis arbeiten mit elektrischen Rohrreinigungsmaschinen (Spiralen bis 20 m und mehr), Hochdruckspülung und Kamerabefahrung. Letztere zeigt auch Wurzeleinwuchs, Versatz oder Risse in der Grundleitung.
+
+![Weißes Aufsatzwaschbecken mit schwarzer Wandarmatur](/img/a/drain-unblock-2.webp "Im Bad verstopfen vor allem Haare und Seifenreste den Abfluss – ein Haarsieb beugt vor.")
 
 ## Kosten: Selbst machen vs. Notdienst
 

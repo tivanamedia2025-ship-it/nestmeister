@@ -71,6 +71,8 @@ Nach **§ 39 Abs. 5 Nr. 2 Bundesnaturschutzgesetz** ist es verboten, Hecken, leb
 | Ende August – Mitte September | zweiter Formschnitt | für schnell wachsende Hecken, nicht später, damit der Neuaustrieb ausreift |
 | Oktober–November | Rückschnitt möglich | Laub ist bei Laubgehölzen teils noch dran |
 
+![Dichte, gerade geschnittene Hecke entlang eines Weges](/img/a/hedge-trimming-1.webp "Die Hecke unten etwas breiter als oben schneiden, damit auch die unteren Triebe genug Licht bekommen.")
+
 ## Schnittzeitpunkte für 20 Heckenpflanzen
 
 | Heckenpflanze | Schnitte pro Jahr | Beste Zeit | Verträgt starken Rückschnitt? |
@@ -190,6 +192,8 @@ Die ersten drei Jahre entscheiden darüber, ob eine Hecke später bis zum Boden 
 - **Höhe langsam aufbauen:** Pro Jahr nur etwa 20–30 cm an Höhe zulassen, bis die Endhöhe erreicht ist. So bleibt die Hecke unten dicht.
 - **Von Anfang an Trapezform:** Schon junge Hecken leicht schräg schneiden, damit die Form später nicht korrigiert werden muss.
 - **Gießen und mulchen:** In den ersten zwei Sommern bei Trockenheit regelmäßig durchdringend wässern; eine Mulchschicht hält die Feuchtigkeit im Boden.
+
+![Grüne Hecke über einer Backsteinmauer an einer Straße](/img/a/hedge-trimming-2.webp "Vor jedem Schnitt im Frühjahr und Sommer die Hecke auf brütende Vögel kontrollieren.")
 
 ## Sicher arbeiten: Leiter, Gerät und Kabel
 

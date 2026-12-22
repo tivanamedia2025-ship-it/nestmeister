@@ -64,6 +64,8 @@ Den **Anschluss** ans Hausnetz darf nur ein **in das Installateurverzeichnis des
 
 Eine Wallbox „einfach selbst anschließen“ ist nicht erlaubt und kann Ihren Versicherungsschutz kosten.
 
+![Wandmontierte Ladestation mit eingehängtem Ladekabel](/img/a/wallbox-install-1.webp "Eine Wallbox muss beim Netzbetreiber angemeldet und von einer Elektrofachkraft angeschlossen werden.")
+
 ## 11 kW oder 22 kW: Welche Wallbox brauchen Sie?
 
 Die meisten privaten Wallboxen gibt es mit **11 kW** oder **22 kW**. Für die allermeisten Haushalte ist 11 kW die bessere Wahl:
@@ -148,6 +150,8 @@ Die größten Kostentreiber sind die **Leitungslänge** vom Zählerschrank zum S
 | Netzentgelt-Reduzierung nach § 14a | Ersparnis, je nach Netzgebiet oft über 100 € |
 
 Unterm Strich gleichen die reduzierten Netzentgelte die Messkosten in vielen Netzgebieten aus oder übertreffen sie. Die genaue Höhe steht im Preisblatt Ihres Netzbetreibers.
+
+![Ladestation an einem Pfosten vor einer Backsteinwand](/img/a/wallbox-install-2.webp "Steht die Wallbox nicht direkt am Haus, ist eine Säule oder ein Pfosten die Alternative – mit entsprechend längerer Zuleitung.")
 
 ## Gibt es eine Förderung?
 

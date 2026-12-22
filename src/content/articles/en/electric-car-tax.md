@@ -83,6 +83,8 @@ Hybrids and other alternatively fuelled vehicles (AFVs) registered on or after 1
 
 Most electric vans have moved to the standard light goods vehicle rate that diesel vans pay. Electric motorcycles and tricycles now pay the rate for the smallest engine size, which the RAC puts at £27 a year. Electric HGVs and vans are also outside the scope of eVED when it launches.
 
+![White electric car charging in a garage](/img/a/ev-tax-1.webp "In Germany, fully electric cars first registered by the end of 2030 are exempt from vehicle tax until the end of 2035 at the latest.")
+
 ## The expensive car supplement (ECS)
 
 The expensive car supplement is the part that catches many EV buyers out. It is an extra charge on top of the standard rate for cars whose list price (including options) is above a threshold:
@@ -180,6 +182,8 @@ These are simple multiplications at the launch rate, before any CPI increase or 
 ## Other taxes: VAT and fuel duty
 
 Electric cars carry the standard 20% VAT on the purchase price, just like petrol and diesel cars. Electricity for home charging is charged at the reduced 5% domestic VAT rate, while public charging is charged at 20%. EVs pay no fuel duty – which is exactly why the government is introducing eVED.
+
+![Design study of an electric car on a dark background](/img/a/ev-tax-2.webp "Once the exemption ends, tax on electric cars in Germany is based on the permissible total weight.")
 
 ## Step by step: work out your electric car tax
 

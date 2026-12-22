@@ -91,6 +91,8 @@ Berechtigt ist, **auf wen das Fahrzeug zugelassen ist**. Das UBA behandelt diese
 
 Ob Sie das Auto täglich fahren oder kaum nutzen, spielt keine Rolle: Die Pauschale gilt einmal pro Fahrzeug und Kalenderjahr, auch wenn das Auto nur einen Teil des Jahres zugelassen war (UBA-FAQ).
 
+![Weißes Elektro-SUV lädt in einer Tiefgarage](/img/a/thg-quota-1.webp "Die THG-Quote kann jährlich beantragt werden, solange das E-Auto auf Sie zugelassen ist – unabhängig davon, wo Sie laden.")
+
 ## Wie hoch ist die THG-Prämie? Rückblick 2022–2026 und Ausblick 2027
 
 Die Höhe der Prämie richtet sich nach dem Marktpreis für THG-Zertifikate – und der schwankt stark. Wie stark, zeigt die Entwicklung der vergangenen Jahre:
@@ -234,6 +236,8 @@ Das UBA bescheinigt nur **zulassungspflichtige** reine Elektrofahrzeuge, weil es
 - **Ausgeschlossen:** E-Tretroller (eKFV), Pedelecs und E-Bikes ohne Zulassung, Kleinkrafträder bis 45 km/h mit Versicherungskennzeichen.
 - **Möglich:** Zulassungspflichtige Leichtkrafträder und Motorräder mit amtlichem Kennzeichen und Zulassungsbescheinigung, zum Beispiel der Klassen L3e und L4e, sowie Quads und Leichtfahrzeuge mit Zulassung.
 - **Höhe:** Ab 2027 gilt für diese „übrigen Klassen“ ein Standardwert von 500 kWh pro Jahr – ein Viertel des Pkw-Werts. Rechnen Sie daher mit deutlich kleineren Beträgen. Einige Anbieter akzeptieren Zweiräder nur ab einer bestimmten Leistung; AUTO BILD nennt zum Stand Dezember 2026 eine Grenze von 11 kW. Fragen Sie beim Anbieter nach, bevor Sie hochladen.
+
+![Blaues Ladekabel steckt im Heck eines Elektroautos](/img/a/thg-quota-2.webp "Für den Antrag genügt in der Regel ein Foto des Fahrzeugscheins – die Prämie zahlt der Vermittler aus.")
 
 ## Wallbox, öffentliche Ladepunkte und Photovoltaik
 

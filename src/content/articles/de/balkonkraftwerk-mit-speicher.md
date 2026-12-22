@@ -70,6 +70,8 @@ Das Umweltbundesamt hält einen Speicher bei **durchschnittlichem Verbrauch für
 
 > **Faustregel:** Je mehr Modulleistung und je weniger Verbrauch tagsüber, desto eher lohnt sich ein Speicher.
 
+![Mehrfamilienhaus mit Solarmodulen am Balkon](/img/a/balcony-storage-1.webp "Ein Speicher hebt den Eigenverbrauch eines Balkonkraftwerks – lohnt sich aber nur, wenn tagsüber regelmäßig Überschuss entsteht.")
+
 ## Welche Speichergröße passt?
 
 Viele Hersteller verkaufen große Speicher – doch mehr ist nicht besser. Ein Speicher, der an den meisten Tagen nicht voll wird, kostet Geld, ohne mehr zu sparen.
@@ -127,6 +129,8 @@ Es gibt zwei Bauarten:
 Ein häufiges Missverständnis: Ein Speicher am Balkonkraftwerk versorgt bei Stromausfall **nicht** Ihre Wohnung. Aus Sicherheitsgründen schaltet jedes netzgekoppelte System ab, sobald das Netz ausfällt – sonst stünden Leitungen unter Spannung, an denen gerade gearbeitet wird.
 
 Was manche Geräte bieten, ist eine **separate Notstrom-Steckdose** direkt am Speicher. Daran können Sie bei einem Ausfall einzelne Geräte anschließen: Router, Lampe, Handy-Ladegerät oder für einige Stunden den Kühlschrank. Wenn Ihnen das wichtig ist, prüfen Sie im Datenblatt die **Leistung dieser Steckdose** (oft 800–2.000 W) und ob sie bei Netzausfall automatisch umschaltet.
+
+![Dunkle Solarmodule im Sonnenlicht](/img/a/balcony-storage-2.webp "Im Sommer erzeugen die Module oft mehr, als die Wohnung tagsüber verbraucht – genau diesen Überschuss nutzt ein Speicher.")
 
 ## Die wichtigsten Kaufkriterien im Vergleich
 

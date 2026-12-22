@@ -68,6 +68,8 @@ Vegetables need light. Pick a spot with **at least 6 hours of sun** per day and 
 
 This guide builds the **board bed**: it is cheap, light enough to move before filling, and easy to cut to any size.
 
+![Wooden raised beds with plants along a pavement](/img/a/raised-bed-1.webp "Raised beds made of untreated larch or Douglas fir last many years without wood preservatives.")
+
 ## Tools and materials for a 2 × 1 m board bed
 
 **Tools:** saw (circular or hand saw), cordless drill/driver, tape measure, pencil, square, spirit level, spade, staple gun, tin snips or wire cutters, gloves.
@@ -112,6 +114,8 @@ Sleepers are heavy, so they need no posts: they hold together by their own weigh
 - **Tip:** stagger the corners from course to course, like brickwork, so the joints don’t line up.
 
 Use **new, untreated** sleepers. Old railway sleepers are often treated with creosote and do not belong near food.
+
+![Raised bed with lettuce and herbs in a garden](/img/a/raised-bed-2.webp "A working height of roughly 80 to 90 centimetres is kind to your back when planting and harvesting.")
 
 ## How to fill a raised bed
 

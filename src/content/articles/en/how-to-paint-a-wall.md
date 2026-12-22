@@ -76,6 +76,8 @@ A fresh coat of paint changes a room more than almost any other job – and it�
 
 New plaster and textured surfaces use more paint. For big jobs with tinted paint, pour several tins together in a large bucket (“boxing”) so the colour is identical across the room.
 
+![Paint rollers with green, red, orange and blue paint on a wall](/img/a/wall-painting-1.webp "Strong colours often cover less well – plan a second coat for intense shades.")
+
 ## Tools and materials
 
 - Paint (and primer, mist coat or stain block if needed)
@@ -175,6 +177,8 @@ Don’t paint below about 5–10 °C, depending on the product. Avoid scrubbing 
 | Typical price for a bedroom (walls and ceiling) | – | often £300–600 |
 
 Prices vary by region, room height, paint quality and how much prep is needed.
+
+![Paint tray with a roller on a table during renovation](/img/a/wall-painting-2.webp "A grid in the paint tray makes sure the roller picks up paint evenly and doesn't drip.")
 
 ## Cleaning up and storing paint
 

@@ -79,6 +79,8 @@ Auch andere Auswertungen, etwa von Pannendiensten und Prüforganisationen, komme
 
 **Was das praktisch heißt:** Ein Auto mit 400 km Reichweite hätte nach acht Jahren bei durchschnittlicher Alterung noch rund 320–330 km. Für die meisten Fahrer bleibt das Auto damit uneingeschränkt alltagstauglich.
 
+![Armaturenbrett eines Elektroautos mit großem Bildschirm](/img/a/ev-battery-1.webp "Die angezeigte Reichweite ist eine Schätzung – der tatsächliche Akkuzustand lässt sich nur mit einem Batterietest ermitteln.")
+
 ## Was beschleunigt die Alterung?
 
 | Faktor | Warum | Was Sie tun können |
@@ -154,6 +156,8 @@ Sinkt die Kapazität innerhalb der Garantie unter den garantierten Wert, reparie
 - **Second Life:** Ausgemusterte Fahrzeugakkus mit noch 70–80 % Kapazität werden oft als stationäre Speicher weiterverwendet, etwa für Solarstrom oder Ladeparks.
 - **Recycling:** Hersteller sind verpflichtet, Altbatterien zurückzunehmen. Moderne Recyclingverfahren gewinnen einen großen Teil von Lithium, Nickel, Kobalt, Mangan und Kupfer zurück.
 - **EU-Batterieverordnung:** legt schrittweise steigende Recyclingquoten, Mindestanteile an Rezyklaten und einen digitalen Batteriepass fest.
+
+![Kleines Elektroauto auf einer verschneiten Waldstraße](/img/a/ev-battery-2.webp "Kälte senkt die Reichweite vorübergehend, schadet dem Akku aber nicht dauerhaft – Hitze ist für die Alterung kritischer.")
 
 ## Bidirektionales Laden und Akku-Alterung
 

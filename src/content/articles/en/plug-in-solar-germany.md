@@ -72,6 +72,8 @@ The electricity flows into your home circuit and is used first by whatever is ru
 
 The 800 W limit applies to the **inverter’s output**, not the panels. Installing more panel power is allowed and useful: it brings the system closer to 800 W in the morning, evening and on cloudy days.
 
+![Plug-in solar panel mounted on a red balcony railing](/img/a/plug-in-solar-1.webp "Panels mounted on a railing must be secured against storms – use suitable brackets.")
+
 ## What you need before registering
 
 Have these ready and the form takes about 15 minutes:
@@ -114,6 +116,8 @@ Failing to register (or registering late) is an **administrative offence** under
 | Adding a battery | Add it as a separate unit | 1 month |
 | Selling it (e.g. to the next tenant) | Report a change of operator (*Betreiberwechsel*) | 1 month |
 | Removing it for good | Mark it as permanently decommissioned (*endgültig stillgelegt*) | 1 month |
+
+![Close-up of a solar panel on a balcony](/img/a/plug-in-solar-2.webp "Even a single panel of around 400 watts covers part of the base load from fridge, router and standby devices.")
 
 ## Renters and owners’ associations
 

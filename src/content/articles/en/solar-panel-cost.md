@@ -82,6 +82,8 @@ These are guide prices for installed, MCS-certified systems. Actual quotes depen
 - **Bird protection mesh:** stops pigeons nesting under panels.
 - **EV charger or solar diverter:** to use more of your own electricity – see [solar EV charging](/en/ev-charging/solar-ev-charging/).
 
+![Installer lifting a solar panel onto a pitched roof](/img/a/solar-cost-1.webp "Installation is a significant share of the cost – scaffolding and roof shape have a big effect on the price.")
+
 ## Adding a battery
 
 |  | Without battery | With battery |
@@ -148,6 +150,8 @@ For readers in Germany, prices are quoted per kWp (kilowatt peak):
 - **KfW loan 270** offers low-interest financing.
 
 Because German grid electricity costs around 30–40 cents per kWh, self-consumption matters even more there. For full details, see our German guide [Photovoltaik Kosten](/de/energie/photovoltaik-kosten/).
+
+![Family house with solar panels on the roof](/img/a/solar-cost-2.webp "South, east and west-facing roofs all work well – east-west systems spread generation more evenly over the day.")
 
 ## How to compare quotes
 

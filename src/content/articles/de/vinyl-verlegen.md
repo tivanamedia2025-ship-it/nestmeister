@@ -86,6 +86,8 @@ Mehr zum Laminat finden Sie in unserer Anleitung [Laminat verlegen](/de/wohnen/l
 
 **Beispiel für 20 m² Wohnzimmer:** Klick-Vinyl für 35 €/m² plus 10 % Verschnitt (22 m², rund 770 €), 18 lfm Sockelleiste (rund 110 €) und Werkzeug (50 €) ergeben selbst verlegt etwa **930 €**. Der Fachbetrieb berechnet zusätzlich etwa 300–700 € für die Verlegung.
 
+![Wohnzimmer mit Holzboden, Sessel und Sideboard](/img/a/vinyl-flooring-1.webp "Vinyl in Holzoptik ist fußwarm und leise – Klick-Vinyl lässt sich ähnlich wie Laminat schwimmend verlegen.")
+
 ## Werkzeug und Material
 
 - Klick-Vinyl inklusive 5–10 % Verschnitt (bei vielen Ecken 10–15 %)

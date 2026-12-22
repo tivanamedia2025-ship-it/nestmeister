@@ -93,6 +93,8 @@ Wandfarben unterscheiden sich stärker, als die Eimer im Baumarkt vermuten lasse
 
 Raufaser verbraucht etwa 20–30 % mehr Farbe als glatter Putz. Kaufen Sie lieber einen Eimer zu viel – bei abgetönten Farben kann eine Nachmischung minimal abweichen. Mischen Sie bei großen Flächen mehrere Eimer derselben Abtönung in einem großen Gefäß (Boxen), damit der Farbton überall gleich ist.
 
+![Farbrollen mit grüner, roter, orangefarbener und blauer Farbe auf einer Wand](/img/a/wall-painting-1.webp "Kräftige Farbtöne decken oft schlechter – planen Sie bei intensiven Farben einen zweiten Anstrich ein.")
+
 ## Werkzeug und Material
 
 - Wandfarbe (siehe oben), ggf. Tiefengrund oder Sperrgrund
@@ -215,6 +217,8 @@ Die Preise schwanken je nach Region, Farbqualität, Raumhöhe und Vorarbeiten. E
 - **Während der Mietzeit** dürfen Sie die Wände in Ihrer Wunschfarbe streichen.
 - **Beim Auszug** müssen sehr auffällige Farben in der Regel in einen neutralen, hellen Ton zurückgeführt werden, der für Nachmieter akzeptabel ist.
 - **Schönheitsreparaturen** sind oft vertraglich geregelt; viele Klauseln sind unwirksam, vor allem bei unrenoviert übernommenen Wohnungen. Im Zweifel den Mieterverein fragen.
+
+![Farbwanne mit Farbroller auf einem Tisch bei Renovierungsarbeiten](/img/a/wall-painting-2.webp "Ein Abstreifgitter in der Farbwanne sorgt dafür, dass die Rolle gleichmäßig Farbe aufnimmt und nicht tropft.")
 
 ## Farbe richtig auswählen: Farbton, Licht und Raumwirkung
 

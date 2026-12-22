@@ -71,6 +71,8 @@ A minute of diagnosis tells you whether you can fix it with a plunger or whether
 - **Washing machine:** fluff, coins, hair bands and small socks that get past the pump filter.
 - **Older houses:** scale inside old pipes, shallow falls and tree roots in clay underground drains.
 
+![Stainless steel sink with drain and chopping board](/img/a/drain-unblock-1.webp "In kitchen sinks, fat and food scraps are the most common cause of blockages.")
+
 ## Tools and materials
 
 | Tool | Use | Typical cost |
@@ -210,6 +212,8 @@ If water is backing up outside, take a look before you call anyone:
 3. **Drain rods:** screw rods together, fit a plunger or corkscrew head and push them along the channel in the direction of the blockage, turning **clockwise only** – turning anticlockwise can unscrew rods inside the drain.
 4. **Shared drains:** in England and Wales, a drain serving more than one property is usually the water company's responsibility. Call them before paying a contractor.
 5. **Safety:** never climb into a chamber, keep children and pets away from open manholes and replace covers securely.
+
+![White countertop basin with a black wall-mounted tap](/img/a/drain-unblock-2.webp "In bathrooms, hair and soap residue are the main cause of blocked drains – a hair catcher helps prevent it.")
 
 ## When to call a professional
 

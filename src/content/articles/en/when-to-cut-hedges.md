@@ -77,6 +77,8 @@ Under **§ 39(5) of the Federal Nature Conservation Act (BNatSchG)**, cutting ba
 | Late August–mid September | second trim | the classic time for most hedges; new growth ripens before winter |
 | October–December | hard pruning possible | deciduous hedges may still be in leaf |
 
+![Dense, neatly trimmed hedge along a path](/img/a/hedge-trimming-1.webp "Cut the hedge slightly wider at the bottom than at the top so the lower shoots get enough light.")
+
 ## Best times for 20 hedge plants
 
 | Hedge plant | Trims per year | Best time | Survives hard pruning? |
@@ -164,6 +166,8 @@ Bring an overgrown hedge back into shape between **October and February**:
 - **Plants that regrow from old wood** (privet, hornbeam, beech, yew, laurel, holly, hawthorn) can be cut back hard. It’s kinder to do one side and the top in the first winter and the other side the following winter.
 - **Conifers that don’t regrow from old wood** (leylandii, thuja, Lawson cypress) can only be trimmed into green growth. Reduce them gradually by a few centimetres a year, or consider replacing them.
 - **Afterwards,** feed, mulch and water well.
+
+![Green hedge above a brick wall along a road](/img/a/hedge-trimming-2.webp "Check the hedge for nesting birds before any trimming in spring and summer.")
 
 ## Neighbours, boundaries and high hedges
 

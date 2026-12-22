@@ -92,6 +92,8 @@ Der Thermostatkopf regelt keine Leistung, sondern eine **Zieltemperatur**. Bei d
 
 Stufe 5 heizt einen kalten Raum **nicht schneller** auf – sie lässt das Ventil nur länger offen und der Raum wird zu warm. Stellen Sie einfach die Stufe ein, die Sie am Ende haben möchten.
 
+![Hand drückt einen Knopf an einem digitalen Thermostat](/img/a/heating-costs-1.webp "Schon ein Grad weniger Raumtemperatur senkt den Heizenergieverbrauch spürbar.")
+
 ## Sofort und kostenlos
 
 ### 1. Raumtemperatur um ein Grad senken
@@ -145,6 +147,8 @@ Ohne Abgleich bekommen Heizkörper nahe der Heizung zu viel heißes Wasser, entf
 ### 12. Vorlauftemperatur senken und Rohre dämmen
 
 Viele Heizungen laufen mit höherer Vorlauftemperatur, als das Haus braucht. Lassen Sie die **Heizkurve** anpassen – jedes Grad weniger Vorlauf spart Brennstoff, bei Wärmepumpen besonders viel. Und: **Ungedämmte Heizungs- und Warmwasserrohre** im Keller heizen Räume, die nicht warm sein müssen. Rohrdämmung aus dem Baumarkt ist günstig und schnell angebracht.
+
+![Rauchender Schornstein auf einem Hausdach im Morgennebel](/img/a/heating-costs-2.webp "Wer mit Gas oder Öl heizt, zahlt seit 2021 zusätzlich den CO₂-Preis – ein Grund mehr, den Verbrauch zu senken.")
 
 ## Warmwasser: der zweitgrößte Posten
 

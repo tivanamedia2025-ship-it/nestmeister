@@ -70,9 +70,22 @@ headings, so the glance bar and project mode pick them up.
 5. If Chrome is unavailable, use web search for the SERP and fetch the pages to measure.
 
 ## Photos from Unsplash
-Open `https://unsplash.com/photos/<id>/download?force=true&w=2400` in Chrome, take the file from Downloads,
-then crop 16:10 and save `public/img/<key>-1600.webp` (1600×1000) and `-800.webp` (800×500) plus
-`assets/og-photos/<key>-og.jpg`. Add the credit to `photos.json`.
+unsplash.com pages and its download endpoint block scripts, but `images.unsplash.com` works from the shell.
+Find candidates with WebFetch on `https://unsplash.com/s/photos/<query>` (ask for the images.unsplash.com
+`photo-…` id, page slug, photographer, and to skip Unsplash+), then
+`curl -o x.jpg "https://images.unsplash.com/photo-<id>?w=2400&q=85&fm=jpg"` and look at it.
+Free Unsplash License only, no identifiable people, blur licence plates.
+
+**Hero (1 per key):** crop 16:10 → `public/img/<key>-1600.webp` (1600×1000), `-800.webp` (800×500),
+`assets/og-photos/<key>-og.jpg`; credit in `photos.json`. The hero is preloaded and loads eagerly.
+
+**Inline images (2 per key, required for every new article):** crop 3:2 → `public/img/a/<key>-<n>-1200.webp`
+(1200×800) and `-800.webp` (800×533), n = 1, 2. Add to `src/lib/inline-photos.json`:
+`"<key>-<n>": {"slug","author","de":{"alt","caption"},"en":{"alt","caption"}}` – alt describes what is in the
+picture; caption adds a useful, true tip for the reader. Then run `python3 scripts/insert-inline-images.py`
+(places them before H2 sections) or write `![alt](/img/a/<key>-<n>.webp "caption")` yourself.
+`src/lib/rehype-figures.mjs` turns them into lazy-loaded responsive `<figure>`s with caption and credit.
+Never use the same photo twice on the site.
 
 ## Ship
 ```bash

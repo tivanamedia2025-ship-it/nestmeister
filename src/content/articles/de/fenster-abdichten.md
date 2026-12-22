@@ -70,6 +70,8 @@ Gerade der **Rollladenkasten** wird oft übersehen: Bei älteren Häusern ist er
 
 **Profi-Methoden:** Eine Thermografie (Wärmebild) im Winter oder ein Blower-Door-Test zeigen Undichtigkeiten im ganzen Haus. Das lohnt sich vor einer Sanierung oder bei wiederkehrenden Problemen.
 
+![Kleines rotes Holzfenster in einer verwitterten Holzwand](/img/a/draught-proofing-1.webp "Alte Holzfenster verlieren mit den Jahren ihre Dichtheit – neue Dichtungsbänder helfen oft schon viel.")
+
 ## Welche Lösung passt zu meinem Fenster?
 
 | Fenstertyp | Typisches Problem | Beste Lösung |
@@ -178,6 +180,8 @@ Die Preise sind Richtwerte und schwanken je nach Region und Fenstergröße. Im V
 - **Kleine Maßnahmen** wie Beschläge nachstellen oder rückstandsfrei entfernbares Dichtband sind für Mieter in der Regel unproblematisch.
 - **Defekte Dichtungen, verzogene Fenster oder undichte Fugen** sind ein Mangel. Melden Sie sie dem Vermieter schriftlich – er muss sie beheben.
 - **Mietminderung** ist bei erheblicher Zugluft möglich, aber erst nach der Mängelanzeige. Lassen Sie sich im Zweifel vom Mieterverein beraten.
+
+![Altes Fenster mit Holzläden in einer gelben Fassade](/img/a/draught-proofing-2.webp "Mit dem Kerzen- oder Papiertest finden Sie undichte Stellen an Fensterflügeln und Rahmen.")
 
 ## Balkontür und Haustür abdichten
 

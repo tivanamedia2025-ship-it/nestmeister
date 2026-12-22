@@ -78,6 +78,8 @@ Thatch builds up from dead grass, clippings and roots that don’t break down fa
 - A mild, overcast day is ideal; damp, mild weather afterwards is perfect.
 - No frost or heatwave in the forecast.
 
+![Green lawnmower on long grass](/img/a/lawn-scarifying-1.webp "Mow the lawn short before scarifying so the blades can reach the thatch.")
+
 ## Scarifying vs raking vs aerating
 
 | Method | Tool | What it does | When |
@@ -160,6 +162,8 @@ Keep the lawn **evenly moist for three to four weeks**, watering lightly every d
 | Around week 6 | back to normal use; feed if you didn’t before |
 
 **Feeding afterwards:** if you didn’t feed beforehand, use a **pre-seed feed** right after scarifying. In autumn, choose an autumn lawn feed that’s low in nitrogen and higher in potassium to harden the grass for winter.
+
+![Two old rakes leaning against a house wall](/img/a/lawn-scarifying-2.webp "After scarifying, rake up the thatch and moss that has been pulled out.")
 
 ## Getting rid of moss for good
 

@@ -79,6 +79,8 @@ Das Gerät selbst ist meist nur gut ein Drittel der Rechnung. Ein typisches Ange
 
 **Beispiel Bestandsbau, 140 m², Baujahr 1985, teilsaniert:** Wärmepumpe 13.000 €, Speicher 2.500 €, Hydraulik und Montage 6.000 €, Fundament und Elektrik 3.000 €, Demontage Gaskessel 800 €, hydraulischer Abgleich 900 €, zwei größere Heizkörper 2.200 € – zusammen rund **28.400 €**.
 
+![Außeneinheit einer Wärmepumpe neben einem weißen Haus mit Kiesbeet](/img/a/heat-pump-cost-1.webp "Die Außeneinheit braucht einen festen Sockel und genug Abstand zu Nachbarn – das beeinflusst die Installationskosten.")
+
 ## Kosten nach Hausgröße und Heizlast
 
 Die benötigte Leistung ergibt sich aus der Heizlastberechnung. Als grobe Orientierung für Luft-Wasser-Wärmepumpen inklusive Einbau im Bestand:
@@ -170,6 +172,8 @@ Mit Förderung ist die Wärmepumpe in diesem Beispiel in der Anschaffung kaum te
 ## Amortisation: Wann rechnet sich die Wärmepumpe?
 
 Die Amortisationszeit ergibt sich aus den **Mehrkosten gegenüber der Alternative** geteilt durch die **jährliche Ersparnis**. Im Beispiel oben kostet die Wärmepumpe nach Förderung rund 1.100 € mehr als eine neue Gasheizung und spart etwa 900 € im Jahr – sie hat sich also nach gut einem Jahr gerechnet. Ohne Klimageschwindigkeitsbonus oder mit sehr niedriger JAZ verlängert sich das deutlich. Faustregel: Je besser das Haus gedämmt und je niedriger die Vorlauftemperatur, desto schneller lohnt sich die Wärmepumpe.
+
+![Luft-Wasser-Wärmepumpe vor einem Einfamilienhaus auf Rasen](/img/a/heat-pump-cost-2.webp "Für Luft-Wasser-Wärmepumpen ist die Bandbreite der Angebote groß – mehrere Vergleichsangebote sparen oft Tausende Euro.")
 
 ## Wärmepumpe und Photovoltaik: Wie viel spart der eigene Strom?
 

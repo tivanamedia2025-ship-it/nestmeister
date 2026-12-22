@@ -118,6 +118,8 @@ Die Speicherpreise sind in den vergangenen Jahren stark gefallen. Ein Speicher l
 
 Rein finanziell ist ein Speicher nicht immer die bessere Wahl. Er erhöht aber die Unabhängigkeit, kann mit dynamischen Stromtarifen kombiniert werden und gewinnt an Wert, wenn die Einspeisevergütung weiter sinkt oder wegfällt.
 
+![Handwerker hebt ein Solarmodul auf ein Schrägdach](/img/a/solar-cost-1.webp "Die Montage macht einen erheblichen Teil der Kosten aus – Gerüst und Dachform beeinflussen den Preis stark.")
+
 ## Woraus sich die Kosten zusammensetzen
 
 | Kostenposition | Anteil an den Gesamtkosten (ca.) | Anmerkungen |
@@ -459,6 +461,8 @@ Viele denken, eine PV-Anlage versorge das Haus bei einem Stromausfall automatisc
 | Ersatzstrom für das ganze Haus mit Inselbetrieb | Haus läuft weiter, Anlage lädt den Speicher nach | höher |
 
 In Deutschland sind längere Stromausfälle selten. Ersatzstrom ist daher eher eine Komfort- und Sicherheitsfrage als eine wirtschaftliche.
+
+![Einfamilienhaus mit Solarmodulen auf dem Dach](/img/a/solar-cost-2.webp "Süd-, Ost- und Westdächer eignen sich gut – Ost-West-Anlagen liefern den Strom gleichmäßiger über den Tag.")
 
 ## Steuern im Detail
 
