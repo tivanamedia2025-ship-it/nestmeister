@@ -15,6 +15,8 @@ export const RULES = {
   "socket-charging": "e", "charging-cable": "e", "bidirectional-charging": "e+p", "used-ev": "ep",
   "window-condensation": "", "floor-tiling": "", "overwinter-pots": "o", "hydrangea-pruning": "g",
   "home-battery": "h+p", "infrared-heating": "", "thg-quota": "e", "ev-tax": "e",
+  "grout-cleaning": "", "floor-sanding": "", "seed-starting": "o", "lavender-pruning": "o",
+  "smart-meter": "he", "loft-insulation": "h", "public-charging": "e", "ev-grant": "ep",
 };
 
 export const PROFILE_TEXT = {

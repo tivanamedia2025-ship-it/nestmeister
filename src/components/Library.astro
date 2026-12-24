@@ -1,0 +1,59 @@
+---
+// "Ratgeber-Bibliothek": replaces the endless "latest guides" grid on the homepage with a filterable,
+// sortable library (category tabs with counts, "fits my home", reading-time filter, sort, load more).
+// Without JavaScript every card is visible; public/library.js adds the controls.
+import Icon from "./Icon.astro";
+import Card from "./Card.astro";
+import { CATEGORIES } from "../lib/site.js";
+const { lang, list } = Astro.props;
+const de = lang === "de";
+const newest = Math.max(...list.map((a) => +(a.data.updated || a.data.date)));
+const WEEK = 7 * 864e5;
+const counts = Object.fromEntries(Object.keys(CATEGORIES).map((k) => [k, list.filter((a) => a.data.category === k).length]));
+const fresh = list.filter((a) => newest - +(a.data.updated || a.data.date) < WEEK).length;
+const ICON = { home: "house", garden: "sprout", energy: "sun", ev: "plug-zap" };
+const L = de
+  ? { kicker: "Ratgeber-Bibliothek", h: "Alle Anleitungen, sortiert nach dem, was Sie gerade brauchen", all: "Alle", fits: "Passt zu meinem Zuhause", fitsOff: "Erst „Mein Zuhause“ ausfüllen", time: "Lesezeit", tAny: "egal", tShort: "bis 12 Min.", tLong: "Ausführlich", sort: "Sortieren", sNew: "Neueste zuerst", sShort: "Kürzeste zuerst", sAz: "A–Z", more: "Weitere anzeigen", of: "von", shown: "angezeigt", empty: "Keine Anleitung passt zu dieser Auswahl.", reset: "Filter zurücksetzen", hub: "Zum Themenbereich", newN: "neu diese Woche", guides: "Ratgeber", find: "In der Bibliothek suchen …" }
+  : { kicker: "Guide library", h: "Every guide, sorted by what you need right now", all: "All", fits: "Fits my home", fitsOff: "Fill in “My home” first", time: "Reading time", tAny: "any", tShort: "up to 12 min", tLong: "In-depth", sort: "Sort", sNew: "Newest first", sShort: "Shortest first", sAz: "A–Z", more: "Show more", of: "of", shown: "shown", empty: "No guide matches this selection.", reset: "Reset filters", hub: "Go to topic hub", newN: "new this week", guides: "guides", find: "Search the library …" };
+---
+<section class="lib" id={de ? "bibliothek" : "library"} data-lang={lang} aria-labelledby="lib-h">
+  <div class="lib-top">
+    <div class="lib-intro">
+      <span class="kicker lib-kicker">{L.kicker}</span>
+      <h2 class="section-title" id="lib-h">{L.h}</h2>
+      <p class="lib-stats"><b>{list.length}</b> {L.guides} · <b>{fresh}</b> {L.newN}</p>
+    </div>
+    <div class="lib-tabs" role="tablist" aria-label={L.kicker} hidden>
+      <button type="button" role="tab" class="lib-tab on" aria-selected="true" data-cat="all"><Icon name="layout-grid" /><span>{L.all}</span><em>{list.length}</em></button>
+      {Object.keys(CATEGORIES).map((k) => (
+        <button type="button" role="tab" class="lib-tab" aria-selected="false" data-cat={k} data-hub={`/${lang}/${CATEGORIES[k][lang].slug}/`} data-name={CATEGORIES[k][lang].name} style={`--cc:${CATEGORIES[k].color}`}>
+          <Icon name={ICON[k]} /><span>{CATEGORIES[k][lang].name}</span><em>{counts[k]}</em>
+        </button>
+      ))}
+    </div>
+  </div>
+  <div class="lib-bar" hidden>
+    <label class="lib-find"><Icon name="search" /><input type="search" placeholder={L.find} aria-label={L.find} /></label>
+    <button type="button" class="lib-fit" aria-pressed="false" data-on={L.fits} data-off={L.fitsOff}><Icon name="house" /><span>{L.fits}</span></button>
+    <div class="lib-seg" role="group" aria-label={L.time}>
+      <span class="lib-lbl"><Icon name="clock" />{L.time}</span>
+      <button type="button" class="on" data-t="any">{L.tAny}</button>
+      <button type="button" data-t="short">{L.tShort}</button>
+      <button type="button" data-t="long">{L.tLong}</button>
+    </div>
+    <label class="lib-sort"><span class="lib-lbl"><Icon name="arrow-down-up" />{L.sort}</span>
+      <select><option value="new">{L.sNew}</option><option value="short">{L.sShort}</option><option value="az">{L.sAz}</option></select>
+    </label>
+  </div>
+  <div class="cards lib-grid">
+    {list.map((a) => <Card a={a} isNew={newest - +(a.data.updated || a.data.date) < WEEK} />)}
+  </div>
+  <div class="lib-empty" hidden><p>{L.empty}</p><button type="button" class="lib-reset">{L.reset}</button></div>
+  <div class="lib-foot" hidden>
+    <p class="lib-count" aria-live="polite"></p>
+    <button type="button" class="lib-more"><Icon name="chevrons-down" /><span>{L.more}</span></button>
+    <a class="lib-hub" data-l={L.hub} hidden>{L.hub} →</a>
+  </div>
+  <script is:inline set:html={`window.NM_LIB=${JSON.stringify({ of: L.of, shown: L.shown, more: L.more, guides: L.guides })};`} />
+  <script is:inline src="/library.js" defer></script>
+</section>

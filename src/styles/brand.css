@@ -348,3 +348,87 @@ button,.btn,.cal-btn,.pm-go{font-family:var(--sans)}
 .afig figcaption span{color:var(--ink)}
 .afig-credit{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
 .afig-credit a{color:inherit}
+
+/* ---------- Ratgeber-Bibliothek (homepage guide library, round 2026-12-24) ---------- */
+.lib{--lc:var(--green);margin:8px 0 80px;scroll-margin-top:80px}
+.lib-top{background:var(--green);color:#eef2ee;padding:34px 34px 0;display:grid;gap:26px;position:relative;overflow:hidden}
+.lib-top::after{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(-45deg,var(--signal) 0 14px,var(--ink) 14px 28px)}
+.lib-intro{max-width:820px}
+.lib .lib-kicker{color:var(--signal);margin:6px 0 10px}
+.lib-intro .section-title{color:#fff;margin:0 0 10px;font-size:clamp(26px,3.2vw,38px);line-height:1.08}
+.lib-stats{margin:0;color:#c9d6ce;font-size:15px}
+.lib-stats b{color:var(--signal);font-size:18px}
+.lib-tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0 -34px;border-top:1px solid #ffffff26}
+.lib-tab{appearance:none;border:0;border-right:1px solid #ffffff26;background:transparent;color:#eef2ee;font:inherit;cursor:pointer;
+  display:flex;align-items:center;gap:10px;padding:18px 20px;text-align:left;position:relative;transition:background .15s}
+.lib-tab:last-child{border-right:0}
+.lib-tab .ic{width:22px;height:22px;flex:none}
+.lib-tab span{font-weight:700;font-size:15px;line-height:1.2}
+.lib-tab em{margin-left:auto;font-style:normal;font-weight:800;font-size:13px;background:#ffffff1f;padding:3px 9px;font-variant-numeric:tabular-nums}
+.lib-tab:hover{background:#ffffff12}
+.lib-tab.on{background:var(--bg);color:var(--ink)}
+.lib-tab.on::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--cc,var(--signal))}
+.lib-tab.on em{background:var(--signal);color:var(--ink)}
+.lib-tab:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
+.lib-bar{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;padding:18px 0 22px;border-bottom:2px solid var(--ink);margin-bottom:28px}
+.lib-find{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);padding:0 12px;flex:1 1 200px;min-width:180px}
+.lib-find .ic{width:18px;height:18px;color:var(--muted)}
+.lib-find input{border:0;background:transparent;font:inherit;font-size:15px;padding:11px 0;width:100%;outline:0}
+.lib-find:focus-within{outline:3px solid var(--signal)}
+.lib-fit{appearance:none;font:inherit;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;cursor:pointer;
+  border:2px solid var(--green);background:var(--paper);color:var(--green)}
+.lib-fit .ic{width:18px;height:18px}
+.lib-fit.on{background:var(--green);color:#fff}
+.lib-fit.off{border-style:dashed;color:var(--muted);border-color:var(--line)}
+.lib-seg{display:inline-flex;align-items:center;gap:0;border:1px solid var(--line);background:var(--paper)}
+.lib-lbl{display:inline-flex;align-items:center;gap:6px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--muted);padding:0 10px}
+.lib-lbl .ic{width:15px;height:15px}
+.lib-seg button{appearance:none;border:0;border-left:1px solid var(--line);background:transparent;font:inherit;font-size:14px;padding:10px 12px;cursor:pointer;color:var(--ink)}
+.lib-seg button.on{background:var(--ink);color:#fff;font-weight:700}
+.lib-sort{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--paper)}
+.lib-sort select{border:0;border-left:1px solid var(--line);background:transparent;font:inherit;font-size:14px;padding:10px 10px;cursor:pointer}
+.lib-fit:focus-visible,.lib-seg button:focus-visible,.lib-sort select:focus-visible,.lib-more:focus-visible,.lib-reset:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.lib-grid{margin-bottom:30px}
+.lib.js .lib-grid .card[hidden]{display:none}
+.lib .card{animation:libIn .35s ease both}
+@keyframes libIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lib .card{animation:none}}
+.lib-grid .card.lib-feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:32px;row-gap:12px;align-content:start;
+  background:var(--paper);border:1px solid var(--line);padding:0 28px 0 0}
+.lib-grid .card.lib-feat .cover{grid-row:1/4;aspect-ratio:16/10;box-shadow:none}
+.lib-grid .card.lib-feat .meta{margin-top:28px}
+.lib-grid .card.lib-feat h3{font-size:clamp(22px,2.2vw,30px);line-height:1.12}
+.lib-grid .card.lib-feat p{font-size:16px}
+.new-badge{font-style:normal;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;background:var(--signal);color:var(--ink);padding:2px 7px}
+.lib-foot{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.lib-count{margin:0;color:var(--muted);font-size:14px}
+.lib-more{appearance:none;font:inherit;font-weight:800;font-size:16px;display:inline-flex;align-items:center;gap:10px;cursor:pointer;
+  padding:15px 28px;background:var(--ink);color:#fff;border:0;box-shadow:6px 6px 0 var(--signal);transition:transform .12s,box-shadow .12s}
+.lib-more .ic{width:20px;height:20px}
+.lib-more:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--signal)}
+.lib-more[hidden]{display:none}
+.lib-hub{font-weight:700;color:var(--accent)}
+.lib-empty{text-align:center;padding:40px 20px;border:2px dashed var(--line);margin-bottom:30px}
+.lib-empty[hidden]{display:none}
+.lib-reset{appearance:none;font:inherit;font-weight:700;border:2px solid var(--ink);background:var(--paper);padding:10px 18px;cursor:pointer}
+@media (max-width:1000px){
+  .lib-tabs{grid-template-columns:repeat(3,1fr)}
+  .lib-tab{border-bottom:1px solid #ffffff26}
+}
+@media (max-width:700px){
+  .lib-top{padding:28px 18px 0;margin:0 -16px}
+  .lib-tabs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;scrollbar-width:none}
+  .lib-tabs::-webkit-scrollbar{display:none}
+  .lib-tab{flex:0 0 auto;scroll-snap-align:start;padding:14px 16px;border-bottom:0}
+  .lib-bar{gap:10px}
+  .lib-find{flex-basis:100%}
+  .lib-fit{flex:1 1 100%;justify-content:center}
+  .lib-seg{flex:1 1 100%}
+  .lib-seg button{flex:1;padding:10px 6px}
+  .lib-seg .lib-lbl{display:none}
+  .lib-sort{flex:1 1 100%}
+  .lib-sort select{flex:1}
+  .lib-grid .card.lib-feat{display:flex;padding:0;border:0;background:transparent}
+  .lib-grid .card.lib-feat .meta{margin-top:0}
+  .lib-more{width:100%;justify-content:center}
+}

@@ -18,7 +18,9 @@ export const ZONES = [
       "charging-cable",
       "used-ev",
       "thg-quota",
-      "ev-tax"
+      "ev-tax",
+      "public-charging",
+      "ev-grant"
     ],
     "de": {
       "name": "Carport & E-Auto",
@@ -39,7 +41,8 @@ export const ZONES = [
       "sealant-renewal",
       "indoor-humidity",
       "drain-unblock",
-      "floor-tiling"
+      "floor-tiling",
+      "grout-cleaning"
     ],
     "de": {
       "name": "Bad",
@@ -80,7 +83,8 @@ export const ZONES = [
       "balcony-storage",
       "solar-cost",
       "save-electricity",
-      "home-battery"
+      "home-battery",
+      "smart-meter"
     ],
     "de": {
       "name": "Balkon & Solar",
@@ -102,7 +106,8 @@ export const ZONES = [
       "wallpaper-removal",
       "wall-painting",
       "wallpapering",
-      "floor-tiling"
+      "floor-tiling",
+      "floor-sanding"
     ],
     "de": {
       "name": "Böden & Wände",
@@ -126,7 +131,8 @@ export const ZONES = [
       "dynamic-tariff",
       "thermostat-settings",
       "heat-pump-old-house",
-      "infrared-heating"
+      "infrared-heating",
+      "loft-insulation"
     ],
     "de": {
       "name": "Heizung",
@@ -154,7 +160,9 @@ export const ZONES = [
       "fruit-tree-pruning",
       "bird-feeding",
       "overwinter-pots",
-      "hydrangea-pruning"
+      "hydrangea-pruning",
+      "seed-starting",
+      "lavender-pruning"
     ],
     "de": {
       "name": "Garten",

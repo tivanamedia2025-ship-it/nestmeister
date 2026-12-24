@@ -1150,5 +1150,197 @@
    "alt": "White countertop basin with a black wall-mounted tap",
    "caption": "In bathrooms, hair and soap residue are the main cause of blocked drains – a hair catcher helps prevent it."
   }
+ },
+ "ev-grant-1": {
+  "slug": "white-tesla-model-y-parked-inside-a-showroom-m09N69WTs1o",
+  "author": "Vadym Kudriavtsev",
+  "de": {
+   "alt": "Weißes Elektro-SUV zwischen anderen Neuwagen in einem hellen Autohaus-Showroom",
+   "caption": "Fragen Sie im Autohaus ausdrücklich nach, ob der Wagen noch nie zugelassen war – Tageszulassungen sind von der Prämie ausgeschlossen."
+  },
+  "en": {
+   "alt": "White electric SUV parked among other new cars in a bright dealership showroom",
+   "caption": "Ask the dealer to show the RRP, the grant deduction and any other discount as separate lines on the order."
+  }
+ },
+ "ev-grant-2": {
+  "slug": "rows-of-white-cars-parked-neatly-from-above-FBXvA9RmjvI",
+  "author": "Alexander Psiuk",
+  "de": {
+   "alt": "Luftaufnahme langer Reihen weißer Neuwagen auf einem Abstellplatz",
+   "caption": "Gefördert werden nur Neuwagen mit Erstzulassung ab 1. Januar 2026 auf Ihren Namen – maßgeblich ist das Zulassungsdatum, nicht die Bestellung."
+  },
+  "en": {
+   "alt": "Aerial view of long rows of white new cars parked on a storage lot",
+   "caption": "The grant only applies at first registration – check the live GOV.UK list for the exact version on the day you order."
+  }
+ },
+ "grout-cleaning-1": {
+  "slug": "a-close-up-of-a-white-marble-mosaic-tile-M-Tsnm7LoC8",
+  "author": "Ted Balmer",
+  "de": {
+   "alt": "Sechseckiges Mosaik aus weißem, grau geädertem Marmor mit dunklen Fugen",
+   "caption": "Marmor und Kalkstein vertragen keine Säure: Essig und Zitronensäure hinterlassen matte Ätzflecken – hier nur pH-neutral reinigen."
+  },
+  "en": {
+   "alt": "Hexagonal mosaic of white, grey-veined marble tiles with dark grout lines",
+   "caption": "Marble and limestone react with acid: vinegar and lemon juice leave dull etch marks, so stick to pH-neutral cleaners."
+  }
+ },
+ "grout-cleaning-2": {
+  "slug": "white-and-gray-ceramic-tiles-q9ZiOzsMAhE",
+  "author": "Mitchell Luo",
+  "de": {
+   "alt": "Weiße Rautenfliesen im Würfelmuster mit schmalen hellgrauen Fugen",
+   "caption": "Helle Fugen erst nach dem vollständigen Trocknen beurteilen – feuchte Fugen wirken immer dunkler."
+  },
+  "en": {
+   "alt": "White rhombus wall tiles in a cube pattern with narrow light-grey grout joints",
+   "caption": "Judge light grout only once it is fully dry – damp grout always looks darker than it is."
+  }
+ },
+ "public-charging-1": {
+  "slug": "black-vehicle-2JvEjF0tf50",
+  "author": "Andrew Roberts",
+  "de": {
+   "alt": "Typ-2-Ladestecker steckt in der Ladebuchse eines dunklen E-Autos an einer Straße mit Bäumen",
+   "caption": "An den meisten AC-Ladesäulen brauchen Sie Ihr eigenes Typ-2-Kabel – legen Sie es immer ins Auto."
+  },
+  "en": {
+   "alt": "Type 2 charging connector plugged into the charging port of a dark electric car parked on a tree-lined street",
+   "caption": "Most AC public chargers are untethered, so keep a Type 2 cable in the car at all times."
+  }
+ },
+ "public-charging-2": {
+  "slug": "green-and-white-number-2-HjV_hEECgcM",
+  "author": "Michael Marais",
+  "de": {
+   "alt": "Grün markierter Parkplatz mit weißem Piktogramm eines Elektroautos mit Ladestecker",
+   "caption": "Ladeplätze sind zum Laden da: Nach der Ladung zügig wegfahren, sonst drohen Blockiergebühren."
+  },
+  "en": {
+   "alt": "Green painted parking bay with a white symbol of an electric car and charging plug",
+   "caption": "Charging bays are for charging: move the car once you're done to avoid overstay fees."
+  }
+ },
+ "floor-sanding-1": {
+  "slug": "a-wooden-floor-with-a-light-shining-on-it-tcKgL65kWGQ",
+  "author": "Lasse Møller",
+  "de": {
+   "alt": "Unversiegeltes Eichenparkett im Fischgrätmuster mit Licht- und Schattenstreifen",
+   "caption": "Fischgrätparkett im Grobschliff schräg zum Muster schleifen, den Feinschliff in Richtung der Hauptstäbe."
+  },
+  "en": {
+   "alt": "Bare oak herringbone parquet crossed by a band of light and shadow",
+   "caption": "Sand herringbone parquet at about 45 degrees on the coarse pass, then follow the main direction of the blocks."
+  }
+ },
+ "floor-sanding-2": {
+  "slug": "brown-wooden-parquet-floor-tiles-lwmPOZ5nUfk",
+  "author": "KWON JUNHO",
+  "de": {
+   "alt": "Lackierter Holzdielenboden mit schmalen Fugen im warmen Streiflicht",
+   "caption": "Streiflicht zeigt Schleifspuren und Mulden – prüfen Sie den Boden vor dem Versiegeln mit einer flach gehaltenen Lampe."
+  },
+  "en": {
+   "alt": "Varnished wooden floorboards with narrow gaps in warm, low-angled light",
+   "caption": "Low-angled light shows up sanding marks and dips – check the floor with a torch held flat before you apply the finish."
+  }
+ },
+ "loft-insulation-1": {
+  "slug": "wooden-floorboards-in-a-dusty-attic-with-brick-wall-VZlBFulSzAQ",
+  "author": "HsinKai Tai",
+  "de": {
+   "alt": "Staubiger, ungedämmter Dachboden mit Holzdielen, alten Rohren und Ziegelwand",
+   "caption": "Vor dem Dämmen den Dachboden leer räumen und prüfen, ob Rohre oder Leitungen auf der Decke liegen – sie bestimmen, wie Sie die Dämmung verlegen."
+  },
+  "en": {
+   "alt": "Dusty, uninsulated loft with timber boards, old pipes and a brick wall",
+   "caption": "Clear the loft before you start and check for pipes and cables on the joists – they decide how the insulation can be laid."
+  }
+ },
+ "loft-insulation-2": {
+  "slug": "wooden-beams-and-ceiling-in-an-attic-kGqmzMEu-Is",
+  "author": "C.",
+  "de": {
+   "alt": "Ausgebautes Dachgeschoss mit Holzsparren, Holzverkleidung und Dachfenster",
+   "caption": "Ist das Dachgeschoss ausgebaut und beheizt, wird nicht die oberste Geschossdecke, sondern die Dachschräge gedämmt."
+  },
+  "en": {
+   "alt": "Converted attic with timber rafters, wood panelling and a roof window",
+   "caption": "If the attic is a heated room, the insulation belongs in the sloping roof, not on the loft floor."
+  }
+ },
+ "lavender-pruning-1": {
+  "slug": "a-bunch-of-lavender-flowers-in-a-field-AB93UGomB9Q",
+  "author": "Michelle Tresemer",
+  "de": {
+   "alt": "Blühende Lavendelpflanzen mit vielen schlanken Blütenähren in einem Beet",
+   "caption": "Geschnitten wird direkt nach der Blüte – verblühte Stiele plus etwa ein Drittel, aber nie bis ins kahle Holz."
+  },
+  "en": {
+   "alt": "Flowering lavender plants with many slender flower spikes in a bed",
+   "caption": "Prune straight after flowering – take off the stalks and some foliage, but never cut into bare wood."
+  }
+ },
+ "lavender-pruning-2": {
+  "slug": "a-bunch-of-purple-flowers-sitting-on-top-of-a-table-HPEgfNHlZSI",
+  "author": "volant",
+  "de": {
+   "alt": "Gebündelte Lavendelstiele mit losen Blüten auf einem Leinentuch",
+   "caption": "Zum Trocknen ernten, wenn die unteren Blüten aufgehen – dann kopfüber luftig und schattig aufhängen."
+  },
+  "en": {
+   "alt": "A small bunch of lavender stems with loose flowers on a linen cloth",
+   "caption": "Harvest for drying when the buds are coloured but not yet fully open, then hang upside down somewhere airy and shaded."
+  }
+ },
+ "seed-starting-1": {
+  "slug": "a-window-sill-filled-with-lots-of-green-plants-4_la0mpeWhw",
+  "author": "Annemarie Schaepman",
+  "de": {
+   "alt": "Junge Chili-Pflanzen in schwarzen Töpfen auf einer hellen Fensterbank",
+   "caption": "Täglich drehen: Auf der Fensterbank wachsen Jungpflanzen sonst schief zum Licht."
+  },
+  "en": {
+   "alt": "Young chilli seedlings in black pots on a bright windowsill",
+   "caption": "Turn windowsill trays daily so seedlings don't lean towards the glass."
+  }
+ },
+ "seed-starting-2": {
+  "slug": "a-close-up-of-a-small-plant-in-a-pot-tDhuF55XiNE",
+  "author": "Olga",
+  "de": {
+   "alt": "Pikierte Tomaten-Jungpflanze in einem durchsichtigen Plastikbecher mit Erde",
+   "caption": "Tomaten beim Pikieren tiefer setzen – sie bilden am Stängel zusätzliche Wurzeln."
+  },
+  "en": {
+   "alt": "Pricked-out tomato seedling in a clear plastic cup of compost",
+   "caption": "Set tomatoes deeper when pricking out – they root along the buried stem."
+  }
+ },
+ "smart-meter-1": {
+  "slug": "text-Rlq0iN1b3Lg",
+  "author": "Arthur Lambillotte",
+  "de": {
+   "alt": "Nahaufnahme eines Balgengaszählers mit mechanischem Zählwerk in Kubikmetern",
+   "caption": "Notieren und fotografieren Sie vor dem Zählertausch immer den Endstand des alten Zählers."
+  },
+  "en": {
+   "alt": "Close-up of a diaphragm gas meter with a mechanical register showing cubic metres",
+   "caption": "Photograph your old meter reading before the engineer swaps it – it is your proof for the final bill."
+  }
+ },
+ "smart-meter-2": {
+  "slug": "five-electric-meters-on-wall-veAjsOjXpvQ",
+  "author": "ABDURREHMAN",
+  "de": {
+   "alt": "Fünf Stromzähler – ein analoger mit Drehscheibe und mehrere digitale – an einer Backsteinwand",
+   "caption": "Ein Zähler mit drehender Scheibe ist ein Ferraris-Zähler; digitale Zähler zeigen den Stand im Display."
+  },
+  "en": {
+   "alt": "Five electricity meters on a brick wall, one analogue dial meter and several digital ones",
+   "caption": "A meter with a spinning disc or dials is analogue; a digital display alone does not make a meter smart."
+  }
  }
 }

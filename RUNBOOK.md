@@ -30,6 +30,7 @@ Cloudflare Pages builds and deploys automatically on every push to `main`
 | Styles | `src/styles/global.css` (base) + `src/styles/brand.css` (brand layer: fonts, palette, squared corners – add new design rules here) |
 | Icons | `<Icon name="…" />` (lucide names) in Astro; `NMI("…")` in client scripts (`public/ico.js`, rebuild with `node scripts/build-ico.cjs`). No emoji in the interface. |
 | Article page | `src/components/ArticlePage.astro` (hero, glance bar, reading progress, project mode) |
+| Homepage guide library | `src/components/Library.astro` + `public/library.js` (category tabs with counts, "fits my home" filter, reading-time filter, sort, search, "show more"; deep links `#bibliothek=garden` / `#library=ev`). Cards carry `data-cat`, `data-ts`, `data-min`; "Neu/New" badge for guides from the last 7 days. |
 | Merkliste / saved guides | `public/saved.js` (bookmark buttons on every `.card[data-k]`, header counter, toast, board logic; storage key `nm-saved`) + `src/components/SavedBoard.astro` (page `/de/merkliste/`, `/en/saved/`, noindex). Starting project mode puts a guide on the board as "in progress". |
 
 Frontmatter of an article (both languages share the same `key`):

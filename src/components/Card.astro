@@ -2,12 +2,14 @@
 import Cover from "./Cover.astro";
 import { articleUrl, catByKey, fmtDate } from "../lib/site.js";
 import { readingTime } from "../lib/content.js";
-const { a } = Astro.props;
+const { a, isNew = false } = Astro.props;
+const ts = +(a.data.updated || a.data.date);
+const mins = readingTime(a.body);
 const cat = catByKey(a.data.category, a.data.lang);
 ---
-<a class="card" href={articleUrl(a)} data-k={a.data.key}>
+<a class="card" href={articleUrl(a)} data-k={a.data.key} data-cat={a.data.category} data-ts={ts} data-min={mins}>
   <div class="cover"><Cover category={a.data.category} seed={a.data.key} title={a.data.title} /></div>
-  <div class="meta fit-slot"><b>{cat.name}</b><span>{readingTime(a.body)} {a.data.lang === "de" ? "Min." : "min"}</span></div>
+  <div class="meta fit-slot"><b>{cat.name}</b>{isNew && <em class="new-badge">{a.data.lang === "de" ? "Neu" : "New"}</em>}<span>{mins} {a.data.lang === "de" ? "Min." : "min"}</span></div>
   <h3>{a.data.title}</h3>
   <p>{a.data.description}</p>
 </a>
